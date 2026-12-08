@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    You must defend a Soviet convoy that is moving through Allied occupied territory. Using the new MIG jet and a compliment of Yaks, get the convoy through the area intact.
+briefing =
+    คุณต้องคุ้มกันขบวนรถโซเวียตที่เคลื่อนผ่านเขตยึดครองของฝ่ายสัมพันธมิตร ใช้เครื่องบิน MiG และ Yak คุ้มกันขบวนรถให้ผ่านไปอย่างปลอดภัย
+
+    ทรัพยากรมีจำกัด หากรถบรรทุกผ่านไปได้อย่างน้อย 1 คันถือว่าภารกิจสำเร็จ
     
-    Be careful -- your resources for this mission are very limited. If at least one truck makes it through to the other side, the mission will be a success.

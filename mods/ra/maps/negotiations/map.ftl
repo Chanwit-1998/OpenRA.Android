@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    A Soviet force has holed up in a small town, threatening to kill a hostage every few minutes until their demands are met. We do not negotiate with terrorists -- explain this to them.
+briefing =
+    กองกำลังโซเวียตยึดเมืองเล็กๆ และขู่ฆ่าตัวประกัน เราไม่เจรจากับผู้ก่อการร้าย
+
+    ช่วยเหลือตัวประกันให้ได้มากที่สุดและพาไปยังโบสถ์ร้างใกล้เคียง จากนั้นส่งสัญญาณขอกำลังเสริมและกวาดล้างโซเวียต
     
-    Locate the hostages, free as many of them as you can, and get them safely to a nearby abandoned church. Once done, return to your drop-off point, signal for reinforcements, and finish off the Soviet forces.

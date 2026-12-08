@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    Harvest Spice from the Imperial Basin. Construct a Spice Refinery and defend it against the Harkonnen troops scattered throughout the basin. You have been assigned only limited offensive forces - use them wisely.
+briefing =
+    เก็บเกี่ยว Spice จากแอ่งจักรวรรดิ (Imperial Basin) สร้างโรงกลั่น Spice และป้องกันฐานจากทหาร Harkonnen ที่กระจายอยู่ทั่วแอ่ง คุณได้รับกำลังบุกเพียงจำกัด จงใช้อย่างชาญฉลาด
+
+    อย่าลืมสร้างคลังเก็บ (Silo) เพื่อเก็บ Spice และวางแผ่นคอนกรีตใต้สิ่งก่อสร้างทุกแห่งเพื่อป้องกันความเสียหายจากการกัดกร่อนของทะเลทราย
+
+    ขอให้โชคดี
     
-    You will have to learn the subtleties of mining as you go. Remember to build Silos to store Spice; without storage, you cannot gather more. Any building without adequate concrete foundation will need immediate repair and be vulnerable to erosive damage from the harsh environment. Your greatest adversary may be the elements.
     
-    Good luck.

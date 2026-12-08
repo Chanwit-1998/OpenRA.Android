@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Spice is wealth. Serve the Ordos by harvesting Spice in the Imperial Basin. If Harkonnen forces attempt to interrupt the flow of the Spice - neutralize them.
+briefing =
+    Spice คือความมั่งคั่ง รับใช้ตระกูล Ordos ด้วยการเก็บเกี่ยว Spice ในแอ่งจักรวรรดิ หากพวก Harkonnen พยายามขัดขวาง จงกำจัดมัน
+
+    สร้าง Silo เพื่อไม่ให้สูญเสีย Spice และปูพื้นคอนกรีตเพื่อป้องกันความเสียหายจากสภาพอากาศ
     
-    Efficiency dictates that Silos must be built to avoid loss of Spice. Build concrete foundations to avoid unnecessary damage from the elements. To do otherwise is wasteful.

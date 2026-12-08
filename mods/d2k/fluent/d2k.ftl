@@ -1,9 +1,9 @@
 ## Metadata
-mod-title = Dune 2000
-mod-windowtitle = OpenRA - Dune 2000
+mod-title = Dune 2000 (ภาษาไทย)
+mod-windowtitle = OpenRA - Dune 2000 (ภาษาไทย)
 
 ## LogoStripLoadScreen
-loadscreen-loading = Filling Crates..., Breeding Sandworms..., Fuelling carryalls..., Deploying harvesters..., Preparing thopters..., Summoning mentats...
+loadscreen-loading = กำลังเติมลังเสบียง..., กำลังเพาะพันธุ์หนอนทราย..., กำลังเติมเชื้อเพลิง Carryall..., กำลังส่งรถเก็บแร่..., กำลังเตรียม Ornithopter..., กำลังเรียกตัว Mentat...
 
 ## Tilesets
-tileset-arrakis = Arrakis
+tileset-arrakis = ดาวอาร์ราคิส (Arrakis)

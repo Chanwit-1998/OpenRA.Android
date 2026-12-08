@@ -1,9 +1,12 @@
 ## rules.yaml
-briefing = 
-    Nod has captured classified GDI property.
+briefing =
+    ฝ่าย Nod ได้ยึดทรัพย์สินลับของ GDI ไป
+
+    คุณต้องค้นหาและนำอุปกรณ์ที่ถูกขโมยกลับคืนมา
+
+    อุปกรณ์ถูกขนย้ายอยู่ในลังสินค้า
+
+    ใช้รถ APC รุ่นใหม่เพื่อลำเลียงทหารราบฝ่ากองกำลัง Nod อย่างปลอดภัย
     
-    You must find and retrieve the stolen equipment.
     
-    It is being transported in a shipping crate.
     
-    Use the new APC to safely transport infantry through Nod forces.

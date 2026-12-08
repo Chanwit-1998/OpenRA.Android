@@ -1,1011 +1,983 @@
 ## Player
 options-tech-level =
-    .low = Low
-    .medium = Medium
-    .no-powers = No Powers
-    .unrestricted = Unrestricted
+    .low = ต่ำ
+    .medium = ปานกลาง
+    .no-powers = ไม่มีสุดยอดอาวุธ
+    .unrestricted = ไม่จำกัด
 
 checkbox-redeployable-mcvs =
-    .label = Redeployable MCVs
-    .description = Allows Construction Yards to be undeployed
+    .label = พับศูนย์ก่อสร้างกลับได้
+    .description = อนุญาตให้พับศูนย์ก่อสร้างกลับเป็นรถ MCV ได้
 
-notification-insufficient-funds = Insufficient funds.
-notification-new-construction-options = New construction options.
-notification-cannot-deploy-here = Cannot deploy here.
-notification-low-power = Low power.
-notification-base-under-attack = Base under attack.
-notification-ally-under-attack = Our ally is under attack.
-notification-harvester-under-attack = Harvester under attack.
-notification-silos-needed = Silos needed.
+notification-insufficient-funds = เงินทุนไม่เพียงพอ
+notification-new-construction-options = มีตัวเลือกการก่อสร้างใหม่
+notification-cannot-deploy-here = ไม่สามารถกางฐานที่นี่ได้
+notification-low-power = พลังงานไฟฟ้าต่ำ
+notification-base-under-attack = ฐานทัพกำลังถูกโจมตี
+notification-ally-under-attack = พันธมิตรของเรากำลังถูกโจมตี
+notification-harvester-under-attack = รถเก็บแร่กำลังถูกโจมตี
+notification-silos-needed = ต้องการคลังเก็บ (Silo) เพิ่ม
 
 ## World
-notification-game-saved = Game saved.
+notification-game-saved = บันทึกเกมแล้ว
 
 options-starting-units =
-    .mcv-only = MCV Only
-    .light = Light
-    .medium = Medium
-    .heavy = Heavy
+    .mcv-only = รถ MCV เท่านั้น
+    .light = เบา
+    .medium = ปานกลาง
+    .heavy = หนัก
 
 dropdown-map-creeps =
-    .label = Creep Actors
-    .description = Hostile forces spawn on the battlefield
+    .label = กองกำลังอิสระ (Creeps)
+    .description = มีกองกำลังศัตรูอิสระเกิดขึ้นบนสนามรบ
 
-resource-veins = Veins
-resource-tiberium = Tiberium
+resource-veins = เถาวัลย์ไทบีเรียม (Veins)
+resource-tiberium = แร่ไทบีเรียม (Tiberium)
 
 faction-random =
-    .name = Any
-    .description = Random Faction
-     A random faction is chosen when the game starts.
+    .name = สุ่มฝ่าย
+    .description = สุ่มฝ่าย
+     ระบบจะสุ่มฝ่ายให้เมื่อเริ่มเกม
 
 faction-gdi =
     .name = GDI
-    .description = Global Defense Initiative
-     The GDI is an international military branch of the United Nations tasked
-     with keeping world peace. Commanding the combined forces of the world's
-     most powerful nations, it possesses an unmatched arsenal of high-tech weaponry.
+    .description = กองกำลังพิทักษ์โลก (Global Defense Initiative)
+     GDI เป็นกองกำลังทหารนานาชาติของสหประชาชาติที่มีภารกิจรักษาสันติภาพโลก
+     ควบคุมกองทัพผสมจากชาติมหาอำนาจ พร้อมคลังแสงอาวุธไฮเทคที่ทรงพลัง
 
 faction-nod =
     .name = Nod
-    .description = Brotherhood of Nod
-     The Brotherhood is a religious cult centered around their leader Kane
-     and the alien substance Tiberium. They employ stealth technology
-     and guerrilla tactics to defeat those who oppose them.
+    .description = ภราดรภาพแห่ง Nod (Brotherhood of Nod)
+     ลัทธิทางศาสนาและการเมืองที่รวมตัวกันรอบตัวผู้นำเคน (Kane)
+     และแร่ต่างดาวไทบีเรียม ใช้เทคโนโลยีพรางตัวและยุทธวิธีกองโจรในการโค่นล้มศัตรู
 
-map-generator-ts = Map Generator
-map-generator-clear = Clear Terrain
+map-generator-ts = ตัวสร้างแผนที่
+map-generator-clear = พื้นที่โล่ง
 
 ## Structures
-notification-construction-complete = Construction complete.
-notification-unit-ready = Unit ready.
-notification-unable-to-comply-building-in-progress = Unable to comply; building in progress.
-notification-repairing = Repairing.
-notification-unit-repaired = Unit repaired.
-notification-unit-sold = Unit sold.
-notification-ion-cannon-ready = Ion cannon ready.
-notification-select-target = Select target.
-notification-cluster-missile-ready = Cluster missile ready.
-notification-missile-launch-detected = Missile launch detected.
-notification-emp-cannon-ready = EMP cannon ready.
-notification-firestorm-defense-ready = Firestorm defense ready.
+notification-construction-complete = การก่อสร้างเสร็จสมบูรณ์
+notification-unit-ready = ยูนิตพร้อมแล้ว
+notification-unable-to-comply-building-in-progress = ไม่สามารถทำตามคำสั่ง กำลังก่อสร้างอยู่
+notification-repairing = กำลังซ่อมแซม
+notification-unit-repaired = ซ่อมแซมยูนิตเรียบร้อยแล้ว
+notification-unit-sold = ขายยูนิตแล้ว
+notification-ion-cannon-ready = ปืนใหญ่ไอออนพร้อมยิง
+notification-select-target = เลือกเป้าหมาย
+notification-cluster-missile-ready = ขีปนาวุธคลัสเตอร์พร้อมยิง
+notification-missile-launch-detected = ตรวจพบการยิงขีปนาวุธ
+notification-emp-cannon-ready = ปืนใหญ่ EMP พร้อมยิง
+notification-firestorm-defense-ready = ระบบป้องกัน Firestorm พร้อมใช้งาน
 
 ## Defaults
-notification-unit-lost = Unit lost.
-notification-unit-promoted = Unit promoted.
-notification-primary-building-selected = Primary building selected.
+notification-unit-lost = สูญเสียยูนิต
+notification-unit-promoted = ยูนิตเลื่อนยศแล้ว
+notification-primary-building-selected = เลือกสิ่งก่อสร้างหลักแล้ว
 
 ## Infantry
-notification-building-infiltrated = Building infiltrated.
-notification-building-captured = Building captured.
-notification-bridge-repaired = Bridge repaired.
+notification-building-infiltrated = สิ่งก่อสร้างถูกแทรกซึมแล้ว
+notification-building-captured = ยึดสิ่งก่อสร้างสำเร็จ
+notification-bridge-repaired = ซ่อมแซมสะพานแล้ว
 
 ## aircraft.yaml
-actor-dpod-name = Drop Pod
-actor-dpod2-name = Drop Pod
-actor-dshp-name = Dropship
+actor-dpod-name = ดรอปพอด (Drop Pod)
+actor-dpod2-name = ดรอปพอด (Drop Pod)
+actor-dshp-name = ยานส่งกำลัง (Dropship)
 
 actor-orca =
-    .name = Orca Fighter
+    .name = เครื่องบินรบ Orca
     .description =
-    Fast assault gunship with
-    dual missile launchers.
-       Strong vs Buildings and Vehicles
-       Weak vs Infantry and Aircraft
+    ยานโจมตีความเร็วสูงพร้อมเครื่องยิงขีปนาวุธคู่
+       ได้เปรียบ: สิ่งก่อสร้าง และ ยานเกราะ
+       เสียเปรียบ: ทหารราบ และ อากาศยาน
 
 actor-orcab =
-    .name = Orca Bomber
+    .name = เครื่องบินทิ้งระเบิด Orca
     .description =
-    Heavy bomber.
-       Strong vs Buildings and Vehicles
-       Weak vs Infantry and Aircraft
+    เครื่องบินทิ้งระเบิดหนัก
+       ได้เปรียบ: สิ่งก่อสร้าง และ ยานเกราะ
+       เสียเปรียบ: ทหารราบ และ อากาศยาน
 
-actor-orcatran-name = Orca Transport
+actor-orcatran-name = ยานลำเลียง Orca
 
 actor-trnsport =
-    .name = Carryall
+    .name = ยานลำเลียง Carryall
     .description =
-    VTOL aircraft capable of lifting
-    and transporting vehicles.
-      Unarmed
+    อากาศยาน VTOL ที่สามารถยกและขนส่งยานเกราะได้
+      ไม่มีอาวุธ
 
 actor-scrin =
-    .name = Banshee Fighter
+    .name = เครื่องบินรบ Banshee
     .description =
-    Advanced fighter-bomber craft
-    with twin plasma cannons.
-       Strong vs Buildings and Vehicles
-       Weak vs Infantry and Aircraft
+    เครื่องบินขับไล่ทิ้งระเบิดขั้นสูงพร้อมปืนใหญ่พลาสมาคู่
+       ได้เปรียบ: สิ่งก่อสร้าง และ ยานเกราะ
+       เสียเปรียบ: ทหารราบ และ อากาศยาน
 
 actor-apache =
-    .name = Harpy
+    .name = เฮลิคอปเตอร์ Harpy
     .description =
-    Anti-personnel support gunship
-    with dual chain guns.
-       Strong vs Infantry, Light armor and Aircraft
-       Weak vs Vehicles
+    เฮลิคอปเตอร์สนับสนุนต่อต้านบุคคลพร้อมปืนกลคู่
+       ได้เปรียบ: ทหารราบ, เกราะเบา และ อากาศยาน
+       เสียเปรียบ: ยานเกราะ
 
-actor-hunter-name = Hunter-Seeker Droid
+actor-hunter-name = โดรนติดตามสังหาร (Hunter-Seeker)
 
 ## bridges.yaml
-actor-cabhut-name = Bridge repair hut
-meta-lowbridgeramp-name = Bridge
-actor-lobrdg-d-name = Dead Bridge
-actor-lobrdg-r-name = Bridge Ramp
-meta-elevatedbridgeplaceholder-name = Bridge
+actor-cabhut-name = กระท่อมซ่อมสะพาน
+meta-lowbridgeramp-name = สะพาน
+actor-lobrdg-d-name = สะพานพัง
+actor-lobrdg-r-name = ทางลาดสะพาน
+meta-elevatedbridgeplaceholder-name = สะพาน
 
 ## civilian-infantry.yaml
-actor-weedguy-name = Chem Spray Infantry
-actor-umagon-name = Umagon
-actor-chamspy-disguisetooltip-name = Chameleon Spy
-actor-mutant-name = Mutant
-actor-mwmn-name = Mutant Soldier
-actor-mutant3-name = Mutant Sergeant
-actor-tratos-name = Tratos
-actor-oxanna-name = Oxanna
-actor-slav-name = Slavik
+actor-weedguy-name = ทหารพ่นสารเคมี
+actor-umagon-name = อูมากอน (Umagon)
+actor-chamspy-disguisetooltip-name = สายลับพรางตัว
+actor-mutant-name = มนุษย์กลายพันธุ์
+actor-mwmn-name = ทหารกลายพันธุ์
+actor-mutant3-name = จ่าสิบเอกกลายพันธุ์
+actor-tratos-name = ทราทอส (Tratos)
+actor-oxanna-name = อ็อกซานนา (Oxanna)
+actor-slav-name = สลาวิก (Slavik)
 
 ## civilian-structures.yaml
-actor-aban01-name = WS Logging Company
-actor-aban02-name = Panullo Hacienda
-actor-aban03-name = Abandoned Factory
-actor-aban04-name = City Hall
-actor-aban05-name = Hunting Lodge
-actor-aban06-name = Local Inn & Lodging
-actor-aban07-name = Church
-actor-aban08-name = Abandoned Warehouse
-actor-aban09-name = Tall's Residence
-actor-aban10-name = Denzil's Last Chance Motel
-actor-aban11-name = Miele Manor
-actor-aban12-name = Kettler's Place
-actor-aban13-name = Long's Home
-actor-aban14-name = Local Store
-actor-aban15-name = Adam's House
-actor-aban16-name = Gas Station
-actor-aban17-name = Gas Pumps
-actor-aban18-name = Gas Station Sign
-actor-ammocrat-name = Ammo Crates
-actor-bboard01-name = Eat at Rade's Roadhouse
-actor-bboard02-name = Drink YEO-CA Cola!
-actor-bboard03-name = Hamburgers $.99
-actor-bboard04-name = Visit Scenic Las Vegas
-actor-bboard05-name = Rooms $29 a nite
-actor-bboard06-name = Kaspm's Tiberium Warhouse
-actor-bboard07-name = Alkaline's Battery Superstore
-actor-bboard08-name = Alex-Gator's Petshop just ahead!
-actor-bboard09-name = TacticX Games rock!
-actor-bboard10-name = WW Surf and Turf hits the spot!
-actor-bboard11-name = Only 11 miles to Zydeko's cafe!
-actor-bboard12-name = No escape from Archer's Asylum!
-actor-bboard13-name = Stop in at Hewitt's hair salon
-actor-bboard14-name = Billy Bob's Harvester School
-actor-bboard15-name = Pannullo's hacienda es bueno
-actor-bboard16-name = Join GDI: We save lives.
-actor-ca0001-name = Rade's Roadhouse
-actor-ca0002-name = Sandberg and Son's
-actor-ca0003-name = Temp Housing
-actor-ca0004-name = Waystation
-actor-ca0005-name = Ferbie's 4 Sale
-actor-ca0006-name = Deluxe Accomodations
-actor-ca0007-name = Field Generator
-actor-ca0008-name = Subterranean Dwelling
-actor-ca0009-name = Subterranean Dwelling
-actor-ca0010-name = Leary Traveller Inn
-actor-ca0011-name = Water Tank
-actor-ca0012-name = Greenhouse
-actor-ca0013-name = Water Purifier
-actor-ca0014-name = Observation Tower
-actor-ca0015-name = Port-A-Shack
-actor-ca0016-name = Port-A-Shack Deluxe
-actor-ca0017-name = Energy Transformer
-actor-ca0018-name = Solar Panel
-actor-ca0019-name = Solar Panel
-actor-ca0020-name = Solar Panel
-actor-ca0021-name = Solar Panel
-actor-caaray-name = Civilian Array
-actor-caarmr-name = Civilian Armory
-actor-cacrsh01-name = Crash Site
-actor-capyr01-name = Pyramid
-actor-capyr02-name = Pyramid
-actor-capyr03-name = Pyramid
-actor-city01-name = Connelly Court Apts
-actor-city02-name = Lightner's Luxury Suites
-actor-city03-name = Office Building
-actor-city04-name = Westwood Stock Exchange
-actor-city05-name = Daily Sun Times
-actor-city06-name = YEO-CA Cola Corp.
-actor-city07-name = Urban Housing
-actor-city08-name = Yee's Discount Liquor
-actor-city09-name = Abandoned Warehouse
-actor-city10-name = Urban Storefront
-actor-city11-name = Ambrose Lounge
-actor-city12-name = Bostic Tower
-actor-city13-name = Hewitt Hair Salon
-actor-city14-name = Business Offices
-actor-city15-name = 2nd National Bank
-actor-city16-name = Highrise Hotel
-actor-city17-name = The Projects
-actor-city18-name = Archer Asylum
-actor-city19-name = Fill'er Up-Pump'N'Go
-actor-city20-name = Gas Pump
-actor-city21-name = Gas Station Sign
-actor-city22-name = Church
-actor-ctdam-name = Hydroelectric Dam
-actor-ctvega-name = Vega's Pyramid
-actor-gakodk-name = GDI Kodiak
-actor-gaoldcc1-name = Old Construction Yard
-actor-gaoldcc2-name = Old Temple
-actor-gaoldcc3-name = Old Weapons Factory
-actor-gaoldcc4-name = Old Refinery
-actor-gaoldcc5-name = Old Advanced Power Plant
-actor-gaoldcc6-name = Old Silos
+actor-aban01-name = บริษัทตัดไม้ WS
+actor-aban02-name = คฤหาสน์ปานูลโล
+actor-aban03-name = โรงงานร้าง
+actor-aban04-name = ศาลากลางเมือง
+actor-aban05-name = กระท่อมล่าสัตว์
+actor-aban06-name = โรงแรมท้องถิ่น
+actor-aban07-name = โบสถ์
+actor-aban08-name = โกดังร้าง
+actor-aban09-name = บ้านของทอลล์
+actor-aban10-name = โมเทลเดนซิล
+actor-aban11-name = คฤหาสน์มิเอเล
+actor-aban12-name = บ้านของเคตเลอร์
+actor-aban13-name = บ้านของลอง
+actor-aban14-name = ร้านค้าท้องถิ่น
+actor-aban15-name = บ้านของอดัม
+actor-aban16-name = ปั๊มน้ำมัน
+actor-aban17-name = หัวจ่ายน้ำมัน
+actor-aban18-name = ป้ายปั๊มน้ำมัน
+actor-ammocrat-name = ลังกระสุน
+actor-bboard01-name = ป้ายโฆษณา Rade's Roadhouse
+actor-bboard02-name = ป้ายโฆษณา YEO-CA Cola
+actor-bboard03-name = ป้ายโฆษณาแฮมเบอร์เกอร์
+actor-bboard04-name = ป้ายโฆษณาลาสเวกัส
+actor-bboard05-name = ป้ายโฆษณาห้องพักราคาถูก
+actor-bboard06-name = ป้ายโฆษณาคลังไทบีเรียม
+actor-bboard07-name = ป้ายโฆษณาร้านแบตเตอรี่
+actor-bboard08-name = ป้ายโฆษณาร้านสัตว์เลี้ยง
+actor-bboard09-name = ป้ายโฆษณา TacticX Games
+actor-bboard10-name = ป้ายโฆษณาร้านอาหาร
+actor-bboard11-name = ป้ายโฆษณาคาเฟ่ Zydeko
+actor-bboard12-name = ป้ายโฆษณา Archer's Asylum
+actor-bboard13-name = ป้ายโฆษณาร้านทำผมฮิววิตต์
+actor-bboard14-name = ป้ายโฆษณาโรงเรียนขับรถเก็บแร่
+actor-bboard15-name = ป้ายโฆษณา Pannullo's hacienda
+actor-bboard16-name = ป้ายโฆษณาเข้าร่วม GDI
+actor-ca0001-name = ร้านอาหาร Rade's Roadhouse
+actor-ca0002-name = ร้าน Sandberg and Son's
+actor-ca0003-name = ที่พักชั่วคราว
+actor-ca0004-name = สถานีพัก
+actor-ca0005-name = ร้าน Ferbie's
+actor-ca0006-name = ที่พักหรูหรา
+actor-ca0007-name = เครื่องกำเนิดสนามพลัง
+actor-ca0008-name = ที่พักใต้ดิน
+actor-ca0009-name = ที่พักใต้ดิน
+actor-ca0010-name = โรงแรม Leary Traveller
+actor-ca0011-name = แทงก์น้ำ
+actor-ca0012-name = เรือนกระจก
+actor-ca0013-name = เครื่องกรองน้ำ
+actor-ca0014-name = หอสังเกตการณ์
+actor-ca0015-name = บ้านพักสำเร็จรูป
+actor-ca0016-name = บ้านพักสำเร็จรูปหรูหรา
+actor-ca0017-name = หม้อแปลงพลังงาน
+actor-ca0018-name = แผงโซลาร์เซลล์
+actor-ca0019-name = แผงโซลาร์เซลล์
+actor-ca0020-name = แผงโซลาร์เซลล์
+actor-ca0021-name = แผงโซลาร์เซลล์
+actor-caaray-name = เสาอากาศพลเรือน
+actor-caarmr-name = คลังอาวุธพลเรือน
+actor-cacrsh01-name = จุดยานตก
+actor-capyr01-name = พีระมิด
+actor-capyr02-name = พีระมิด
+actor-capyr03-name = พีระมิด
+actor-city01-name = อพาร์ตเมนต์ Connelly Court
+actor-city02-name = อาคารหรู Lightner's
+actor-city03-name = อาคารสำนักงาน
+actor-city04-name = ตลาดหลักทรัพย์ Westwood
+actor-city05-name = สำนักพิมพ์ Daily Sun Times
+actor-city06-name = บริษัท YEO-CA Cola
+actor-city07-name = อาคารพักอาศัยในเมือง
+actor-city08-name = ร้าน Yee's Discount
+actor-city09-name = โกดังร้าง
+actor-city10-name = อาคารพาณิชย์
+actor-city11-name = เลานจ์ Ambrose
+actor-city12-name = ตึก Bostic Tower
+actor-city13-name = ร้านทำผมฮิววิตต์
+actor-city14-name = อาคารสำนักงานธุรกิจ
+actor-city15-name = ธนาคารแห่งชาติที่ 2
+actor-city16-name = โรงแรมสูง
+actor-city17-name = อาคารสงเคราะห์
+actor-city18-name = โรงพยาบาลจิตเวช Archer
+actor-city19-name = ปั๊มน้ำมัน
+actor-city20-name = หัวจ่ายน้ำมัน
+actor-city21-name = ป้ายปั๊มน้ำมัน
+actor-city22-name = โบสถ์
+actor-ctdam-name = เขื่อนไฟฟ้าพลังน้ำ
+actor-ctvega-name = พีระมิดของเวก้า
+actor-gakodk-name = ยาน GDI Kodiak
+actor-gaoldcc1-name = ศูนย์ก่อสร้างเก่า
+actor-gaoldcc2-name = วิหารเก่า
+actor-gaoldcc3-name = โรงงานอาวุธเก่า
+actor-gaoldcc4-name = โรงกลั่นเก่า
+actor-gaoldcc5-name = โรงไฟฟ้าขั้นสูงเก่า
+actor-gaoldcc6-name = คลังเก็บแร่เก่า
 
 actor-gasand =
-    .name = Sandbags
+    .name = กระสอบทราย
     .description =
-    Stops infantry and light vehicles.
-    Can be crushed by tanks.
+    สกัดกั้นทหารราบและรถเกราะเบา
+    สามารถถูกรถถังบดทับได้
 
-actor-gaspot-name = Light Tower
-actor-galite-name = Light Post
-actor-ingalite-name = (Invisible Light Post)
-actor-neglamp-name = (Invisible Negative Light Post)
-actor-redlamp-name = Red Light Post
-actor-negred-name = Negative Red Light Post
-actor-grenlamp-name = Green Light Post
-actor-bluelamp-name = Blue Light Post
-actor-yelwlamp-name = Yellow Light Post
-actor-inyelwlamp-name = (Invisible Yellow Light Post)
-actor-purplamp-name = Purple Light Post
-actor-inpurplamp-name = (Invisible Purple Light Post)
-actor-inoranlamp-name = (Invisible Orange Light Post)
-actor-ingrnlmp-name = (Invisible Green Light Post)
-actor-inredlmp-name = (Invisible Red Light Post)
-actor-inblulmp-name = (Invisible Blue Light Post)
-actor-gaicbm-name = Deployed ICBM
-actor-namntk-name = Nod Montauk
-actor-ntpyra-name = Nod Pyramid
-actor-ufo-name = Scrin Ship
+actor-gaspot-name = หอคอยไฟส่องสว่าง
+actor-galite-name = เสาไฟ
+actor-ingalite-name = (เสาไฟล่องหน)
+actor-neglamp-name = (เสาไฟลบแสงล่องหน)
+actor-redlamp-name = เสาไฟสีแดง
+actor-negred-name = เสาไฟลบแสงสีแดง
+actor-grenlamp-name = เสาไฟสีเขียว
+actor-bluelamp-name = เสาไฟสีน้ำเงิน
+actor-yelwlamp-name = เสาไฟสีเหลือง
+actor-inyelwlamp-name = (เสาไฟสีเหลืองล่องหน)
+actor-purplamp-name = เสาไฟสีม่วง
+actor-inpurplamp-name = (เสาไฟสีม่วงล่องหน)
+actor-inoranlamp-name = (เสาไฟสีส้มล่องหน)
+actor-ingrnlmp-name = (เสาไฟสีเขียวล่องหน)
+actor-inredlmp-name = (เสาไฟสีแดงล่องหน)
+actor-inblulmp-name = (เสาไฟสีน้ำเงินล่องหน)
+actor-gaicbm-name = ขีปนาวุธข้ามทวีป ICBM ที่กางฐานแล้ว
+actor-namntk-name = ยานขุดเจาะ Nod Montauk
+actor-ntpyra-name = พีระมิด Nod
+actor-ufo-name = ยานต่างดาว Scrin
 
 ## civilian-vehicles.yaml
-actor-4tnk-name = Mammoth Tank
-meta-truck-name = Truck
-actor-icbm-name = Ballistic Missile Launcher
-actor-bus-name = School Bus
-actor-pick-name = Pickup
-actor-car-name = Automobile
-actor-wini-name = Recreational Vehicle
-actor-locomotive-name = Train Locomotive
-actor-traincar-name = Passenger Car
-actor-cargocar-name = Cargo Car
+actor-4tnk-name = รถถังแมมมอธ
+meta-truck-name = รถบรรทุก
+actor-icbm-name = รถยิงขีปนาวุธข้ามทวีป
+actor-bus-name = รถโรงเรียน
+actor-pick-name = รถกระบะ
+actor-car-name = รถยนต์
+actor-wini-name = รถบ้าน
+actor-locomotive-name = หัวรถจักร
+actor-traincar-name = ตู้โดยสารรถไฟ
+actor-cargocar-name = ตู้สินค้า
 
 ## critters.yaml
-actor-doggie-name = Tiberian Fiend
-actor-visc-sml-name = Baby Visceroid
-actor-visc-lrg-name = Adult Visceroid
-actor-jfish-name = Tiberium Floater
+actor-doggie-name = สุนัขกลายพันธุ์ไทบีเรียม
+actor-visc-sml-name = วิสเซอรอยด์ตัวเล็ก
+actor-visc-lrg-name = วิสเซอรอยด์โตเต็มวัย
+actor-jfish-name = แมงกะพรุนไทบีเรียมลอยฟ้า
 
 ## defaults.yaml
-meta-crate-name = Crate
-meta-civilianinfantry-name = Civilian
-meta-aircrafthusk-generic-name = Destroyed Aircraft
-meta-blossomtree-name = Blossom Tree
-meta-tree-name = Tree
-meta-rock-name = Rock
-meta-box-name = Box
-meta-drum-name = Drum
-meta-palette-name = Pallet
-meta-railway-name = Railway
-meta-gate-description = Automated gate that opens for allied units.
+meta-crate-name = ลังเสบียง
+meta-civilianinfantry-name = พลเรือน
+meta-aircrafthusk-generic-name = ซากอากาศยานที่ถูกทำลาย
+meta-blossomtree-name = ต้นไม้ไทบีเรียม
+meta-tree-name = ต้นไม้
+meta-rock-name = ก้อนหิน
+meta-box-name = กล่อง
+meta-drum-name = ถังน้ำมัน
+meta-palette-name = พาเลท
+meta-railway-name = รางรถไฟ
+meta-gate-description = ประตูอัตโนมัติที่จะเปิดให้ยูนิตฝ่ายเดียวกัน
 
 ## gdi-infantry.yaml
 actor-e2 =
-    .name = Disc Thrower
+    .name = ทหารขว้างจานระเบิด (Disc Thrower)
     .description =
-    Infantry with special explosive discs.
-       Strong vs Buildings and Infantry
-       Weak vs Vehicles and Aircraft
+    ทหารราบพร้อมจานระเบิดพิเศษ
+       ได้เปรียบ: สิ่งก่อสร้าง และ ทหารราบ
+       เสียเปรียบ: ยานเกราะ และ อากาศยาน
 
 actor-medic =
-    .name = Medic
+    .name = แพทย์สนาม
     .description =
-    Heals nearby infantry.
-       Unarmed
+    รักษาทหารราบใกล้เคียง
+       ไม่มีอาวุธ
 
 actor-jumpjet =
-    .name = Jump Jet Infantry
+    .name = ทหารไอพ่น (Jump Jet)
     .description =
-    Airborne soldiers.
-       Strong vs Infantry and Aircraft
-       Weak vs Vehicles
+    ทหารลอยฟ้า
+       ได้เปรียบ: ทหารราบ และ อากาศยาน
+       เสียเปรียบ: ยานเกราะ
 
-actor-jumpjet-husk-name = Jump Jet Infantry
+actor-jumpjet-husk-name = ทหารไอพ่น
 
 actor-ghost =
-    .name = Ghost Stalker
+    .name = โกสต์สตอล์กเกอร์ (Ghost Stalker)
     .description =
-    Elite commando infantry with a railgun
-    and C4.
-    Only one can be trained at a time.
-       Strong vs Infantry and Buildings
-       Weak vs Vehicles and Aircraft
-       Special Ability: Destroy Building with C4
-
+    หน่วยคอมมานโดชั้นยอดพร้อมปืนเรลกันและระเบิด C4
+    ฝึกได้ครั้งละ 1 คนเท่านั้น
+       ได้เปรียบ: ทหารราบ และ สิ่งก่อสร้าง
+       เสียเปรียบ: ยานเกราะ และ อากาศยาน
+       ความสามารถพิเศษ: ทำลายสิ่งก่อสร้างด้วย C4
 
 ## gdi-structures.yaml
 actor-gapowr =
-    .name = GDI Power Plant
+    .name = โรงไฟฟ้า GDI
     .description =
-    Provides power for other structures.
+    จ่ายพลังงานไฟฟ้าให้สิ่งก่อสร้างอื่น
 
-actor-gapowr-socket-name = GDI Power Plant socket
+actor-gapowr-socket-name = ช่องต่อโรงไฟฟ้า GDI
 
 actor-gapowrup =
-    .name = Power Turbine
+    .name = กังหันพลังงาน (Power Turbine)
     .description =
-    Provides extra power generation.
+    เพิ่มกำลังการผลิตไฟฟ้า
 
 actor-gapile =
-    .name = GDI Barracks
+    .name = ค่ายทหาร GDI
     .description =
-    Produces infantry.
+    ผลิตทหารราบ
 
 actor-gaweap =
-    .name = GDI War Factory
+    .name = โรงงานอาวุธ GDI
     .description =
-    Produces vehicles.
+    ผลิตยานเกราะ
 
 actor-gahpad =
-    .name = Helipad
+    .name = ลานจอดเฮลิคอปเตอร์
     .description =
-    Produces, rearms and
-    repairs helicopters.
+    ผลิต เติมกระสุน และซ่อมแซมอากาศยาน
 
 actor-gadept =
-    .name = Service Depot
+    .name = ศูนย์ซ่อมบำรุง
     .description =
-    Repairs or sells vehicles and aircraft.
+    ซ่อมแซมหรือขายยานเกราะและอากาศยาน
 
 actor-garadr =
-    .name = GDI Radar
+    .name = หอเรดาร์ GDI
     .description =
-    Provides an overview of the battlefield.
-    Can detect cloaked units.
-    Requires power to operate.
+    เปิดแผนที่ภาพรวมของสนามรบ
+    สามารถตรวจจับยูนิตล่องหนได้
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
 
 actor-gatech =
-    .name = GDI Tech Center
+    .name = ศูนย์เทคโนโลยี GDI
     .description =
-    Provides access to advanced GDI technologies.
+    ปลดล็อกเทคโนโลยีขั้นสูงของ GDI
 
 actor-gaplug =
-    .name = GDI Upgrade Center
+    .name = ศูนย์อัปเกรด GDI
     .description =
-    Can be upgraded for additional technology.
-    .ioncannonpower-name = Ion Cannon
-    .ioncannonpower-description = Initiates an Ion Cannon strike.
-    Applies instant damage to a small area.
-    .droppodspower-name = Drop Pods
-    .droppodspower-description = Drop Pod reinforcements.
-    A small team of elite soldiers make an orbital drop
-    at the target location.
-    .produceactorpower-name = Hunter Seeker
-    .produceactorpower-description = Drones that seek and destroy enemy targets.
+    สามารถอัปเกรดเพื่อเพิ่มเทคโนโลยีได้
+    .ioncannonpower-name = ปืนใหญ่ไอออน (Ion Cannon)
+    .ioncannonpower-description = ยิงลำแสงไอออนทำลายล้างในพื้นที่ขนาดเล็ก
+    .droppodspower-name = ดรอปพอด (Drop Pods)
+    .droppodspower-description = ส่งกำลังเสริมทหารชั้นยอดลงมาจากวงโคจร
+    .produceactorpower-name = โดรน Hunter Seeker
+    .produceactorpower-description = โดรนติดตามและทำลายเป้าหมายศัตรู
 
 actor-gafire =
-    .name = Firestorm Generator
+    .name = เครื่องกำเนิดเกราะ Firestorm
     .description =
-    Building that grants access to the Firestorm device.
-    .firestormpower-name = Firestorm Defense
+    สิ่งก่อสร้างที่เปิดใช้งานระบบป้องกัน Firestorm
+    .firestormpower-name = เกราะป้องกัน Firestorm
     .firestormpower-description =
-    Raises the Firestorm Wall for a limited time.
-    Destroys anything caught in the barrier.
+    เปิดกำแพงพลังงาน Firestorm ชั่วคราว
+    ทำลายทุกสิ่งที่สัมผัสโดน
 
-actor-gaplug-socket-ioncannon-name = GDI Upgrade Center socket
-actor-gaplug-socket-hunterseeker-name = GDI Upgrade Center socket
+actor-gaplug-socket-ioncannon-name = ช่องต่อศูนย์อัปเกรด GDI
+actor-gaplug-socket-hunterseeker-name = ช่องต่อศูนย์อัปเกรด GDI
 
 actor-gaplug2 =
-    .name = Seeker Control
+    .name = ระบบควบคุม Seeker
     .description =
-    Unlocks the hunter-seeker droid.
+    ปลดล็อกโดรน Hunter-Seeker
 
 actor-gaplug3 =
-    .name = Ion Cannon Uplink
+    .name = สถานีเชื่อมต่อ Ion Cannon
     .description =
-    Unlocks the Ion Cannon.
+    ปลดล็อกปืนใหญ่ไอออน
 
 actor-gaplug4 =
-    .name = Drop Pod Node
+    .name = สถานีเชื่อมต่อ Drop Pod
     .description =
-    Unlocks Drop Pod Reinforcements.
+    ปลดล็อกกำลังเสริม Drop Pod
 
 ## gdi-support.yaml
 actor-gawall =
-    .name = Concrete Wall
+    .name = กำแพงคอนกรีต
     .description =
-    Stops infantry and blocks enemy fire
-    Can NOT be crushed by tanks.
+    สกัดกั้นทหารราบและป้องกันกระสุนศัตรู
+    ไม่สามารถถูกรถถังบดทับได้
 
 actor-gafsdf =
-    .name = Firestorm Wall
+    .name = กำแพง Firestorm
     .description =
-    Passable while dormant. Becomes an impassable
-    barrier that destroys anything it touches while
-    the Firestorm Defense is active.
-    Requires a Firestorm Generator.
+    เดินผ่านได้เมื่อปิดอยู่ และจะกลายเป็นกำแพงทำลายล้างเมื่อเปิดระบบ Firestorm Defense
+    ต้องมีเครื่องกำเนิดเกราะ Firestorm
 
-actor-gagate-a-name = GDI Gate
-actor-gagate-b-name = GDI Gate
+actor-gagate-a-name = ประตูฐาน GDI
+actor-gagate-b-name = ประตูฐาน GDI
 
 actor-gactwr =
-    .name = Component Tower
+    .name = หอคอยป้อมปืน (Component Tower)
     .description =
-    Modular tower for base defenses.
+    หอคอยอเนกประสงค์สำหรับติดตั้งป้อมป้องกันฐาน
 
-actor-gactwr-socket-name = Component Tower (unupgraded)
+actor-gactwr-socket-name = หอคอยป้อมปืน (ยังไม่อัปเกรด)
 
 actor-gavulc =
-    .name = Vulcan Tower
+    .name = ป้อมปืนกล Vulcan
     .description =
-    Basic base defense.
-    Does not require power to operate.
-       Strong vs Infantry and Light armor
-       Weak vs Aircraft
+    ป้อมป้องกันฐานพื้นฐาน
+    ไม่ต้องใช้พลังงานไฟฟ้า
+       ได้เปรียบ: ทหารราบ และ เกราะเบา
+       เสียเปรียบ: อากาศยาน
 
 actor-garock =
-    .name = RPG Upgrade
+    .name = ป้อมจรวด RPG
     .description =
-    GDI Advanced base defense.
-    Does not require power to operate.
-       Strong vs Armored ground units
-       Weak vs Aircraft
+    ป้อมป้องกันฐานขั้นสูงของ GDI
+    ไม่ต้องใช้พลังงานไฟฟ้า
+       ได้เปรียบ: ยูนิตภาคพื้นดินเกราะหนัก
+       เสียเปรียบ: อากาศยาน
 
 actor-gacsam =
-    .name = SAM Upgrade
+    .name = ป้อมขีปนาวุธ SAM
     .description =
-    GDI Anti-Air base defense.
-    Does not require power to operate.
-       Strong vs Aircraft
-       Weak vs Ground units
+    ป้อมป้องกันภัยทางอากาศของ GDI
+    ไม่ต้องใช้พลังงานไฟฟ้า
+       ได้เปรียบ: อากาศยาน
+       เสียเปรียบ: ยูนิตภาคพื้นดิน
 
 ## gdi-vehicles.yaml
 actor-apc =
-    .name = Amphibious APC
+    .name = รถหุ้มเกราะสะเทินน้ำสะเทินบก
     .description =
-    Armored infantry transport.
-    Can move on water.
-       Unarmed
+    รถลำเลียงทหารราบเกราะหนา
+    สามารถเคลื่อนที่บนน้ำได้
+       ไม่มีอาวุธ
 
 actor-hvr =
-    .name = Hover MLRS
+    .name = รถสะเทินน้ำสะเทินบกติดจรวด (Hover MLRS)
     .description =
-    Hovering vehicle with
-    long-range missiles.
-       Strong vs Vehicles and Aircraft
-       Weak vs Infantry
+    ยานโฮเวอร์คราฟต์ติดขีปนาวุธระยะไกล
+       ได้เปรียบ: ยานเกราะ และ อากาศยาน
+       เสียเปรียบ: ทหารราบ
 
 actor-smech =
-    .name = Wolverine
+    .name = หุ่นรบ Wolverine
     .description =
-    Anti-personnel walker.
-       Strong vs Infantry and Light armor
-       Weak vs Vehicles and Aircraft
+    หุ่นรบต่อต้านทหารราบ
+       ได้เปรียบ: ทหารราบ และ เกราะเบา
+       เสียเปรียบ: ยานเกราะ และ อากาศยาน
 
 actor-mmch =
-    .name = Titan
+    .name = หุ่นรบ Titan
     .description =
-    General purpose mechanized walker.
-       Strong vs Vehicles
-       Weak vs Infantry and Aircraft
+    หุ่นรบหลักอเนกประสงค์
+       ได้เปรียบ: ยานเกราะ
+       เสียเปรียบ: ทหารราบ และ อากาศยาน
 
 actor-hmec =
-    .name = Mammoth Mk. II
+    .name = หุ่นรบยักษ์ Mammoth Mk. II
     .description =
-    Slow, heavily armored walker.
-    Maximum of one can be built.
-    Armed with dual railguns and rocket launchers.
-       Strong vs Infantry, Vehicles, Aircraft and Buildings
-       Weak vs Nothing
+    หุ่นรบเกราะหนาเคลื่อนที่ช้า
+    สร้างได้สูงสุด 1 ตัว
+    ติดปืนเรลกันคู่และเครื่องยิงจรวด
+       ได้เปรียบ: ทหารราบ, ยานเกราะ, อากาศยาน และ สิ่งก่อสร้าง
+       เสียเปรียบ: ไม่มี
 
 actor-sonic =
-    .name = Disruptor
+    .name = รถถังคลื่นเสียง (Disruptor)
     .description =
-    Armored high-tech vehicle with
-    long-range and sonic armament.
-       Strong vs Infantry, Vehicles and Buildings
-       Weak vs Aircraft
+    ยานเกราะไฮเทคติดอาวุธคลื่นเสียงระยะไกล
+       ได้เปรียบ: ทหารราบ, ยานเกราะ และ สิ่งก่อสร้าง
+       เสียเปรียบ: อากาศยาน
 
 actor-jugg =
-    .name = Juggernaut
-    .deployed-name = Juggernaut (deployed)
+    .name = หุ่นปืนใหญ่ Juggernaut
+    .deployed-name = หุ่นปืนใหญ่ Juggernaut (ตั้งฐานยิง)
     .description =
-    Mobile Artillery Mech.
-    Must be deployed in order to shoot.
-       Strong vs Ground units
-       Weak vs Aircraft
+    หุ่นรบปืนใหญ่เคลื่อนที่
+    ต้องกางฐานก่อนจึงจะยิงได้
+       ได้เปรียบ: ยูนิตภาคพื้นดิน
+       เสียเปรียบ: อากาศยาน
 
 actor-mobilemp =
-    .name = Mobile EMP Cannon
+    .name = รถปืนใหญ่ EMP เคลื่อนที่
     .description =
-    Fires a pulse blast which disables
-    all mechanical units in the area.
+    ยิงคลื่นแม่เหล็กไฟฟ้าทำให้ยูนิตเครื่องจักรทั้งหมดในพื้นที่หยุดทำงานชั่วคราว
 
 ## husks.yaml
-actor-dshp-husk-name = Dropship
-actor-orca-husk-name = Orca Fighter
-actor-orcab-husk-name = Orca Bomber
-actor-orcatran-husk-name = Orca Transport
-actor-trnsport-husk-name = Carryall
-actor-scrin-husk-name = Banshee Fighter
-actor-apache-husk-name = Harpy
+actor-dshp-husk-name = ยานส่งกำลัง (Dropship)
+actor-orca-husk-name = เครื่องบินรบ Orca
+actor-orcab-husk-name = เครื่องบินทิ้งระเบิด Orca
+actor-orcatran-husk-name = ยานลำเลียง Orca
+actor-trnsport-husk-name = ยานลำเลียง Carryall
+actor-scrin-husk-name = เครื่องบินรบ Banshee
+actor-apache-husk-name = เฮลิคอปเตอร์ Harpy
 
 ## misc.yaml
-actor-mpspawn-name = (multiplayer starting point)
-actor-waypoint-name = (waypoint for scripted behavior)
-actor-camera-name = (reveals area to owner)
+actor-mpspawn-name = (จุดเกิดผู้เล่นหลายคน)
+actor-waypoint-name = (จุดนำทางสำหรับสคริปต์)
+actor-camera-name = (เปิดเผยพื้นที่ให้เจ้าของ)
 
 ## nod-infantry.yaml
 actor-e3 =
-    .name = Rocket Infantry
+    .name = ทหารยิงจรวด
     .description =
-    Anti-tank infantry.
-       Strong vs Vehicles, Aircraft and Buildings
-       Weak vs Infantry
+    ทหารราบต่อต้านรถถัง
+       ได้เปรียบ: ยานเกราะ, อากาศยาน และ สิ่งก่อสร้าง
+       เสียเปรียบ: ทหารราบ
 
 actor-cyborg =
-    .name = Cyborg Infantry
+    .name = ทหารไซบอร์ก (Cyborg)
     .description =
-    Cybernetic infantry unit.
-       Strong vs Infantry and Light armor
-       Weak vs Vehicles and Aircraft
+    หน่วยทหารราบไซเบอร์เนติกส์
+       ได้เปรียบ: ทหารราบ และ เกราะเบา
+       เสียเปรียบ: ยานเกราะ และ อากาศยาน
 
 actor-cyc2 =
-    .name = Cyborg Commando
+    .name = ไซบอร์กคอมมานโด
     .description =
-    Elite cybernetic infantry unit.
-    Maximum of one can be built.
-       Strong vs Infantry, Vehicles and Buildings
-       Weak vs Aircraft
+    หน่วยไซบอร์กชั้นยอด
+    สร้างได้สูงสุด 1 ตัว
+       ได้เปรียบ: ทหารราบ, ยานเกราะ และ สิ่งก่อสร้าง
+       เสียเปรียบ: อากาศยาน
 
 actor-mhijack =
-    .name = Mutant Hijacker
+    .name = โจรกลายพันธุ์ (Mutant Hijacker)
     .description =
-    Hijacks enemy vehicles.
-       Unarmed
+    จี้ยึดยานเกราะของศัตรู
+       ไม่มีอาวุธ
 
 ## nod-structures.yaml
 actor-napowr =
-    .name = Nod Power Plant
+    .name = โรงไฟฟ้า Nod
     .description =
-    Provides power to other structures.
+    จ่ายพลังงานไฟฟ้าให้สิ่งก่อสร้างอื่น
 
 actor-naapwr =
-    .name = Nod Advanced Power Plant
+    .name = โรงไฟฟ้าขั้นสูง Nod
     .description =
-    Provides twice as much power as a Power Plant.
+    จ่ายพลังงานไฟฟ้าเป็นสองเท่าของโรงไฟฟ้าปกติ
 
 actor-nahand =
-    .name = Hand of Nod
+    .name = วิหารแห่ง Nod (Hand of Nod)
     .description =
-    Produces infantry.
+    ผลิตทหารราบ
 
 actor-naweap =
-    .name = Nod War Factory
+    .name = โรงงานอาวุธ Nod
     .description =
-    Produces vehicles.
+    ผลิตยานเกราะ
 
 actor-nahpad =
-    .name = Helipad
+    .name = ลานจอดเฮลิคอปเตอร์
     .description =
-    Produces, rearms and
-    repairs helicopters.
+    ผลิต เติมกระสุน และซ่อมแซมอากาศยาน
 
 actor-naradr =
-    .name = Nod Radar
+    .name = หอเรดาร์ Nod
     .description =
-    Provides an overview of the battlefield.
-    Detects cloaked units.
-    Requires power to operate.
+    เปิดแผนที่ภาพรวมของสนามรบ
+    ตรวจจับยูนิตล่องหนได้
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
 
 actor-natech =
-    .name = Nod Tech Center
+    .name = ศูนย์เทคโนโลยี Nod
     .description =
-    Provides access to advanced Nod technologies.
+    ปลดล็อกเทคโนโลยีขั้นสูงของ Nod
 
 actor-nastlh =
-    .name = Stealth Generator
+    .name = เครื่องกำเนิดสนามล่องหน (Stealth Generator)
     .description =
-    Generates a cloaking field
-    to hide your forces from the enemy.
+    สร้างสนามพลังพรางตัวเพื่อซ่อนกองกำลังของคุณจากศัตรู
 
 actor-natmpl =
-    .name = Temple of Nod
+    .name = วิหารใหญ่แห่ง Nod (Temple of Nod)
     .description =
-    Provides access to advanced Nod technologies.
-    .produceactorpower-name = Hunter Seeker
-    .produceactorpower-description = Releases a drone that seeks and destroys the enemy target.
+    ปลดล็อกเทคโนโลยีขั้นสูงของ Nod
+    .produceactorpower-name = โดรน Hunter Seeker
+    .produceactorpower-description = ปล่อยโดรนติดตามและทำลายเป้าหมายศัตรู
 
 actor-namisl =
-    .nukepower-name = Cluster Missile
+    .nukepower-name = ขีปนาวุธคลัสเตอร์ (Cluster Missile)
     .description =
-    Launches a devastating missile
-    at a target location.
-    Requires power to operate.
-    Maximum of one can be built.
-    .name = Nod Missile Silo
-    .nukepower-description = Launches an explosive cluster warhead
-    at a target location.
+    ยิงขีปนาวุธทำลายล้างสูงไปยังตำแหน่งเป้าหมาย
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
+    สร้างได้สูงสุด 1 แห่ง
+    .name = ไซโลขีปนาวุธ Nod
+    .nukepower-description = ยิงหัวรบคลัสเตอร์ระเบิดไปยังตำแหน่งเป้าหมาย
 
 actor-nawast =
-    .name = Waste Refinery
+    .name = โรงแปรรูปของเสีย
     .description =
-    Processes Veins
-    into usable resources.
-    Maximum of one can be built.
+    แปรรูปเถาวัลย์ไทบีเรียมเป็นทรัพยากรที่ใช้งานได้
+    สร้างได้สูงสุด 1 แห่ง
 
 ## nod-support.yaml
 actor-nawall =
-    .name = Concrete Wall
+    .name = กำแพงคอนกรีต
     .description =
-    Stops infantry and blocks enemy fire.
-    Can NOT be crushed by tanks.
+    สกัดกั้นทหารราบและป้องกันกระสุนศัตรู
+    ไม่สามารถถูกรถถังบดทับได้
 
-actor-nagate-a-name = Nod Gate
-actor-nagate-b-name = Nod Gate
+actor-nagate-a-name = ประตูฐาน Nod
+actor-nagate-b-name = ประตูฐาน Nod
 
 actor-napost =
-    .name = Laser Fence
+    .name = รั้วเลเซอร์
     .description =
-    Stops infantry and blocks enemy fire.
-    Can NOT be crushed by tanks.
+    สกัดกั้นทหารราบและป้องกันกระสุนศัตรู
+    ไม่สามารถถูกรถถังบดทับได้
 
-actor-nafnce-name = Laser Fence
+actor-nafnce-name = รั้วเลเซอร์
 
 actor-nalasr =
-    .name = Laser Turret
+    .name = ป้อมปืนเลเซอร์
     .description =
-    Basic base defense.
-    Requires power to operate.
-       Strong vs Ground units
-       Weak vs Aircraft
+    ป้อมป้องกันฐานพื้นฐาน
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
+       ได้เปรียบ: ยูนิตภาคพื้นดิน
+       เสียเปรียบ: อากาศยาน
 
 actor-naobel =
-    .name = Obelisk of Light
+    .name = เสาแสง Obelisk of Light
     .description =
-    Advanced base defense.
-    Requires power to operate.
-       Strong vs Ground units
-       Weak vs Aircraft
+    ป้อมป้องกันฐานขั้นสูง
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
+       ได้เปรียบ: ยูนิตภาคพื้นดิน
+       เสียเปรียบ: อากาศยาน
 
 actor-nasam =
-    .name = S.A.M. Site
+    .name = ฐานยิงขีปนาวุธ S.A.M.
     .description =
-    Nod Anti-Air base defense.
-    Requires power to operate.
-       Strong vs Aircraft
-       Weak vs Ground units
+    ป้อมป้องกันภัยทางอากาศของ Nod
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
+       ได้เปรียบ: อากาศยาน
+       เสียเปรียบ: ยูนิตภาคพื้นดิน
 
 ## nod-vehicles.yaml
 actor-bggy =
-    .name = Attack Buggy
+    .name = รถบั๊กกี้จู่โจม
     .description =
-    Fast scout and anti-infantry vehicle.
-       Strong vs Infantry and Light armor
-       Weak vs Vehicles and Aircraft
+    รถลาดตระเวนความเร็วสูงต่อต้านทหารราบ
+       ได้เปรียบ: ทหารราบ และ เกราะเบา
+       เสียเปรียบ: ยานเกราะ และ อากาศยาน
 
 actor-bike =
-    .name = Attack Cycle
+    .name = มอเตอร์ไซค์จู่โจม
     .description =
-    Fast scout vehicle with rockets.
-       Strong vs Vehicles
-       Weak vs Infantry and Aircraft
+    รถสอดแนมความเร็วสูงติดจรวด
+       ได้เปรียบ: ยานเกราะ
+       เสียเปรียบ: ทหารราบ และ อากาศยาน
 
 actor-ttnk =
-    .name = Tick Tank
-    .deployed-name = Tick Tank (deployed)
+    .name = รถถัง Tick Tank
+    .deployed-name = รถถัง Tick Tank (กางป้อม)
     .description =
-    Nod's main battle tank.
-    Can deploy to gain extra protection.
-       Strong vs Vehicles
-       Weak vs Infantry and Aircraft
+    รถถังหลักของ Nod
+    สามารถกางฐานปักหลักเพื่อเพิ่มเกราะป้องกันได้
+       ได้เปรียบ: ยานเกราะ
+       เสียเปรียบ: ทหารราบ และ อากาศยาน
 
 actor-art2 =
-    .name = Artillery
-    .deployed-name = Artillery (deployed)
+    .name = รถปืนใหญ่ (Artillery)
+    .deployed-name = รถปืนใหญ่ (ตั้งฐานยิง)
     .description =
-    Mobile Artillery.
-    Needs to be deployed in order to shoot.
-       Strong vs Ground units
-       Weak vs Aircraft
+    ปืนใหญ่อัตตาจร
+    ต้องกางฐานก่อนจึงจะยิงได้
+       ได้เปรียบ: ยูนิตภาคพื้นดิน
+       เสียเปรียบ: อากาศยาน
 
 actor-repair =
-    .name = Mobile Repair Vehicle
+    .name = รถซ่อมบำรุงเคลื่อนที่
     .description =
-    Repairs nearby vehicles.
-       Unarmed
+    ซ่อมแซมยานเกราะใกล้เคียง
+       ไม่มีอาวุธ
 
 actor-weed =
-    .name = Weed Eater
+    .name = รถเก็บเกี่ยวเถาไทบีเรียม (Weed Eater)
     .description =
-    Collects Tiberium veins for processing.
-       Unarmed
+    เก็บเกี่ยวเถาวัลย์ไทบีเรียมเพื่อนำไปแปรรูป
+       ไม่มีอาวุธ
 
 actor-sapc =
-    .name = Subterranean APC
+    .name = รถลำเลียงพลใต้ดิน
     .description =
-    Troop transport capable of moving
-    underground to avoid detection.
-       Unarmed
+    รถลำเลียงพลที่มุดดินเคลื่อนที่ได้เพื่อหลบเลี่ยงการตรวจจับ
+       ไม่มีอาวุธ
 
 actor-subtank =
-    .name = Devil's Tongue
+    .name = รถถังพ่นไฟใต้ดิน (Devil's Tongue)
     .description =
-    Subterranean Flame Tank
-    with the ability to move underground.
-       Strong vs Infantry and Buildings
-       Weak vs Tanks and Aircraft
+    รถถังพ่นไฟที่สามารถมุดดินเคลื่อนที่ได้
+       ได้เปรียบ: ทหารราบ และ สิ่งก่อสร้าง
+       เสียเปรียบ: รถถัง และ อากาศยาน
 
 actor-stnk =
-    .name = Stealth Tank
+    .name = รถถังล่องหน (Stealth Tank)
     .description =
-    Lightly armored tank equipped with a personal
-    stealth generator. Armed with missiles.
-    Visible to infantry at close range.
-       Strong vs Vehicles and Aircraft
-       Weak vs Infantry
+    รถถังเกราะเบาติดเครื่องพรางตัวและขีปนาวุธ
+    ถูกมองเห็นได้เมื่อทหารราบเข้าใกล้
+       ได้เปรียบ: ยานเกราะ และ อากาศยาน
+       เสียเปรียบ: ทหารราบ
 
 actor-sgen =
-    .name = Mobile Stealth Generator
-    .deployed-name = Mobile Stealth Generator (deployed)
+    .name = รถสร้างสนามล่องหนเคลื่อนที่
+    .deployed-name = รถสร้างสนามล่องหน (กางฐาน)
     .description =
-    Able to cloak units once deployed.
-       Unarmed
+    สามารถพรางตัวยูนิตใกล้เคียงเมื่อกางฐาน
+       ไม่มีอาวุธ
 
 ## shared-infantry.yaml
 actor-e1 =
-    .name = Light Infantry
+    .name = ทหารราบเบา
     .description =
-    General-purpose infantry.
-       Strong vs Infantry
-       Weak vs Vehicles and Aircraft
+    ทหารราบอเนกประสงค์
+       ได้เปรียบ: ทหารราบ
+       เสียเปรียบ: ยานเกราะ และ อากาศยาน
 
 actor-engineer =
-    .name = Engineer
+    .name = วิศวกร
     .description =
-    Infiltrates and captures enemy structures.
-       Unarmed
+    แทรกซึมและยึดสิ่งก่อสร้างศัตรู
+       ไม่มีอาวุธ
 
 ## shared-structures.yaml
 actor-gacnst =
-    .name = Construction Yard
+    .name = ศูนย์ก่อสร้าง
     .description =
-    Builds base structures.
+    ก่อสร้างสิ่งก่อสร้างของฐาน
 
 actor-proc =
-    .name = Tiberium Refinery
+    .name = โรงกลั่นไทบีเรียม
     .description =
-    Processes raw Tiberium
-    into usable resources.
+    แปรรูปแร่ไทบีเรียมดิบเป็นทรัพยากรที่ใช้งานได้
 
 actor-gasilo =
-    .name = Silo
+    .name = คลังเก็บ (Silo)
     .description =
-    Stores excess Tiberium.
+    เก็บแร่ไทบีเรียมส่วนเกิน
 
-actor-anypower-name = Power Generation
-actor-barracks-name = Infantry Production
-actor-factory-name = Vehicle Production
-actor-radar-name = Radar
-actor-tech-name = Tech Center
+actor-anypower-name = แหล่งผลิตไฟฟ้า
+actor-barracks-name = อาคารฝึกทหารราบ
+actor-factory-name = โรงงานผลิตยานเกราะ
+actor-radar-name = เรดาร์
+actor-tech-name = ศูนย์เทคโนโลยี
 
 ## shared-support.yaml
 actor-napuls =
-    .name = EMP Cannon
+    .name = ปืนใหญ่ EMP
     .description =
-    Disables mechanical units in an area.
-    Requires power to operate.
+    หยุดการทำงานของยูนิตเครื่องจักรในพื้นที่
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
     .attackorderpower-name = EMP
-    .attackorderpower-description = Fires a pulse blast that disables
-    all mechanical units in the area.
+    .attackorderpower-description = ยิงคลื่นแม่เหล็กไฟฟ้าทำให้ยูนิตเครื่องจักรทั้งหมดในพื้นที่หยุดทำงาน
 
 ## shared-vehicles.yaml
 actor-mcv =
-    .name = Mobile Construction Vehicle
+    .name = รถศูนย์ก่อสร้างเคลื่อนที่ (MCV)
     .description =
-    Deploys into a Construction Yard.
-      Unarmed
+    กางออกเพื่อตั้งเป็นศูนย์ก่อสร้าง
+      ไม่มีอาวุธ
 
 actor-harv =
-    .name = Harvester
+    .name = รถเก็บแร่ (Harvester)
     .description =
-    Collects Tiberium for processing.
-       Unarmed
+    เก็บแร่ไทบีเรียมเพื่อนำไปแปรรูป
+       ไม่มีอาวุธ
 
 actor-lpst =
-    .name = Mobile Sensor Array
-    .deployed-name = Mobile Sensor Array (deployed)
+    .name = รถเรดาร์ตรวจจับเคลื่อนที่
+    .deployed-name = รถเรดาร์ตรวจจับเคลื่อนที่ (กางฐาน)
     .description =
-    Detects cloaked and subterranean
-    units when deployed.
-       Unarmed
+    ตรวจจับยูนิตล่องหนและยูนิตใต้ดินเมื่อกางฐาน
+       ไม่มีอาวุธ
 
 ## trees.yaml
-actor-bigblue-name = Large Blue Tiberium Crystal
-actor-veinhole-name = Veinhole
-meta-tibflora-name = Tiberian Flora
+actor-bigblue-name = ผลึกไทบีเรียมสีน้ำเงินขนาดใหญ่
+actor-veinhole-name = หลุมเถาวัลย์ไทบีเรียม (Veinhole)
+meta-tibflora-name = พืชพันธุ์ไทบีเรียม
 
 ## Civilian Tech
 actor-cahosp =
-    .name = Civilian Hospital
-    .captured-desc = Provides infantry with self-healing.
-    .capturable-desc = Capture to enable self-healing for infantry.
+    .name = โรงพยาบาลพลเรือน
+    .captured-desc = ทำให้ทหารราบฟื้นฟูพลังชีวิตได้เอง
+    .capturable-desc = ยึดเพื่อเปิดใช้งานการฟื้นฟูพลังชีวิตให้ทหารราบ
 
 ## ai.yaml
 bot-test-ai =
-    .name = Test AI
+    .name = บอททดสอบ (Test AI)
 
 ## map-generators.yaml
-label-random-map = Random Map
-label-clear-map-generator-option-tile = Tile
+label-random-map = สุ่มแผนที่
+label-clear-map-generator-option-tile = พื้นผิว
 label-clear-map-generator-choice-tile-clear =
-   .label = Clear
+   .label = พื้นดินโล่ง
 label-clear-map-generator-choice-tile-snow =
-   .label = Snow
+   .label = หิมะ
 label-clear-map-generator-choice-tile-blank =
-   .label = Blank
+   .label = ว่างเปล่า
 label-clear-map-generator-choice-tile-rough =
-   .label = Rough
+   .label = ขรุขระ
 label-clear-map-generator-choice-tile-water =
-   .label = Water
+   .label = น้ำ
 label-clear-map-generator-choice-tile-ground01 =
-   .label = Ground 01
+   .label = พื้นดิน 01
 label-clear-map-generator-choice-tile-sand =
-   .label = Sand
+   .label = ทราย
 label-clear-map-generator-choice-tile-green =
-   .label = Green
+   .label = ทุ่งหญ้า
 label-clear-map-generator-choice-tile-pavement =
-   .label = Pavement
+   .label = ถนนคอนกรีต
 label-clear-map-generator-choice-tile-crystal =
-   .label = Crystal
+   .label = ผลึกคริสตัล
 label-clear-map-generator-choice-tile-swamp =
-   .label = Swamp
+   .label = หนองน้ำ
 label-clear-map-generator-choice-tile-rock =
-   .label = Rock
+   .label = หิน
 label-clear-map-generator-choice-tile-bluemold =
-   .label = Blue Mold
+   .label = ราสีน้ำเงิน
 label-clear-map-generator-choice-tile-grey =
-   .label = Grey
+   .label = พื้นสีเทา
 
-label-ts-map-generator-option-seed = Seed
+label-ts-map-generator-option-seed = ค่าสุ่ม (Seed)
 
-label-ts-map-generator-option-terrain-type = Terrain Type
+label-ts-map-generator-option-terrain-type = ประเภทภูมิประเทศ
 label-ts-map-generator-choice-terrain-type-lakes =
-   .label = Lakes
-   .description = Open spaces with moderately sized lakes
+   .label = ทะเลสาบ
+   .description = พื้นที่โล่งที่มีทะเลสาบขนาดกลาง
 label-ts-map-generator-choice-terrain-type-puddles =
-   .label = Puddles
-   .description = Open spaces with small ponds
+   .label = แอ่งน้ำ
+   .description = พื้นที่โล่งที่มีบ่อน้ำขนาดเล็ก
 label-ts-map-generator-choice-terrain-type-gardens =
-   .label = Gardens
-   .description = Featureful terrain with ponds, cliffs, and forests
+   .label = สวนป่าทึบ
+   .description = ภูมิประเทศที่มีบ่อน้ำ หน้าผา และป่าไม้หนาแน่น
 label-ts-map-generator-choice-terrain-type-plots =
-   .label = Plots
-   .description = Loosely-packed terrain with ponds, cliffs, and forests
+   .label = ที่ราบสลับป่า
+   .description = ภูมิประเทศโปร่ง มีบ่อน้ำ หน้าผา และป่าไม้
 label-ts-map-generator-choice-terrain-type-plains =
-   .label = Plains
-   .description = Open spaces with sparse trees and cliffs
+   .label = ที่ราบ
+   .description = พื้นที่โล่งมีต้นไม้และหน้าผาประปราย
 label-ts-map-generator-choice-terrain-type-parks =
-   .label = Parks
-   .description = Open spaces with light forestry and occasional cliffs
+   .label = ทุ่งโปร่ง
+   .description = พื้นที่โล่งมีป่าไม้บางเบาและหน้าผาเล็กน้อย
 label-ts-map-generator-choice-terrain-type-woodlands =
-   .label = Woodlands
-   .description = Moderate forestry with occasional cliffs
+   .label = ป่าไม้
+   .description = ป่าไม้ปานกลางพร้อมหน้าผาบางส่วน
 label-ts-map-generator-choice-terrain-type-overgrown =
-   .label = Overgrown
-   .description = Narrow passages, dense forestry and moderate cliffs
+   .label = ป่ารกทึบ
+   .description = ทางเดินแคบ ป่าไม้หนาแน่น และหน้าผาปานกลาง
 label-ts-map-generator-choice-terrain-type-rocky =
-   .label = Rocky
-   .description = Moderate cliffs with light forestry
+   .label = โขดหิน
+   .description = หน้าผาปานกลางพร้อมป่าไม้บางเบา
 label-ts-map-generator-choice-terrain-type-mountains =
-   .label = Mountains
-   .description = Many long cliffs
+   .label = ภูเขา
+   .description = มีหน้าผายาวจำนวนมาก
 label-ts-map-generator-choice-terrain-type-mountain-lakes =
-   .label = Mountain Lakes
-   .description = Lakes and many long cliffs
+   .label = ทะเลสาบภูเขา
+   .description = มีทะเลสาบและหน้าผายาวจำนวนมาก
 
-label-ts-map-generator-option-symmetry = Symmetry
+label-ts-map-generator-option-symmetry = ความสมมาตร
 label-ts-map-generator-choice-mirror-none =
-   .label = None
+   .label = ไม่มี
 label-ts-map-generator-choice-symmetry-mirror-horizontal =
-   .label = Mirror Horizontal
+   .label = สะท้อนแนวนอน
 label-ts-map-generator-choice-symmetry-mirror-vertical =
-   .label = Mirror Vertical
+   .label = สะท้อนแนวตั้ง
 label-ts-map-generator-choice-symmetry-mirror-diagonal-tl =
-   .label = Mirror Diagonal (Top-Left)
+   .label = สะท้อนแนวทแยง (บนซ้าย)
 label-ts-map-generator-choice-symmetry-mirror-diagonal-tr =
-   .label = Mirror Diagonal (Top-Right)
+   .label = สะท้อนแนวทแยง (บนขวา)
 label-ts-map-generator-choice-symmetry-mirror-2-rotations =
-   .label = 2 Rotations
+   .label = หมุนสมมาตร 2 ด้าน
 label-ts-map-generator-choice-symmetry-mirror-3-rotations =
-   .label = 3 Rotations
+   .label = หมุนสมมาตร 3 ด้าน
 label-ts-map-generator-choice-symmetry-mirror-4-rotations =
-   .label = 4 Rotations
+   .label = หมุนสมมาตร 4 ด้าน
 label-ts-map-generator-choice-symmetry-mirror-5-rotations =
-   .label = 5 Rotations
+   .label = หมุนสมมาตร 5 ด้าน
 label-ts-map-generator-choice-symmetry-mirror-6-rotations =
-   .label = 6 Rotations
+   .label = หมุนสมมาตร 6 ด้าน
 label-ts-map-generator-choice-symmetry-mirror-7-rotations =
-   .label = 7 Rotations
+   .label = หมุนสมมาตร 7 ด้าน
 label-ts-map-generator-choice-symmetry-mirror-8-rotations =
-   .label = 8 Rotations
+   .label = หมุนสมมาตร 8 ด้าน
 
-label-ts-map-generator-option-players = Players
+label-ts-map-generator-option-players = จำนวนผู้เล่น
 
-label-ts-map-generator-option-resources = Resources
+label-ts-map-generator-option-resources = แร่ทรัพยากร
 label-ts-map-generator-choice-resources-none =
-   .label = None
+   .label = ไม่มี
 label-ts-map-generator-choice-resources-low =
-   .label = Low
+   .label = น้อย
 label-ts-map-generator-choice-resources-medium =
-   .label = Medium
+   .label = ปานกลาง
 label-ts-map-generator-choice-resources-high =
-   .label = High
+   .label = มาก
 label-ts-map-generator-choice-resources-very-high =
-   .label = Very High
+   .label = มากที่สุด
 label-ts-map-generator-choice-resources-full =
-   .label = Oreful
+   .label = เต็มพื้นที่
 
-label-ts-map-generator-option-buildings = Veinholes
+label-ts-map-generator-option-buildings = หลุมเถาวัลย์ (Veinholes)
 label-ts-map-generator-choice-buildings-none =
-   .label = None
-   .description = No veinholes
+   .label = ไม่มี
+   .description = ไม่มีหลุมเถาวัลย์
 label-ts-map-generator-choice-buildings-veinholes =
-   .label = Veinholes
-   .description = Standard number of veinholes
+   .label = มีหลุมเถาวัลย์
+   .description = จำนวนหลุมเถาวัลย์มาตรฐาน
 label-ts-map-generator-choice-buildings-more-veinholes =
-   .label = More Veinholes
-   .description = Doubled number of veinholes
+   .label = หลุมเถาวัลย์จำนวนมาก
+   .description = จำนวนหลุมเถาวัลย์เป็นสองเท่า
 
-label-ts-map-generator-option-density = Expansion Opportunities
+label-ts-map-generator-option-density = พื้นที่ขยายฐาน
 label-ts-map-generator-choice-density-players =
-   .label = Scale with players
+   .label = ปรับตามจำนวนผู้เล่น
 label-ts-map-generator-choice-density-area-and-players =
-   .label = Scale with size and players
+   .label = ปรับตามขนาดแผนที่และผู้เล่น
 label-ts-map-generator-choice-density-area-very-low =
-   .label = Very Low
+   .label = น้อยมาก
 label-ts-map-generator-choice-density-area-low =
-   .label = Low
+   .label = น้อย
 label-ts-map-generator-choice-density-area-medium =
-   .label = Medium
+   .label = ปานกลาง
 label-ts-map-generator-choice-density-area-high =
-   .label = High
+   .label = มาก
 label-ts-map-generator-choice-density-area-very-high =
-   .label = Very High
+   .label = มากที่สุด
 
-label-ts-map-generator-option-civilian-density = Civilian Density
+label-ts-map-generator-option-civilian-density = ความหนาแน่นเมืองพลเรือน
 label-ts-map-generator-choice-civilian-density-default =
-   .label = Default
+   .label = ค่าเริ่มต้น
 label-ts-map-generator-choice-civilian-density-none =
-   .label = None
+   .label = ไม่มี
 label-ts-map-generator-choice-civilian-density-low =
-   .label = Low
+   .label = น้อย
 label-ts-map-generator-choice-civilian-density-medium =
-   .label = Medium
+   .label = ปานกลาง
 label-ts-map-generator-choice-civilian-density-high =
-   .label = High
+   .label = มาก
 label-ts-map-generator-choice-civilian-density-very-high =
-   .label = Very High
+   .label = มากที่สุด
 label-ts-map-generator-choice-civilian-density-max =
-   .label = Maximum
+   .label = สูงสุด
 
-label-ts-map-generator-option-coastlines = Coastlines
+label-ts-map-generator-option-coastlines = แนวชายฝั่ง
 label-ts-map-generator-choice-coastlines-beaches =
-   .label = Beaches
+   .label = ชายหาด
 label-ts-map-generator-choice-coastlines-sunken-beaches =
-   .label = Sunken Beaches
+   .label = ชายหาดจมน้ำ
 label-ts-map-generator-choice-coastlines-cliffs =
-   .label = Cliffs
+   .label = หน้าผา
 label-ts-map-generator-choice-coastlines-mixed =
-   .label = Mixed
+   .label = ผสมผสาน
 
-label-ts-map-generator-option-deny-walled-areas = Obstruct walled areas
+label-ts-map-generator-option-deny-walled-areas = กั้นพื้นที่ล้อมกำแพง

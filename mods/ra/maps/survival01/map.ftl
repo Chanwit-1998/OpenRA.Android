@@ -1,12 +1,12 @@
 ## rules.yaml
-briefing = 
-    LANDCOM 66 HQS.
-    TOP SECRET.
-    TO: FIELD COMMANDER A34
+briefing =
+    กองบัญชาการ LANDCOM 66 - ลับที่สุด
+    ถึง: ผู้บัญชาการภาคสนาม A34
+
+    โซเวียตเปิดฉากโจมตีหนักที่ตำแหน่งของเรา
+    จงเอาชีวิตรอดและรักษาฐานไว้จนกว่าพันธมิตรฝรั่งเศสจะมาถึง
+
+    รหัสยืนยัน 5593 - จบการสื่อสาร
     
-    SOVIETS HAVE LAUNCHED HEAVY ATTACKS ON OUR POSITION.
-     SURVIVE AND HOLD THE BASE UNTIL OUR FRENCH ALLIES ARRIVE.
     
-    CONFIRMATION CODE 5593.
     
-    TRANSMISSION ENDS.

@@ -44,65 +44,12 @@ Container@LANGUAGE_PANEL:
 					Width: PARENT_WIDTH - 24
 					Height: 40
 					Children:
-						Button@BUTTON_LANG_EN:
+						Button@BUTTON_LANG_TH:
 							X: 10
 							Y: 2
-							Width: 130
+							Width: 180
 							Height: 35
-							Text: button-language-en
-							Font: Bold
-						Button@BUTTON_LANG_PL:
-							X: 150
-							Y: 2
-							Width: 130
-							Height: 35
-							Text: button-language-pl
-							Font: Bold
-						Button@BUTTON_LANG_DE:
-							X: 290
-							Y: 2
-							Width: 130
-							Height: 35
-							Text: button-language-de
-							Font: Bold
-						Button@BUTTON_LANG_ES:
-							X: 430
-							Y: 2
-							Width: 130
-							Height: 35
-							Text: button-language-es
-							Font: Bold
-				Container@ROW_BUTTONS_2:
-					Width: PARENT_WIDTH - 24
-					Height: 40
-					Children:
-						Button@BUTTON_LANG_FR:
-							X: 10
-							Y: 2
-							Width: 130
-							Height: 35
-							Text: button-language-fr
-							Font: Bold
-						Button@BUTTON_LANG_PT:
-							X: 150
-							Y: 2
-							Width: 130
-							Height: 35
-							Text: button-language-pt
-							Font: Bold
-						Button@BUTTON_LANG_IT:
-							X: 290
-							Y: 2
-							Width: 130
-							Height: 35
-							Text: button-language-it
-							Font: Bold
-						Button@BUTTON_LANG_RU:
-							X: 430
-							Y: 2
-							Width: 130
-							Height: 35
-							Text: button-language-ru
+							Text: button-language-th
 							Font: Bold
 				Container@ROW_INFO:
 					Width: PARENT_WIDTH - 24

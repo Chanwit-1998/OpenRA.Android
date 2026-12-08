@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Our latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. 
+briefing =
+    เทคโนโลยีล่าสุดของเรา Chronosphere ถูกเก็บไว้ในสถานีวิจัยนี้ ตัวจับเวลาแสดงเวลาที่การทดลองสำคัญจะเสร็จสิ้น โซเวียตรู้เรื่องนี้แล้วและกำลังบุกเข้ามา
+
+    ปกป้อง Chronosphere และศูนย์วิจัยขั้นสูง ตรวจสอบให้แน่ใจว่าฐานมีไฟฟ้าเพียงพอเมื่อหมดเวลา!
     
-    Protect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!

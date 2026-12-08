@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    GDI has established a prison camp, where they are detaining some of the local political leaders.
+briefing =
+    ฝ่าย GDI ได้ตั้งค่ายกักกันเพื่อคุมขังผู้นำทางการเมืองท้องถิ่นบางคน
+
+    เคน (Kane) ต้องการปลดปล่อยผู้บริสุทธิ์เหล่านี้
+
+    ทำลายกองกำลัง GDI และยึดเรือนจำ ห้ามทำลายเรือนจำเด็ดขาด
     
-    Kane wishes to liberate these victims.
     
-    Destroy the GDI forces and capture the prison, do not destroy it.

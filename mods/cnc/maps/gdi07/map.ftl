@@ -1,8 +1,9 @@
 ## rules.yaml
-briefing = 
-    Previous mission objective not complete.
-    Airfield was to be targeted. 
+briefing =
+    ภารกิจก่อนหน้ายังไม่สำเร็จ เป้าหมายเดิมคือลานบิน
+
+    เป้าหมายใหม่: สร้างฐานทัพและทำลายสิ่งก่อสร้างและยูนิต Nod ที่เหลือ
+
+    กำลังเสริมจะถูกส่งมาสนับสนุน
     
-    New objective:  Build up a base and Destroy remaining Nod structures and units.
     
-    Reinforcements will be provided.

@@ -1,9 +1,10 @@
 ## rules.yaml
-briefing = 
-    In order for the Brotherhood to gain a foothold, we must begin by eliminating certain elements.
+briefing =
+    เพื่อให้ภราดรภาพตั้งมั่นได้ เราต้องกำจัดเสี้ยนหนามบางส่วน
+
+    นิคูมบา ผู้นำหมู่บ้านใกล้เคียงคือหนึ่งในนั้น แนวคิดของเขาขัดกับเรา
+
+    เขาและพรรคพวกทั้งหมดต้องถูกกำจัด
     
-    Nikoomba, the nearby village's leader, is one such element.
     
-    His views and ours do not coincide.
     
-    He and his whole group must be eliminated.

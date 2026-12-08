@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    GDI is attempting to retake Egypt.
+briefing =
+    ฝ่าย GDI กำลังพยายามยึดอียิปต์คืน
+
+    ใช้ทรัพยากรทั้งหมดที่มีหยุดยั้งการรุกคืบของพวกมัน
+
+    ชาวบ้านท้องถิ่นเข้าข้าง GDI อีกครั้ง จงอย่าปรานีพวกมัน
     
-    Use every available resource to stop their advance.
     
-    The local populace has once again sided with GDI forces, so show no mercy to the villagers.

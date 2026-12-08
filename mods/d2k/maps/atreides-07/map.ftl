@@ -1,6 +1,7 @@
 ## rules.yaml
 briefing =
-    The Harkonnen have pulled back.  Now is the time for the decisive blow.  Seek out the cowards and turn their retreat into a rout.  Do not let them consolidate their position.  Our most advanced weaponry is at your disposal for this momentous attack.  Build it and use it well.
+    พวก Harkonnen ล่าถอยไปแล้ว นี่คือเวลาเหมาะที่จะปิดฉาก ไล่ล่าพวกขี้ขลาดเหล่านั้นอย่าให้ตั้งตัวได้ อาวุธที่ล้ำสมัยที่สุดของเราพร้อมให้คุณใช้งานแล้ว
 
-    Objective: Destroy House Harkonnen.  Good Luck.
+    เป้าหมาย: ทำลายตระกูล Harkonnen ขอให้โชคดี
+
 

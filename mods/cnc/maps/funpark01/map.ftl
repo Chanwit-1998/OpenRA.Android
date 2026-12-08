@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    There have been reports of strange creatures in this area.
+briefing =
+    มีรายงานการพบสิ่งมีชีวิตประหลาดในพื้นที่นี้
+
+    นำยูนิตของคุณไปตรวจสอบและรายงานผลกลับมา
     
-    Take your units to investigate and report back your findings.

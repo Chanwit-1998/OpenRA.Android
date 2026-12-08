@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    The Harkonnen hinder Spice production. A Harkonnen attack will disrupt efficient production. Inefficiency cannot be tolerated. They must be eliminated.
+briefing =
+    พวก Harkonnen ขัดขวางการผลิต Spice ความไร้ประสิทธิภาพเป็นสิ่งที่ยอมรับไม่ได้ พวกมันต้องถูกกำจัด
+
+    มีอาวุธใหม่พร้อมใช้งานแล้ว - รถ Quad อาวุธที่ทรงพลังย่อมนำมาซึ่งชัยชนะ
     
-    New weapons are available - the Quads. Newer weapons are more powerful. Powerful weapons ensure victory.

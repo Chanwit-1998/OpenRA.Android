@@ -1,16 +1,12 @@
 ## rules.yaml
-briefing = 
-    LANDCOM 16 HQS.
-    TOP SECRET.
-    TO: FIELD COMMANDER A9
+briefing =
+    กองบัญชาการ LANDCOM 16
+    ลับที่สุด
+    ถึง: ผู้บัญชาการภาคสนาม A9
+
+    หน่วยข่าวกรองตรวจพบการเคลื่อนไหวขนาดใหญ่ของโซเวียตในพื้นที่ของคุณ สะพานใกล้เคียงคือเส้นทางสำคัญในการรุกคืบของโซเวียต ทำลายสะพานทั้งหมดโดยเร็วที่สุด ทันย่าจะคอยช่วยเหลือ จงรักษาชีวิตเธอไว้ให้ได้
+
+    รหัสยืนยัน 1612 - จบการสื่อสาร
     
-    INTELLIGENCE RECON SHOWS HEAVY
-    SOVIET MOVEMENT IN YOUR AREA.
-    NEARBY BRIDGES ARE KEY TO SOVIET
-    ADVANCEMENT. DESTROY ALL BRIDGES
-    ASAP. TANYA WILL ASSIST. KEEP HER
-    ALIVE AT ALL COSTS.
     
-    CONFIRMATION CODE 1612.
     
-    TRANSMISSION ENDS.

@@ -1,12 +1,12 @@
 ## hotkeys.yaml
-hotkey-description-productiontypebuilding = Building Tab
-hotkey-description-productiontypesupport = Support Tab
-hotkey-description-productiontypeinfantry = Infantry Tab
-hotkey-description-productiontypevehicle = Vehicle Tab
-hotkey-description-productiontypeaircraft = Aircraft Tab
-hotkey-description-powerdown = Power-down mode
-hotkey-description-decreasedepthpreviewcontrast = Decrease Contrast
-hotkey-description-increasedepthpreviewcontrast = Increase Contrast
-hotkey-description-decreasedepthpreviewoffset = Decrease Offset
-hotkey-description-increasedepthpreviewoffset = Increase Offset
-hotkey-description-toggledepthpreview = Toggle Preview
+hotkey-description-productiontypebuilding = แท็บสิ่งก่อสร้าง
+hotkey-description-productiontypesupport = แท็บสนับสนุน
+hotkey-description-productiontypeinfantry = แท็บทหารราบ
+hotkey-description-productiontypevehicle = แท็บยานเกราะ
+hotkey-description-productiontypeaircraft = แท็บอากาศยาน
+hotkey-description-powerdown = โหมดลดการใช้พลังงาน
+hotkey-description-decreasedepthpreviewcontrast = ลดคอนทราสต์
+hotkey-description-increasedepthpreviewcontrast = เพิ่มคอนทราสต์
+hotkey-description-decreasedepthpreviewoffset = ลดระยะชดเชย
+hotkey-description-increasedepthpreviewoffset = เพิ่มระยะชดเชย
+hotkey-description-toggledepthpreview = เปิด/ปิดตัวอย่างความลึก

@@ -1,13 +1,13 @@
 ## Metadata
-mod-title = Tiberian Sun
-mod-windowtitle = OpenRA - Tiberian Sun
+mod-title = Tiberian Sun (ภาษาไทย)
+mod-windowtitle = OpenRA - Tiberian Sun (ภาษาไทย)
 
 ## LogoStripeLoadScreen
-loadscreen-loading = Updating EVA installation..., Changing perspective...
+loadscreen-loading = กำลังอัปเดตระบบ EVA..., กำลังปรับมุมมอง...
 
 ## Tilesets
-tileset-snow = Snow
-tileset-temperate = Temperate
+tileset-snow = หิมะ
+tileset-temperate = เขตอบอุ่น
 
 ## ExitsDebugOverlay
-description-exits-overlay = Displays exits for factories.
+description-exits-overlay = แสดงทางออกของโรงงานผลิต

@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    UN Sanctions have cut funding to the Global Defense Initiative, leaving field units helpless.
+briefing =
+    มาตรการคว่ำบาตรของสหประชาชาติทำให้ GDI ขาดงบประมาณ
+
+    ใช้ศูนย์ซ่อมบำรุงเพื่อรักษายูนิตของคุณให้อยู่รอดจนกว่าจะทำลายฐาน Nod ในเขตนี้ได้
+
+    ยูนิตและสิ่งก่อสร้าง Nod ทั้งหมดต้องถูกทำลาย
     
-    Use the repair facility to keep your units in the field long enough to destroy the Nod base in the region.
     
-    All Nod units and structures must be destroyed.

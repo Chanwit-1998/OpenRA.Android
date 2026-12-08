@@ -1,2 +1,2 @@
 ## rules.yaml
-briefing = Intelligence indicates that a large portion of the Allied Naval Fleet will stop for refueling at a base in this area. Destroy the fleet and the base. Beware the long range of their cruisers.
+briefing = ข่าวกรองระบุว่ากองเรือรบขนาดใหญ่ของฝ่ายสัมพันธมิตรจะแวะเติมเชื้อเพลิงที่ฐานในพื้นที่นี้ จงทำลายทั้งกองเรือและฐานทัพ ระวังระยะยิงที่ไกลของเรือลาดตระเวน (Cruiser)

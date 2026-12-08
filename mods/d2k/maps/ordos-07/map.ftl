@@ -1,6 +1,8 @@
 ## rules.yaml
 briefing =
-    Our hired mercenaries will counter the numerical superiority of the Atreides and Imperial forces.
-    They fight for money but they are a fragile investment.  Defend their base and protect their forces as they attack - or they will desert our cause.
+    ทหารรับจ้างที่เราจ้างมาจะช่วยต้านทานจำนวนที่เหนือกว่าของ Atreides และจักรพรรดิ
 
-    Objective: Destroy the Emperor - and his Atreides lap dogs. That is the mission.
+    ปกป้องฐานและกำลังพลของทหารรับจ้างขณะเข้าโจมตี มิฉะนั้นพวกมันจะหนีทัพ
+
+    เป้าหมาย: ทำลายจักรพรรดิและสมุน Atreides
+

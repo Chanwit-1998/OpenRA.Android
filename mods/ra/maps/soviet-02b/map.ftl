@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Tomorrow, the attack on Germany begins, but today, we must protect our facility from Allied attacks.
+briefing =
+    พรุ่งนี้การโจมตีเยอรมนีจะเริ่มขึ้น แต่วันนี้เราต้องปกป้องฐานของเราจากการโจมตีของฝ่ายสัมพันธมิตร
+
+    รักษาศูนย์บัญชาการไว้ให้ได้ไม่ว่าจะต้องแลกด้วยอะไร และทำลายป้อมปราการของฝ่ายสัมพันธมิตรทั้งหมดที่พบ
     
-    Keep the Command Center intact at all costs, and destroy any Allied fortifications you might find.

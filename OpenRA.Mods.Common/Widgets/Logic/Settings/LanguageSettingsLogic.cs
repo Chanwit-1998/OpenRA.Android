@@ -19,42 +19,14 @@ namespace OpenRA.Mods.Common.Widgets.Logic
 	public class LanguageSettingsLogic : ChromeLogic
 	{
 		[FluentReference]
-		const string LanguageEn = "button-language-en";
-
-		[FluentReference]
-		const string LanguagePl = "button-language-pl";
-
-		[FluentReference]
-		const string LanguageDe = "button-language-de";
-
-		[FluentReference]
-		const string LanguageEs = "button-language-es";
-
-		[FluentReference]
-		const string LanguageFr = "button-language-fr";
-
-		[FluentReference]
-		const string LanguagePt = "button-language-pt";
-
-		[FluentReference]
-		const string LanguageIt = "button-language-it";
-
-		[FluentReference]
-		const string LanguageRu = "button-language-ru";
+		const string LanguageTh = "button-language-th";
 
 		readonly GameSettings gameSettings;
 		string origLanguage;
 
 		static readonly Dictionary<string, string> Languages = new()
 		{
-			{ "en", LanguageEn },
-			{ "pl", LanguagePl },
-			{ "de", LanguageDe },
-			{ "es", LanguageEs },
-			{ "fr", LanguageFr },
-			{ "pt", LanguagePt },
-			{ "it", LanguageIt },
-			{ "ru", LanguageRu },
+			{ "th", LanguageTh },
 		};
 
 		[ObjectCreator.UseCtor]
@@ -68,32 +40,25 @@ namespace OpenRA.Mods.Common.Widgets.Logic
 		Func<bool> InitPanel(Widget panel)
 		{
 			var scrollPanel = panel.Get<ScrollPanelWidget>("SETTINGS_SCROLLPANEL");
-			origLanguage = gameSettings.Language ?? "en";
+			origLanguage = "th";
+			if (gameSettings.Language != "th")
+			{
+				gameSettings.Language = "th";
+				gameSettings.Save();
+			}
 
 			var dropdown = panel.GetOrNull<DropDownButtonWidget>("LANGUAGE_DROPDOWN");
 			if (dropdown != null)
 			{
-				dropdown.GetText = () =>
-				{
-					var current = gameSettings.Language ?? "en";
-					if (Languages.TryGetValue(current, out var fluentKey))
-						return FluentProvider.GetMessage(fluentKey);
-
-					return current;
-				};
-
+				dropdown.GetText = () => FluentProvider.GetMessage(LanguageTh);
 				dropdown.OnMouseDown = _ => ShowLanguageDropdown(dropdown);
 			}
 
-			foreach (var code in Languages.Keys)
+			var btn = panel.GetOrNull<ButtonWidget>("BUTTON_LANG_TH");
+			if (btn != null)
 			{
-				var langCode = code;
-				var btn = panel.GetOrNull<ButtonWidget>("BUTTON_LANG_" + langCode.ToUpperInvariant());
-				if (btn != null)
-				{
-					btn.IsHighlighted = () => (gameSettings.Language ?? "en").Equals(langCode, StringComparison.OrdinalIgnoreCase);
-					btn.OnClick = () => SetLanguage(langCode);
-				}
+				btn.IsHighlighted = () => true;
+				btn.OnClick = () => SetLanguage("th");
 			}
 
 			SettingsUtils.AdjustSettingsScrollPanelLayout(scrollPanel);
@@ -123,7 +88,7 @@ namespace OpenRA.Mods.Common.Widgets.Logic
 			ScrollItemWidget SetupItem(string code, ScrollItemWidget template)
 			{
 				var item = ScrollItemWidget.Setup(template,
-					() => (gameSettings.Language ?? "en").Equals(code, StringComparison.OrdinalIgnoreCase),
+					() => true,
 					() => SetLanguage(code));
 
 				var label = item.Get<LabelWidget>("LABEL");
@@ -137,7 +102,7 @@ namespace OpenRA.Mods.Common.Widgets.Logic
 
 		Action ResetPanel(Widget panel)
 		{
-			return () => SetLanguage("en");
+			return () => SetLanguage("th");
 		}
 	}
 }

@@ -1,75 +1,75 @@
 ## world
 dropdown-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = ระดับความยาก
+    .description = ระดับความยากของภารกิจ
 
 options-difficulty =
-    .easy = Easy
-    .normal = Normal
-    .hard = Hard
+    .easy = ง่าย
+    .normal = ปกติ
+    .hard = ยาก
 
 ## player
 bot-campaign-ai =
-    .name = Campaign Player AI
+    .name = AI ผู้เล่นแคมเปญ
 
 ## campaign-rules.yaml
-actor-crate-name = Crate
+actor-crate-name = ลังเสบียง
 
 ## campaign-tooltips.yaml
-actor-technology-center-name = Technology Center
+actor-technology-center-name = ศูนย์เทคโนโลยี
 
 ## allies-05a, allies-05b, allies-05c, negotiations
-actor-prison-name = Prison
+actor-prison-name = เรือนจำ
 
 ## fall-of-greece-1-personal-war, situation-critical
-actor-strategic-bomber-name = Strategic Bomber
+actor-strategic-bomber-name = เครื่องบินทิ้งระเบิดทางยุทธศาสตร์
 
 ## fall-of-greece-1-personal-war, mousetrap
-actor-stavros-name = Stavros
+actor-stavros-name = สตาฟรอส (Stavros)
 
 ## intervention
-actor-air-force-hq-name = Soviet Air Force HQ
-actor-mainland-name = Reach the mainland
-actor-givefix-name = Weapons Factory or Helipad
+actor-air-force-hq-name = กองบัญชาการกองทัพอากาศโซเวียต
+actor-mainland-name = ไปยังแผ่นดินใหญ่
+actor-givefix-name = โรงงานอาวุธหรือลานจอดเฮลิคอปเตอร์
 
 ## monster-tank-madness
-actor-demitri-name = Dr. Demitri
+actor-demitri-name = ดร. เดมิทรี (Dr. Demitri)
 
 actor-5tnk =
-    .name = Super Tank
-    .generic-name = Super Tank
+    .name = ซูเปอร์แทงก์ (Super Tank)
+    .generic-name = ซูเปอร์แทงก์
 
-actor-5tnk-husk-name = Husk (Super Tank)
+actor-5tnk-husk-name = ซากรถถัง (ซูเปอร์แทงก์)
 
 ## mousetrap, situation-critical, soviet-07
-actor-gas-name = Gas
+actor-gas-name = แก๊สพิษ
 
 ## sarin-gas-2-down-under
-actor-officer-name = Officer
+actor-officer-name = นายทหาร
 
 ## sarin-gas-3-controlled-burn
-actor-sarin-processing-plant-name = Sarin Processing Plant
+actor-sarin-processing-plant-name = โรงงานผลิตแก๊สซาริน
 
 ## siberian-conflict-1-fresh-tracks
-actor-atomic-material-name = Atomic Material
+actor-atomic-material-name = วัตถุนิวเคลียร์
 
 ## situation-critical
-actor-scientist-name = Scientist
+actor-scientist-name = นักวิทยาศาสตร์
 
 ## soviet-soldier-volkov-n-chitzkoi
 actor-afac =
-    .name = Alloy Facility
-    .generic-name = Alloy Facility
+    .name = โรงงานโลหะผสม
+    .generic-name = โรงงานโลหะผสม
 
 actor-ccen =
-    .name = Control Center
-    .generic-name = Control Center
+    .name = ศูนย์ควบคุม
+    .generic-name = ศูนย์ควบคุม
 
-actor-hgun-name = Heavy Turret Prototype
+actor-hgun-name = ป้อมปืนหนักต้นแบบ
 
 actor-zkoi =
-    .name = Chitzkoi
-    .generic-name = Cyborg Dog
+    .name = ชิตซคอย (Chitzkoi)
+    .generic-name = สุนัขไซบอร์ก
 
 ## situation-critical, soviet-soldier-volkov-n-chitzkoi
-actor-volk-name = Volkov
+actor-volk-name = โวลคอฟ (Volkov)

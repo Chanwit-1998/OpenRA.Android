@@ -1,26 +1,27 @@
 dropdown-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = ระดับความยาก
+    .description = ระดับความยากของภารกิจ
 
 options-difficulty =
-    .hard4p = Hard (4P)
-    .normal3p = Normal (3P)
-    .easy2p = Easy (2P)
-    .veryeasy1p = Very Easy (1P)
-    .endless = Endless mode
-    .tough = Real tough guy
+    .hard4p = ยาก (4 คน)
+    .normal3p = ปกติ (3 คน)
+    .easy2p = ง่าย (2 คน)
+    .veryeasy1p = ง่ายมาก (1 คน)
+    .endless = โหมดไร้ที่สิ้นสุด
+    .tough = โหดสุดขีด (Real tough guy)
 
-actor-mobiletent-name = Mobile Tent
+actor-mobiletent-name = เต็นท์เคลื่อนที่
 
 actor-sniper =
-    .name = Sniper
-    .description = Elite sniper infantry unit.
-    Can detect cloaked units.
-      Strong vs Infantry
-      Weak vs Vehicles, Aircraft
+    .name = พลซุ่มยิง (Sniper)
+    .description =
+    หน่วยพลซุ่มยิงชั้นยอด
+    สามารถตรวจจับยูนิตล่องหนได้
+      ได้เปรียบ: ทหารราบ
+      เสียเปรียบ: ยานเกราะ, อากาศยาน
 
-actor-mig-bomber-name = MiG Bomber
+actor-mig-bomber-name = เครื่องบินทิ้งระเบิด MiG
 
 ## rules.yaml
-bot-lonestarai-name = Lonestar AI
-actor-powerproxy-parabombs-description = A MiG bomber drops a load of parachuted bombs on your target.
+bot-lonestarai-name = บอท Lonestar AI
+actor-powerproxy-parabombs-description = เครื่องบิน MiG ทิ้งระเบิดร่มชูชีพลงบนเป้าหมายของคุณ

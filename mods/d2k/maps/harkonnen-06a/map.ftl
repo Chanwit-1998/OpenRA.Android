@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    The weak Ordos are no match for Harkonnen troops. However, smuggled Ixian technologies may upset this balance of power.
+briefing =
+    พวก Ordos ที่อ่อนแอไม่อาจสู้ทหาร Harkonnen ได้ แต่เทคโนโลยีเถื่อนจากดาว Ix อาจพลิกสมดุลอำนาจนี้
+
+    เราไม่อาจยอมให้เกิดขึ้นได้ ตั้งฐานบนที่ราบ ค้นหา Starport ของ Ordos แล้วทำลายหรือยึดมันก่อนที่อาวุธจากดาว Ix จะมาถึง
     
-    This cannot be allowed to happen. Establish a base on the plain, locate the Ordos Starport and destroy or capture it before the expensive shipments of Ixian weaponry begin to arrive. Time is short - the transports have already entered the system.

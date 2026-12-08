@@ -1,3 +1,2 @@
 ## rules.yaml
-briefing = 
-    Harkonnen forces are weakened in the Imperial Basin. Use the sensors in our Outpost to find them. Strike hard and destroy everything.
+briefing = กองกำลัง Harkonnen ในแอ่งจักรวรรดิกำลังอ่อนแอ ใช้เซ็นเซอร์ในด่านหน้าของเราค้นหาพวกมัน โจมตีอย่างหนักหน่วงและทำลายทุกสิ่งให้สิ้นซาก

@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    Build up your forces to destroy the Nod base.
+briefing =
+    สะสมกองกำลังเพื่อทำลายฐาน Nod
+
+    เมื่อฐานยิง SAM ของ Nod ถูกทำลายหมด การสนับสนุนทางอากาศจะพร้อมใช้งาน
+
+    ทำลายยูนิตและสิ่งก่อสร้างทั้งหมดเพื่อจบภารกิจ
     
-    Once all Nod SAM sites are neutralized, air support will be provided to combat ground defenses.
     
-    Destroy all units and structures to complete the mission.

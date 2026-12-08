@@ -1,9 +1,10 @@
 ## rules.yaml
-briefing = 
-    Use the units provided to protect the Mobile Construction Vehicle (MCV).
+briefing =
+    ใช้ยูนิตที่ให้มาปกป้องรถ MCV
+
+    กางรถ MCV เพื่อตั้งศูนย์ก่อสร้าง เริ่มสร้างฐานด้วยโรงไฟฟ้า
+
+    เมื่อสะสมกองกำลังได้มากพอ ออกค้นหาและทำลายยูนิต Nod ทั้งหมดในพื้นที่โดยรอบ
     
-    Deploy the MCV by left-clicking to select it, then right-clicking on it to deploy.
     
-     Start your base construction with a Power Plant.
     
-    Once you have built up a sizeable force, search out and destroy all enemy Nod units in the surrounding area.

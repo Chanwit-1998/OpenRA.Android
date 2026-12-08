@@ -1,7 +1,7 @@
 ## rules.yaml
-briefing = 
-    Priority one is to establish a base and get your spy into one of the Soviet Tech Centers across the gulf.
-    Data on the Iron Curtain is in there and we need it.
+briefing =
+    ภารกิจอันดับแรกคือตั้งฐานทัพและส่งสายลับเข้าไปในศูนย์เทคโนโลยีโซเวียตฝั่งตรงข้ามอ่าว
+    ข้อมูลเกี่ยวกับ Iron Curtain อยู่ที่นั่นและเราต้องการมัน
+
+    เมื่อได้ข้อมูลแล้ว จงทำลายทุกอย่างให้สิ้นซาก
     
-    Once you get the data, complete your mission...
-    Wipe out everything.

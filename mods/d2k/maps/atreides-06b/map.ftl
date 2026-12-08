@@ -1,5 +1,6 @@
 ## rules.yaml
 briefing =
-    The Ordos strength grows in the Funeral Plain - reinforcements are pouring in through the Smuggler base.  Strike the base quickly, before fortifications grow too strong.  Destroy the Starport to cut the Ordos off from re-supply, then eradicate the remaining Ordos forces.
+    กองกำลัง Ordos กำลังเติบโตในที่ราบ Funeral Plain โดยรับกำลังเสริมผ่านฐานของ Smuggler โจมตีฐานให้เร็วก่อนที่แนวป้องกันจะแข็งแกร่ง ทำลาย Starport เพื่อตัดการส่งกำลังบำรุง จากนั้นกวาดล้างกองกำลัง Ordos ที่เหลือ
+
+    เป้าหมาย: บดขยี้กองกำลัง Ordos ทั้งหมด ขอให้โชคดี
     
-    Objective: Crush all Ordos forces. Good luck.

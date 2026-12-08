@@ -1,5 +1,3 @@
 ## rules.yaml
-briefing = 
-    The last of the Soviet Siberian forces have ventured into the icy wastelands, where they have established a base. Destroy their stronghold so our Allied forces can advance unimpeded on their march to Moscow.
+briefing = กองกำลังโซเวียตกลุ่มสุดท้ายในไซบีเรียตั้งฐานอยู่ในดินแดนน้ำแข็ง ทำลายฐานที่มั่นของพวกมันเพื่อให้ฝ่ายสัมพันธมิตรรุกคืบสู่มอสโกได้
     
-    The mission is complete when all Soviet forces and structures are destroyed.

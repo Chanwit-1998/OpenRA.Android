@@ -1,2 +1,2 @@
 ## rules.yaml
-briefing = GDI has kept a stranglehold on Egypt for many years. Establish a forward attack base in the region. Begin by selecting your Mobile Construction Vehicle (MCV) and right-clicking on it to enable base construction. This area contains plenty of Tiberium, so establishing a base should be straightforward.
+briefing = ฝ่าย GDI ควบคุมอียิปต์ไว้อย่างเหนียวแน่นมาหลายปี ตั้งฐานโจมตีแนวหน้าในเขตนี้ เริ่มต้นด้วยการเลือกรถ MCV แล้วกางฐานเพื่อเปิดการก่อสร้าง พื้นที่นี้มีแร่ไทบีเรียมจำนวนมาก การตั้งฐานจึงทำได้ไม่ยาก

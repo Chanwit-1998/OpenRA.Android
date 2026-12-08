@@ -1,7 +1,9 @@
 ## rules.yaml
 briefing =
-    Although the battle was costly, the Emperor was forced to retreat.  Use this respite from Imperial assault to annihilate the Ordos.  Do not stop until all Ordos are dead and their base destroyed.
+    แม้การรบจะสูญเสียหนัก แต่จักรพรรดิก็ต้องล่าถอย ใช้โอกาสนี้กวาดล้างตระกูล Ordos ให้สิ้นซาก
 
-    Once a Palace is constructed, Fremen can be summoned and will fight alongside House Atreides.  Use their desert skills wisely.
+    เมื่อสร้าง Palace แล้ว สามารถเรียกนักรบ Fremen มาร่วมรบเคียงข้าง Atreides ได้
 
-    Objective: Destroy all forces that oppose you. Good luck.
+    เป้าหมาย: ทำลายศัตรูทั้งหมด ขอให้โชคดี
+
+

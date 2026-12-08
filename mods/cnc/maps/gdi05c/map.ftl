@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    A GDI field base is under attack. They have fended off one attack but will not survive another.
+briefing =
+    ฐานทัพสนามของ GDI กำลังถูกโจมตี พวกเขาต้านทานการบุกได้ครั้งหนึ่งแล้ว แต่จะไม่รอดในการบุกครั้งต่อไป
+
+    เคลื่อนพลไปยังฐาน ซ่อมแซมสิ่งก่อสร้าง จากนั้นส่งกองกำลังจู่โจมไปทำลายฐาน Nod ในพื้นที่
+
+    ทำลายยูนิตและสิ่งก่อสร้างของ Nod ทั้งหมด
     
-    Move to the base, repair the structures, then launch a strike force to destroy the Nod base in the area.
     
-    Destroy all Nod units and structures.

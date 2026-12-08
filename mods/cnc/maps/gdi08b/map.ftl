@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    Dr. Mobius is setting up a Hospital to treat civilians in the region who are falling ill from Tiberium exposure.
+briefing =
+    ดร. โมเบียสกำลังตั้งโรงพยาบาลเพื่อรักษาพลเรือนที่ป่วยจากการสัมผัสแร่ไทบีเรียม
+
+    ปกป้อง ดร. โมเบียส และพลเรือน
+
+    กำจัดกองกำลัง Nod ออกจากพื้นที่
     
-    Protect Mobius and the civilians.
     
-    Eliminate Nod presence in the area.

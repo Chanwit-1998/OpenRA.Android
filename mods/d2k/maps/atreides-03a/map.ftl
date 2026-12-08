@@ -1,9 +1,10 @@
 ## rules.yaml
-briefing = 
-    Bring the Atreides forces up to combat strength - quickly. Guard against surprise attacks and ensure Spice production.
+briefing =
+    เสริมกำลังรบของ Atreides ให้พร้อมอย่างรวดเร็ว ป้องกันการซุ่มโจมตีและรักษาการผลิต Spice
+
+    กองกำลัง Ordos เกราะบางแต่มีจำนวนมาก คุณได้รับอนุญาตให้สร้างรถ Quad เพื่อรับมือ อัปเกรดโรงงานยานเกราะเบาเพื่อปลดล็อกยูนิตเหล่านี้
+
+    ตอบโต้การรุกรานด้วยกำลังที่เหนือกว่า ขอให้โชคดี
     
-    The Ordos forces are lightly armored but numerous. To combat them, you are authorized to produce Quads, which have a greater anti-vehicle capability than Trikes. Upgrade your Light Factories to allow production of these units.
     
-    Meet any aggression with overwhelming force.
     
-    Good luck.

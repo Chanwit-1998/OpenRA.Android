@@ -1,13 +1,13 @@
 modcontent-installprompt =
-    Tiberian Dawn requires artwork and audio from the original game.
+    Tiberian Dawn จำเป็นต้องใช้ไฟล์กราฟิกและเสียงจากเกมต้นฉบับ
 
-    Quick Install will automatically download this content (without music or videos) from a mirror of the 2007 C&C Gold freeware release.
+    การติดตั้งด่วน (Quick Install) จะดาวน์โหลดข้อมูลเหล่านี้ให้อัตโนมัติ (ไม่มีเพลงประกอบและวิดีโอ) จากเซิร์ฟเวอร์สำรองของ C&C Gold ฉบับแจกฟรีปี 2007
 
-    Advanced Install includes options for copying the music, videos, and other content from an original game disc or digital installation.
+    การติดตั้งขั้นสูง (Advanced Install) มีตัวเลือกสำหรับคัดลอกเพลงประกอบ วิดีโอ และไฟล์อื่นๆ จากแผ่นเกมต้นฉบับหรือโฟลเดอร์ที่ติดตั้งไว้แล้ว
 modcontent-header =
-    Game content may be extracted from the original game discs or an existing digital install. OpenRA can also download the base game files from an online mirror of the 2007 freeware release of C&C.
-modcontent-package-basefiles = Base Game Files
-modcontent-package-basemusic = Base Game Music
-modcontent-package-gdi = GDI Campaign Briefings
-modcontent-package-nod = Nod Campaign Briefings
-modcontent-package-covertopsmusic = Covert Operations Music
+    สามารถแยกข้อมูลเกมจากแผ่นเกมต้นฉบับหรือโฟลเดอร์ที่ติดตั้งไว้ได้ นอกจากนี้ OpenRA ยังสามารถดาวน์โหลดไฟล์เกมพื้นฐานจากเซิร์ฟเวอร์สำรองของ C&C ฉบับแจกฟรีปี 2007 ได้อีกด้วย
+modcontent-package-basefiles = ไฟล์เกมพื้นฐาน
+modcontent-package-basemusic = เพลงประกอบเกมพื้นฐาน
+modcontent-package-gdi = บทสรุปภารกิจฝ่าย GDI
+modcontent-package-nod = บทสรุปภารกิจฝ่าย Nod
+modcontent-package-covertopsmusic = เพลงประกอบภาค Covert Operations

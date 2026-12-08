@@ -1,15 +1,15 @@
 ## Metadata
-mod-title = Red Alert
-mod-windowtitle = OpenRA - Red Alert
+mod-title = Red Alert (ภาษาไทย)
+mod-windowtitle = OpenRA - Red Alert (ภาษาไทย)
 
 ## LogoStripeLoadScreen
-loadscreen-loading = Filling Crates..., Charging Capacitors..., Reticulating Splines..., Planting Trees..., Building Bridges..., Aging Empires..., Compiling EVA..., Constructing Pylons..., Activating Skynet..., Splitting Atoms...
+loadscreen-loading = กำลังเติมลังเสบียง..., กำลังชาร์จตัวเก็บประจุ..., กำลังคำนวณเส้นทาง..., กำลังปลูกต้นไม้..., กำลังสร้างสะพาน..., กำลังพัฒนาอาณาจักร..., กำลังประมวลผลระบบ EVA..., กำลังสร้างเสาพลังงาน..., กำลังเปิดใช้งาน Skynet..., กำลังแยกอะตอม...
 
 ## Tilesets
-tileset-desert = Desert
-tileset-snow = Snow
-tileset-temperat = Temperate
-tileset-interior = Interior
+tileset-desert = ทะเลทราย
+tileset-snow = หิมะ
+tileset-temperat = เขตอบอุ่น
+tileset-interior = ภายในอาคาร
 
 ## SupportPowerTimerWidget
-support-power-timer = { $player }'s { $support-power }: { $time }
+support-power-timer = { $support-power } ของ { $player }: { $time }

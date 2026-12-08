@@ -1,19 +1,22 @@
 dropdown-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = ระดับความยาก
+    .description = ระดับความยากของภารกิจ
 
 options-difficulty =
-    .easy = Easy
-    .normal = Normal
-    .hard = Hard
-    .tough = Real tough guy
+    .easy = ง่าย
+    .normal = ปกติ
+    .hard = ยาก
+    .tough = โหดสุดขีด (Real tough guy)
 
 ## rules.yaml
-briefing = 
-    Rescue Tanya.
+briefing =
+    ช่วยเหลือทันย่า (Tanya)
+
+    เมื่อปลอมตัวแล้ว สายลับของคุณสามารถเดินผ่านยูนิตศัตรูทุกชนิดยกเว้นสุนัขได้โดยไม่ถูกตรวจพบ ส่งเขาเข้าไปในโรงงานอาวุธที่ฐานโซเวียตใกล้เคียงเพื่อขโมยรถบรรทุกและช่วยทันย่าออกมา
+
+    ด้วยความช่วยเหลือของทันย่า ให้ทำลายระบบป้องกันภัยทางอากาศบนเกาะเพื่อให้ Chinook มารับเธอได้
+
+    จากนั้นทำลายสิ่งก่อสร้างและยูนิตโซเวียตที่เหลือทั้งหมด
     
-    Once disguised, your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet base where he can hijack a truck and free Tanya.
     
-    With Tanya's help, take out the air defenses on the island so a Chinook can arrive to rescue her.
     
-    Then destroy all remaining Soviet buildings and units.

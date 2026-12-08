@@ -1,2 +1,2 @@
 ## rules.yaml
-briefing = Our brothers within GDI report that A-10 strike jets are set to be deployed here soon. New Surface to Air Missiles have been delivered to aid you. Use the SAMs to defend your base, then seek out the GDI base and destroy it.
+briefing = สายข่าวของเราใน GDI รายงานว่าเครื่องบินโจมตี A-10 กำลังจะมาประจำการที่นี่ ขีปนาวุธ SAM ชุดใหม่ถูกส่งมาให้คุณแล้ว ใช้ SAM ป้องกันฐาน จากนั้นค้นหาและทำลายฐาน GDI

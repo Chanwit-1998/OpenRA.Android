@@ -1,19 +1,19 @@
 ## world
 dropdown-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = ระดับความยาก
+    .description = ระดับความยากของภารกิจ
 
 options-difficulty =
-    .easy = Easy
-    .normal = Normal
-    .hard = Hard
+    .easy = ง่าย
+    .normal = ปกติ
+    .hard = ยาก
 
 ## player
 bot-campaign-ai =
-    .name = Campaign Player AI
+    .name = AI ผู้เล่นแคมเปญ
 
 ## campaign-tooltips.yaml
-neutral-prefix = Neutral
+neutral-prefix = เป็นกลาง
 
 ## harkonnen-05, ordos-04
-actor-outpost-modified-name = Modified Outpost
+actor-outpost-modified-name = ด่านหน้าดัดแปลง

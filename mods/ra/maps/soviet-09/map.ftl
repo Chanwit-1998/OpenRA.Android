@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    The Allied forces have intercepted and destroyed a convoy that carried parts for our secret weapon. One truck remains, but they have captured that last truck and its cargo.
+briefing =
+    ฝ่ายสัมพันธมิตรดักโจมตีขบวนรถขนชิ้นส่วนอาวุธลับของเรา เหลือรถบรรทุกคันสุดท้ายที่ถูกพวกมันยึดไป
+
+    รีบทำลายรถบรรทุกคันนั้นก่อนที่ฝ่ายสัมพันธมิตรจะพามันหนีออกจากพื้นที่!
     
-    This is not acceptable! You are to destroy that truck before the Allies leave the area with it.

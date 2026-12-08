@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    A small village friendly to our cause has been increasingly harassed by GDI, and the Brotherhood wishes you to assist them in their efforts.
+briefing =
+    หมู่บ้านที่เป็นมิตรกับเราถูก GDI รังควาน ภราดรภาพต้องการให้คุณช่วยเหลือ
+
+    ค้นหาหมู่บ้านศัตรูและทำลายทิ้ง โดยอำพรางให้ดูเหมือนเป็นการโจมตีของ GDI
     
-    Seek out the enemy village and destroy it. The event will be disguised as a GDI attack.

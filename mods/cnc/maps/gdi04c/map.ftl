@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    Nod is moving to capture and hold a civilian town.
+briefing =
+    ฝ่าย Nod กำลังเคลื่อนพลเข้ายึดเมืองพลเรือน
+
+    ภารกิจของคุณคือไปให้ถึงเมืองก่อนและต้านทานกองกำลัง Nod จนกว่ากำลังเสริม GDI จะมาถึง
+
+    ยูนิต Nod ที่บุกเข้ามาทั้งหมดต้องถูกทำลาย
     
-    Your mission is to reach the town first and hold off Nod forces until GDI reinforcements arrive.
     
-    All invading Nod units must be destroyed.

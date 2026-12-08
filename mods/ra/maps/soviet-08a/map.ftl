@@ -1,7 +1,7 @@
 ## rules.yaml
-briefing = 
-    We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire.
+briefing =
+    เราตรวจพบความเคลื่อนไหวของฝ่ายสัมพันธมิตรบนเกาะเอลบา พวกมันวางแผนใช้เกาะนี้เป็นฐานโจมตีสหภาพโซเวียต
+
+    คุณต้องกำจัดยูนิตฝ่ายสัมพันธมิตรทั้งหมดบนเกาะและรอบเกาะ ประชากรท้องถิ่นให้ความช่วยเหลือฝ่ายสัมพันธมิตรด้วย โทษของการช่วยศัตรูมีเพียงสถานเดียว คือความตาย
     
-    You must ensure that the island ceases to be under Allied control. Destroy all Allied units on and around the island.
     
-    The local population has been aiding the Allies as well. There is only one punishment for helping the enemy - Death.

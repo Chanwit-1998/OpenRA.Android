@@ -1,12 +1,12 @@
 modcontent-installprompt =
-    Dune 2000 requires artwork and audio from the original game.
+    Dune 2000 จำเป็นต้องใช้ไฟล์กราฟิกและเสียงจากเกมต้นฉบับ
 
-    Quick Install will automatically download this content (without music or videos) from an online mirror of the game files.
+    การติดตั้งด่วน (Quick Install) จะดาวน์โหลดข้อมูลเหล่านี้ให้อัตโนมัติ (ไม่มีเพลงประกอบและวิดีโอ) จากเซิร์ฟเวอร์สำรอง
 
-    Advanced Install includes options for copying the music, videos, and other content from an original game disc.
+    การติดตั้งขั้นสูง (Advanced Install) มีตัวเลือกสำหรับคัดลอกเพลงประกอบ วิดีโอ และไฟล์อื่นๆ จากแผ่นเกมต้นฉบับ
 modcontent-header =
-    The original game content may be copied from an original game disc, or downloaded from an online mirror of the game files.
-modcontent-package-basefiles = Base Game Files
-modcontent-package-106patch = 1.06 Patch Content
-modcontent-package-music = Game Music
-modcontent-package-briefings = Campaign Briefings
+    สามารถคัดลอกข้อมูลเกมต้นฉบับจากแผ่นเกม หรือดาวน์โหลดจากเซิร์ฟเวอร์สำรองออนไลน์ได้
+modcontent-package-basefiles = ไฟล์เกมพื้นฐาน
+modcontent-package-106patch = เนื้อหาแพตช์ 1.06
+modcontent-package-music = เพลงประกอบเกม
+modcontent-package-briefings = บทสรุปภารกิจแคมเปญ

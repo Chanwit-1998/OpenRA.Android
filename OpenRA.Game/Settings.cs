@@ -335,7 +335,7 @@ namespace OpenRA
 		public int TouchHoldDuration = 1000;
 		public string CustomContentPath = "";
 		public string LastActiveMod = "ra";
-		public string Language = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+		public string Language = "th";
 
 		public bool UseAlternateScrollButton = false;
 

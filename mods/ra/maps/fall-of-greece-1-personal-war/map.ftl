@@ -1,7 +1,7 @@
 ## rules.yaml
-briefing = 
-    With the fighting fast approaching Athens, Stavros insists on surveying the damage in his hometown in Greece.
+briefing =
+    การสู้รบใกล้เข้ามาถึงกรุงเอเธนส์แล้ว สตาฟรอสยืนกรานจะตรวจดูความเสียหายในบ้านเกิด
+
+    คุ้มกันสตาฟรอสผ่านเมืองไปยังด่านหน้าฝ่ายเดียวกันแล้วอพยพเขาออกไปอย่างปลอดภัย เขาต้องรอดชีวิต
     
-    You must escort Stavros through the town to a nearby friendly outpost. Once you reach it, evacuate him to safety.
     
-    If anything should happen, get Stavros to safety by any means necessary. He must be kept alive.

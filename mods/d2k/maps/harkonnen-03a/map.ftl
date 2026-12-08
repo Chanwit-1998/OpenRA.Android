@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Attack and destroy the Atreides base at Sietch Tabr. Strike hard and eliminate all resistance.
+briefing =
+    บุกโจมตีและทำลายฐาน Atreides ที่ Sietch Tabr กวาดล้างการต่อต้านทั้งหมด
+
+    รถ Quad เกราะหนาพร้อมใช้งานแล้ว อัปเกรดโรงงานยานเกราะเบาเพื่อสร้างพวกมัน
     
-    Heavier Quad vehicles have been made available for this assault - upgrade your Light Factory to access them.

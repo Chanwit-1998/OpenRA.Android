@@ -1,16 +1,16 @@
 modcontent-installprompt =
-    Red Alert requires artwork and audio from the original game.
+    Red Alert จำเป็นต้องใช้ไฟล์กราฟิกและเสียงจากเกมต้นฉบับ
 
-    Quick Install will automatically download this content (without music or videos) from a mirror of the 2008 Red Alert freeware release.
+    การติดตั้งด่วน (Quick Install) จะดาวน์โหลดข้อมูลเหล่านี้ให้อัตโนมัติ (ไม่มีเพลงประกอบและวิดีโอ) จากเซิร์ฟเวอร์สำรองของ Red Alert ฉบับแจกฟรีปี 2008
 
-    Advanced Install includes options for copying the music, videos, and other content from an original game disc or digital installation.
+    การติดตั้งขั้นสูง (Advanced Install) มีตัวเลือกสำหรับคัดลอกเพลงประกอบ วิดีโอ และไฟล์อื่นๆ จากแผ่นเกมต้นฉบับหรือโฟลเดอร์ที่ติดตั้งไว้แล้ว
 modcontent-header =
-    Game content may be extracted from the original game discs or an existing digital install. OpenRA can also download the base game files from an online mirror of the 2008 freeware release of RA.
-modcontent-package-basefiles = Base Game Files
-modcontent-package-aftermathfiles = Aftermath Expansion Files
-modcontent-package-deserttileset = C&C Desert Tileset
-modcontent-package-basemusic = Base Game Music
-modcontent-package-allied = Allied Campaign Briefings
-modcontent-package-soviet = Soviet Campaign Briefings
-modcontent-package-counterstrikemusic = Counterstrike Music
-modcontent-package-aftermathmusic = Aftermath Music
+    สามารถแยกข้อมูลเกมจากแผ่นเกมต้นฉบับหรือโฟลเดอร์ที่ติดตั้งไว้ได้ นอกจากนี้ OpenRA ยังสามารถดาวน์โหลดไฟล์เกมพื้นฐานจากเซิร์ฟเวอร์สำรองของ RA ฉบับแจกฟรีปี 2008 ได้อีกด้วย
+modcontent-package-basefiles = ไฟล์เกมพื้นฐาน
+modcontent-package-aftermathfiles = ไฟล์ภาคเสริม Aftermath
+modcontent-package-deserttileset = ชุดแผนที่ทะเลทราย C&C
+modcontent-package-basemusic = เพลงประกอบเกมพื้นฐาน
+modcontent-package-allied = บทสรุปภารกิจฝ่ายสัมพันธมิตร
+modcontent-package-soviet = บทสรุปภารกิจฝ่ายโซเวียต
+modcontent-package-counterstrikemusic = เพลงประกอบภาค Counterstrike
+modcontent-package-aftermathmusic = เพลงประกอบภาค Aftermath

@@ -1,12 +1,12 @@
 modcontent-installprompt =
-    Tiberian Sun requires artwork and audio from the original game.
+    Tiberian Sun จำเป็นต้องใช้ไฟล์กราฟิกและเสียงจากเกมต้นฉบับ
 
-    Quick Install will automatically download this content (without music or videos) from a mirror of the 2012 Tiberian Sun freeware release.
+    การติดตั้งด่วน (Quick Install) จะดาวน์โหลดข้อมูลเหล่านี้ให้อัตโนมัติ (ไม่มีเพลงประกอบและวิดีโอ) จากเซิร์ฟเวอร์สำรองของ Tiberian Sun ฉบับแจกฟรีปี 2012
 
-    Advanced Install includes options for copying the music, videos, and other content from an original game disc or digital installation.
+    การติดตั้งขั้นสูง (Advanced Install) มีตัวเลือกสำหรับคัดลอกเพลงประกอบ วิดีโอ และไฟล์อื่นๆ จากแผ่นเกมต้นฉบับหรือโฟลเดอร์ที่ติดตั้งไว้แล้ว
 modcontent-header =
-    Game content may be extracted from the original game discs or an existing digital install. OpenRA can also download the base game files from an online mirror of the 2012 freeware release of TS.
-modcontent-package-basefiles = Base Game Files
-modcontent-package-basemusic = Base Game Music
-modcontent-package-firestormfiles = Firestorm Expansion Files
-modcontent-package-firestormmusic = Firestorm Expansion Music
+    สามารถแยกข้อมูลเกมจากแผ่นเกมต้นฉบับหรือโฟลเดอร์ที่ติดตั้งไว้ได้ นอกจากนี้ OpenRA ยังสามารถดาวน์โหลดไฟล์เกมพื้นฐานจากเซิร์ฟเวอร์สำรองของ TS ฉบับแจกฟรีปี 2012 ได้อีกด้วย
+modcontent-package-basefiles = ไฟล์เกมพื้นฐาน
+modcontent-package-basemusic = เพลงประกอบเกมพื้นฐาน
+modcontent-package-firestormfiles = ไฟล์ภาคเสริม Firestorm
+modcontent-package-firestormmusic = เพลงประกอบภาค Firestorm

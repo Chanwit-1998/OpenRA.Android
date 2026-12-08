@@ -1,913 +1,755 @@
 ## player.yaml
 options-tech-level =
-    .low = Low
-    .medium = Medium
-    .no-powers = No Superpowers
-    .unrestricted = Unrestricted
+    .low = ต่ำ
+    .medium = ปานกลาง
+    .no-powers = ไม่มีสุดยอดอาวุธ
+    .unrestricted = ไม่จำกัด
 
 checkbox-automatic-concrete =
-    .label = Automatic Concrete
-    .description = Concrete foundations are automatically laid under buildings
+    .label = วางพื้นคอนกรีตอัตโนมัติ
+    .description = ปูพื้นคอนกรีตใต้สิ่งก่อสร้างโดยอัตโนมัติ
 
-notification-insufficient-funds = Insufficient funds.
-notification-new-construction-options = New construction options.
-notification-cannot-deploy-here = Cannot deploy here.
-notification-low-power = Low power.
-notification-base-under-attack = Base under attack.
-notification-ally-under-attack = Our ally is under attack.
-notification-harvester-under-attack = Harvester under attack.
-notification-silos-needed = Silos needed.
-notification-no-room-for-new-unit = No room for new unit.
-notification-cannot-build-here = Cannot build here.
-notification-one-of-our-buildings-has-been-captured = One of our buildings has been captured.
+notification-insufficient-funds = เงินทุนไม่เพียงพอ
+notification-new-construction-options = มีตัวเลือกการก่อสร้างใหม่
+notification-cannot-deploy-here = ไม่สามารถกางฐานที่นี่ได้
+notification-low-power = พลังงานไฟฟ้าต่ำ
+notification-base-under-attack = ฐานทัพกำลังถูกโจมตี
+notification-ally-under-attack = พันธมิตรของเรากำลังถูกโจมตี
+notification-harvester-under-attack = รถเก็บแร่กำลังถูกโจมตี
+notification-silos-needed = ต้องการคลังเก็บ (Silo) เพิ่ม
+notification-no-room-for-new-unit = ไม่มีพื้นที่ว่างสำหรับยูนิตใหม่
+notification-cannot-build-here = ไม่สามารถสร้างที่นี่ได้
+notification-one-of-our-buildings-has-been-captured = สิ่งก่อสร้างของเราถูกยึดไปหนึ่งแห่ง
 
 ## world.yaml
-notification-game-saved = Game saved.
+notification-game-saved = บันทึกเกมแล้ว
 
 dropdown-map-worms =
-    .label = Worms
-    .description = Worms roam the map, devouring unprepared forces
+    .label = หนอนทราย (Worms)
+    .description = หนอนทรายจะออกล่าทั่วแผนที่ กลืนกินกองกำลังที่ไม่ทันระวังตัว
 
 options-starting-units =
-    .mcv-only = MCV Only
-    .light-support = Light Support
-    .heavy-support = Heavy Support
-    .carryall = MCV + Carryall
+    .mcv-only = รถ MCV เท่านั้น
+    .light-support = กำลังสนับสนุนเบา
+    .heavy-support = กำลังสนับสนุนหนัก
+    .carryall = รถ MCV + ยาน Carryall
 
-resource-spice = Spice
+resource-spice = เครื่องเทศ (Spice)
 
 faction-random =
-    .name = Any
-    .description = Random House
-    A random house is chosen at the start of the game
+    .name = สุ่มตระกูล
+    .description = สุ่มตระกูล
+    ระบบจะสุ่มตระกูลให้เมื่อเริ่มเกม
 
 faction-atreides =
-    .name = Atreides
-    .description = House Atreides
-    The noble Atreides, from the water world of Caladan,
-    rely on their Ornithopters to ensure air superiority.
-    They have allied themselves with the Fremen, the fearsome
-    native warriors of Dune who can move undetected in battle.
+    .name = ตระกูล Atreides
+    .description = ตระกูล Atreides
+    ตระกูลผู้สูงศักดิ์จากดาวแห่งสายน้ำ Caladan
+    พึ่งพาอากาศยาน Ornithopter เพื่อครองน่านฟ้า
+    และเป็นพันธมิตรกับชาว Fremen นักรบพื้นเมืองแห่ง Dune ที่พรางตัวในสนามรบได้
 
-    Faction Variations:
-        - Combat Tanks are balanced in terms of speed and durability
+    จุดเด่นของตระกูล:
+        - รถถังรบ (Combat Tank) มีความเร็วและความอึดสมดุล
 
-    Special Units:
-        - Grenadier
-        - Fremen
-        - Sonic Tank
+    ยูนิตพิเศษ:
+        - ทหารขว้างระเบิด (Grenadier)
+        - นักรบ Fremen
+        - รถถังคลื่นเสียง (Sonic Tank)
 
-    Superweapon:
-        - Airstrike
+    สุดยอดอาวุธ:
+        - โจมตีทางอากาศ (Airstrike)
 
 faction-harkonnen =
-    .name = Harkonnen
-    .description = House Harkonnen
-    The evil Harkonnen will stop at nothing to gain control of the spice.
-    They rely on brute force and atomic weapons to achieve their goals:
-    wealth, and the destruction of House Atreides.
+    .name = ตระกูล Harkonnen
+    .description = ตระกูล Harkonnen
+    ตระกูลผู้โหดเหี้ยมที่ไม่เลือกวิธีการเพื่อครอบครอง Spice
+    พึ่งพาพลังทำลายล้างและอาวุธนิวเคลียร์เพื่อความมั่งคั่งและทำลายล้างตระกูล Atreides
 
-    Faction Variations:
-        - Combat Tanks are more durable but move at a slower speed
+    จุดเด่นของตระกูล:
+        - รถถังรบ (Combat Tank) เกราะหนากว่าปกติแต่เคลื่อนที่ช้ากว่า
 
-    Special Units:
-        - Sardaukar
-        - Devastator
+    ยูนิตพิเศษ:
+        - ทหาร Sardaukar
+        - รถถัง Devastator
 
-    Superweapon:
-        - Death Hand Missile
+    สุดยอดอาวุธ:
+        - ขีปนาวุธ Death Hand
 
 faction-ordos =
-    .name = Ordos
-    .description = House Ordos
-    From the icy world of Sigma Draconis IV, the insidious Ordos are known for
-    their wealth, greed, and treachery. They often turn to mercenaries, sabotage,
-    and forbidden Ixian technologies to gain the upper hand.
+    .name = ตระกูล Ordos
+    .description = ตระกูล Ordos
+    จากดาวน้ำแข็ง Sigma Draconis IV ตระกูลจอมเจ้าเล่ห์ที่ขึ้นชื่อเรื่องความมั่งคั่งและความโลภ
+    มักพึ่งพาทหารรับจ้าง การก่อวินาศกรรม และเทคโนโลยีต้องห้ามจากดาว Ix
 
-    Faction Variations:
-        - Trikes are replaced by Raider Trikes
-        - Combat Tanks are faster but less durable
+    จุดเด่นของตระกูล:
+        - ใช้ Raider Trike แทน Trike ปกติ
+        - รถถังรบ (Combat Tank) เร็วกว่าปกติแต่เกราะบางกว่า
 
-    Special Units:
+    ยูนิตพิเศษ:
         - Raider Trike
         - Stealth Raider Trike
-        - Saboteur
-        - Deviator
+        - มือวินาศกรรม (Saboteur)
+        - รถยิงแก๊สเปลี่ยนฝ่าย (Deviator)
 
 faction-corrino =
-    .name = Corrino
+    .name = ตระกูล Corrino
 
 faction-mercenaries =
-    .name = Mercenaries
+    .name = ทหารรับจ้าง
 
 faction-smugglers =
-    .name = Smugglers
+    .name = ผู้ลักลอบค้าของเถื่อน (Smugglers)
 
 faction-fremen =
-    .name = Fremen
+    .name = ชาว Fremen
 
-map-generator-d2k = Map Generator
-map-generator-clear = Clear Terrain
+map-generator-d2k = ตัวสร้างแผนที่
+map-generator-clear = พื้นที่โล่ง
 
 ## defaults.yaml
-notification-unit-lost = Unit lost.
-notification-unit-promoted = Unit promoted.
-notification-enemy-building-captured = Enemy building captured.
-notification-primary-building-selected = Primary building selected.
+notification-unit-lost = สูญเสียยูนิต
+notification-unit-promoted = ยูนิตเลื่อนยศแล้ว
+notification-enemy-building-captured = ยึดสิ่งก่อสร้างศัตรูสำเร็จ
+notification-primary-building-selected = เลือกสิ่งก่อสร้างหลักแล้ว
 
 ## aircraft.yaml
 actor-carryall-reinforce =
-    .name = Carryall
+    .name = ยานลำเลียง Carryall
     .description =
-    Large winged, planet-bound ship
-    Automatically lifts harvesters to and from Spice fields.
-    Lifts vehicles to Repair Pads when ordered to.
+    ยานขนส่งขนาดใหญ่
+    ยกขนย้ายรถเก็บแร่ไป-กลับจากทุ่ง Spice อัตโนมัติ
+    ยกยานเกราะไปยังลานซ่อมเมื่อได้รับคำสั่ง
 
 actor-carryall-encyclopedia =
-    Automatically transport Harvesters between the Spice Fields and Refineries. They can also pick up units and deliver them to the Repair Pad when ordered to.
+    ขนส่งรถเก็บแร่ระหว่างทุ่ง Spice และโรงกลั่นโดยอัตโนมัติ รวมถึงสามารถยกยูนิตไปส่งที่ลานซ่อมได้
 
-    The Carryall is a lightly armored transport aircraft. It is vulnerable to missiles and can only be hit by anti-aircraft weapons.
+    Carryall เป็นยานลำเลียงเกราะเบา เปราะบางต่อขีปนาวุธและถูกยิงได้ด้วยอาวุธต่อต้านอากาศยานเท่านั้น
 
-actor-frigate-name = Frigate
+actor-frigate-name = ยานส่งสินค้า Frigate
 
 actor-ornithopter =
-    .name = Ornithopter
+    .name = ออร์นิทอปเตอร์ (Ornithopter)
     .encyclopedia =
-    The fastest aircraft on Dune, it is lightly armored and capable of dropping 500 lb bombs. Highly effective against infantry and lightly armored targets, with the ability to damage other armor types.
+    อากาศยานที่เร็วที่สุดบนดาว Dune เกราะบางแต่ทิ้งระเบิดขนาด 500 ปอนด์ได้ มีประสิทธิภาพสูงต่อทหารราบและรถเกราะเบา
 
-actor-ornithopter-husk-name = Ornithopter
-actor-carryall-husk-name = Carryall
-actor-carryall-huskvtol-name = Carryall
+actor-ornithopter-husk-name = ออร์นิทอปเตอร์
+actor-carryall-husk-name = ยานลำเลียง Carryall
+actor-carryall-huskvtol-name = ยานลำเลียง Carryall
 
 ## arrakis.yaml
-notification-worm-attack = Worm attack.
-notification-worm-sign = Worm sign.
+notification-worm-attack = หนอนทรายโจมตี!
+notification-worm-sign = ตรวจพบสัญญาณหนอนทราย!
 
-actor-spicebloom-spawnpoint-name = Spice Bloom spawnpoint
-actor-spicebloom-name = Spice Bloom
-actor-sandworm-name = Sandworm
-actor-sietch-name = Fremen Sietch
+actor-spicebloom-spawnpoint-name = จุดเกิด Spice Bloom
+actor-spicebloom-name = จุดปะทุ Spice Bloom
+actor-sandworm-name = หนอนทราย (Sandworm)
+actor-sietch-name = ถ้ำชาว Fremen (Sietch)
 
 ## defaults.yaml
-meta-vehicle-generic-name = Unit
-meta-husk-generic-name = Destroyed Unit
-meta-aircrafthusk-generic-name = Unit
-meta-infantry-generic-name = Unit
-meta-plane-generic-name = Unit
-meta-building-generic-name = Structure
+meta-vehicle-generic-name = ยูนิต
+meta-husk-generic-name = ซากยูนิตที่ถูกทำลาย
+meta-aircrafthusk-generic-name = ยูนิต
+meta-infantry-generic-name = ยูนิต
+meta-plane-generic-name = ยูนิต
+meta-building-generic-name = สิ่งก่อสร้าง
 
 ## husks.yaml
-actor-mcv-husk-name = Mobile Construction Vehicle (Destroyed)
-actor-harvester-husk-name = Spice Harvester (Destroyed)
-actor-siege-tank-husk-name = Siege Tank (Destroyed)
-actor-missile-tank-husk-name = Missile Tank (Destroyed)
-actor-sonic-tank-husk-name = Sonic Tank (Destroyed)
-actor-devastator-husk-name = Devastator (Destroyed)
-actor-deviator-husk-name = Deviator (Destroyed)
-meta-combat-tank-husk-name = Combat Tank (Destroyed)
+actor-mcv-husk-name = รถศูนย์ก่อสร้างเคลื่อนที่ (ถูกทำลาย)
+actor-harvester-husk-name = รถเก็บ Spice (ถูกทำลาย)
+actor-siege-tank-husk-name = รถถัง Siege Tank (ถูกทำลาย)
+actor-missile-tank-husk-name = รถถัง Missile Tank (ถูกทำลาย)
+actor-sonic-tank-husk-name = รถถัง Sonic Tank (ถูกทำลาย)
+actor-devastator-husk-name = รถถัง Devastator (ถูกทำลาย)
+actor-deviator-husk-name = รถถัง Deviator (ถูกทำลาย)
+meta-combat-tank-husk-name = รถถังรบ (ถูกทำลาย)
 
 ## infantry.yaml
 actor-light-inf =
-    .name = Light Infantry
+    .name = ทหารราบเบา
     .description =
-    General-purpose infantry.
-      Strong vs Infantry
-      Weak vs Tanks and Artillery
+    ทหารราบอเนกประสงค์
+      ได้เปรียบ: ทหารราบ
+      เสียเปรียบ: รถถัง และ ปืนใหญ่
     .encyclopedia =
-    Lightly armored foot soldiers, equipped with 9mm RP assault rifles. They are effective against infantry and lightly armored vehicles.
+    ทหารราบเกราะเบาติดปืนไรเฟิลจู่โจม 9 มม. มีประสิทธิภาพต่อทหารราบและรถเกราะเบา
 
-    Light Infantry are resistant to missiles and large-caliber guns, but are very vulnerable to high-explosives, fire, and small arms.
-
-    Summary:
-
-        - Explosion Radius: Small
-        - Vision: Very small
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator
-        - Weak vs Combat tank, Siege tank, Grenadier, Trike, Sonic Tank
+    สรุปข้อมูล:
+        - รัศมีระเบิด: เล็ก
+        - ระยะมองเห็น: แคบมาก
+        - ได้เปรียบ: ทหารราบเบา, ทหารยิงจรวด, รถถัง Missile, รถ Deviator
+        - เสียเปรียบ: รถถังรบ, Siege Tank, ทหารขว้างระเบิด, Trike, Sonic Tank
 
 actor-engineer =
-    .name = Engineer
+    .name = วิศวกร
     .description =
-    Infiltrates and captures enemy
-    structures.
-      Strong vs Buildings
-      Weak vs Everything
-      Repairs damaged cliffs
+    แทรกซึมและยึดสิ่งก่อสร้างศัตรู
+      ได้เปรียบ: สิ่งก่อสร้าง
+      เสียเปรียบ: ทุกยูนิต
+      ซ่อมแซมหน้าผาที่เสียหายได้
     .encyclopedia =
-    Can be used to capture enemy buildings.
-
-    Engineers are resistant to anti-tank weaponry but are very vulnerable to high-explosives, fire, and small arms.
-
-    Engineer can reactivate destroyed husk to barely functional state. This allow send husk to nearest repair pad for full repair.
+    ใช้สำหรับยึดสิ่งก่อสร้างของศัตรู และสามารถกู้คืนซากรถถังที่ถูกทำลายให้พอเคลื่อนที่กลับไปซ่อมที่ลานซ่อมได้
 
 actor-trooper =
-    .name = Trooper
+    .name = ทหารยิงจรวด (Trooper)
     .description =
-    Anti-tank infantry.
-      Strong vs Tanks
-      Weak vs Infantry and Artillery
+    ทหารราบต่อต้านรถถัง
+      ได้เปรียบ: รถถัง
+      เสียเปรียบ: ทหารราบ และ ปืนใหญ่
     .encyclopedia =
-    Armed with wire-guided, armor-piercing missile warheads, Troopers are very effective against vehicles and buildings but struggle against infantry.
+    ติดอาวุธจรวดเจาะเกราะนำวิถี มีประสิทธิภาพสูงมากต่อยานเกราะและสิ่งก่อสร้าง แต่แพ้ทางทหารราบ
 
-    Troopers are resistant to anti-tank weaponry but very vulnerable to high-explosives, fire and bullet weapons.
-
-    Summary:
-
-        - Explosion Radius: Medium
-        - Vision: Small
-        - Strong vs  Combat tank, Missile tank, Quad, Trike, Deviator, Buildings, Defenses
-        - Weak vs Siege tank, Light Infantry, Grenadier, Sonic Tank
+    สรุปข้อมูล:
+        - รัศมีระเบิด: ปานกลาง
+        - ระยะมองเห็น: แคบ
+        - ได้เปรียบ: รถถังรบ, Missile Tank, Quad, Trike, Deviator, สิ่งก่อสร้าง, ป้อมป้องกัน
+        - เสียเปรียบ: Siege Tank, ทหารราบเบา, ทหารขว้างระเบิด, Sonic Tank
 
 actor-thumper =
-    .name = Thumper Infantry
+    .name = ทหารวางเครื่องล่อหนอน (Thumper)
     .description =
-    Attracts nearby worms when deployed.
-      Unarmed
+    ดึงดูดหนอนทรายใกล้เคียงเมื่อกางเครื่อง
+      ไม่มีอาวุธ
     .encyclopedia =
-    Deploys a loud hammering device that draws Sandworms to the area.
+    ติดตั้งอุปกรณ์กระแทกพื้นเสียงดังเพื่อล่อหนอนทรายมายังพื้นที่นั้น
 
 actor-fremen =
-    .name = Fremen
+    .name = นักรบ Fremen
     .description =
-    Elite infantry unit with assault rifles and rockets.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
-      Special Ability: Invisibility
+    ทหารราบชั้นยอดพร้อมปืนไรเฟิลจู่โจมและจรวด
+      ได้เปรียบ: ทหารราบ และ ยานเกราะ
+      เสียเปรียบ: ปืนใหญ่
+      ความสามารถพิเศษ: ล่องหนพรางตัว
     .encyclopedia =
-    The native desert warriors of Dune, armed with 10mm Assault Rifles and Rockets. Their firepower is equally effective against infantry and vehicles.
+    นักรบทะเลทรายพื้นเมืองแห่ง Dune ติดอาวุธไรเฟิล 10 มม. และจรวด ทรงพลังทั้งต่อทหารราบและยานเกราะ
 
-    Fremen units are very vulnerable to high-explosive and bullet weapons.
-
-    Summary:
-
-        - Explosion Radius: Medium
-        - Vision: Small
-        - Strong vs Quad, Trike, Missile tank, Combat tank, Devastator Buildings, Defenses
-        - Weak vs Siege tank, Light Infantry, Grenadier, Sonic Tank
+    สรุปข้อมูล:
+        - รัศมีระเบิด: ปานกลาง
+        - ระยะมองเห็น: แคบ
+        - ได้เปรียบ: Quad, Trike, Missile Tank, รถถังรบ, Devastator, สิ่งก่อสร้าง
+        - เสียเปรียบ: Siege Tank, ทหารราบเบา, ทหารขว้างระเบิด, Sonic Tank
 
 actor-grenadier =
-    .name = Grenadier
+    .name = ทหารขว้างระเบิด (Grenadier)
     .description =
-    Infantry with grenades.
-      Strong vs Buildings and Infantry
-      Weak vs Vehicles
+    ทหารราบติดระเบิดมือ
+      ได้เปรียบ: สิ่งก่อสร้าง และ ทหารราบ
+      เสียเปรียบ: ยานเกราะ
     .encyclopedia =
-    An infantry artillery unit strong against buildings. They have a chance of exploding when killed, so should not be grouped together.
+    หน่วยปืนใหญ่ทหารราบที่เก่งในการทำลายสิ่งก่อสร้าง มีโอกาสระเบิดเมื่อเสียชีวิตจึงไม่ควรยืนรวมกลุ่มกัน
 
-    Summary:
-
-        - Explosion Radius: Large
-        - Vision: Small
-        - Strong vs Light Infantry, Trike, Missile tank, Combat tank, Buildings, Defenses
-        - Weak vs Siege tank, Combat tank, Sonic Tank, Devastator
+    สรุปข้อมูล:
+        - รัศมีระเบิด: กว้าง
+        - ระยะมองเห็น: แคบ
+        - ได้เปรียบ: ทหารราบเบา, Trike, Missile Tank, รถถังรบ, สิ่งก่อสร้าง
+        - เสียเปรียบ: Siege Tank, รถถังรบ, Sonic Tank, Devastator
 
 actor-sardaukar =
-    .name = Sardaukar
+    .name = ทหาร Sardaukar
     .description =
-    Elite Corrino assault infantry.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
+    ทหารราบจู่โจมชั้นยอดแห่ง Corrino
+      ได้เปรียบ: ทหารราบ และ ยานเกราะ
+      เสียเปรียบ: ปืนใหญ่
     .encyclopedia =
-    Powerful heavy troopers equipped with a machine gun that is effective against infantry and a rocket launcher for targeting vehicles. When crushed Unit Explode and damage vehicle above him.
+    ทหารหนักทรงพลังติดปืนกลและเครื่องยิงจรวด เมื่อถูกรถถังทับจะระเบิดสร้างความเสียหายให้รถถังที่ทับด้วย
 
-    Summary:
-
-        - Explosion Radius: Large
-        - Vision: Small
-        - Strong vs  Trike, Quad, Missile tank, Combat tank, Buildings, Defenses
-        - Weak vs Siege tank, Sonic Tank, Grenadier, Tank Crush
+    สรุปข้อมูล:
+        - รัศมีระเบิด: กว้าง
+        - ระยะมองเห็น: แคบ
+        - ได้เปรียบ: Trike, Quad, Missile Tank, รถถังรบ, สิ่งก่อสร้าง
+        - เสียเปรียบ: Siege Tank, Sonic Tank, ทหารขว้างระเบิด
 
 actor-mpsardaukar-description =
-    Elite Harkonnen assault infantry.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
+    ทหารราบจู่โจมชั้นยอดแห่ง Harkonnen
+      ได้เปรียบ: ทหารราบ และ ยานเกราะ
+      เสียเปรียบ: ปืนใหญ่
 
 actor-saboteur =
-    .name = Saboteur
+    .name = มือวินาศกรรม (Saboteur)
     .description =
-    Sneaky infantry with explosives.
-    Turns invisible for a limited time.
-      Strong vs Buildings, Vehicles
-      Weak vs Everything
-      Special Ability: Destroys buildings and vehicles
+    หน่วยลอบเร้นพร้อมวัตถุระเบิด
+    ล่องหนได้ชั่วคราว
+      ได้เปรียบ: สิ่งก่อสร้าง, ยานเกราะ
+      เสียเปรียบ: ทุกยูนิต
+      ความสามารถพิเศษ: ทำลายสิ่งก่อสร้างและยานเกราะ
     .encyclopedia =
-    A specialized military unit of House Ordos, capable of demolishing enemy buildings and vehicles upon entry, but dying in the resulting explosion. It can activate self destruction and damage near by enemy units.
-
-    The Saboteur is resistant to anti-tank weaponry, but very vulnerable to high-explosives, fire, and bullet weapons.
+    หน่วยรบพิเศษของตระกูล Ordos สามารถแทรกซึมเข้าไประเบิดทำลายสิ่งก่อสร้างหรือยานเกราะศัตรูได้ทันที
 
 actor-nsfremen-description =
-    Elite infantry unit with assault rifles and rockets.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
+    ทหารราบชั้นยอดพร้อมปืนไรเฟิลจู่โจมและจรวด
+      ได้เปรียบ: ทหารราบ และ ยานเกราะ
+      เสียเปรียบ: ปืนใหญ่
 
 ## misc.yaml
-actor-crate-name = Crate
-actor-mpspawn-name = (multiplayer starting point)
-actor-waypoint-name = (waypoint for scripted behavior)
-actor-camera-name = (reveals area to owner)
-actor-wormspawner-name = (worm spawning location)
+actor-crate-name = ลังเสบียง
+actor-mpspawn-name = (จุดเกิดผู้เล่นหลายคน)
+actor-waypoint-name = (จุดนำทางสำหรับสคริปต์)
+actor-camera-name = (เปิดเผยพื้นที่ให้เจ้าของ)
+actor-wormspawner-name = (จุดเกิดหนอนทราย)
 
 actor-upgrade-conyard =
-    .name = Construction Yard Upgrade
+    .name = อัปเกรดศูนย์ก่อสร้าง
     .description =
-    Unlocks additional construction options:
-    - Large Concrete Slab
-    - Rocket Turret
+    ปลดล็อกตัวเลือกการก่อสร้างเพิ่มเติม:
+    - แผ่นคอนกรีตขนาดใหญ่
+    - ป้อมปืนจรวด (Rocket Turret)
 
 actor-upgrade-barracks =
-    .name = Barracks Upgrade
+    .name = อัปเกรดค่ายทหาร
     .description =
-    Unlocks additional infantry:
-    - Trooper
-    - Engineer
-    - Thumper Infantry
+    ปลดล็อกทหารราบเพิ่มเติม:
+    - ทหารยิงจรวด (Trooper)
+    - วิศวกร (Engineer)
+    - ทหารล่อหนอน (Thumper)
 
-    Required to unlock faction-specific infantry:
-    - Atreides: Grenadier
-    - Harkonnen: Sardaukar
+    จำเป็นสำหรับปลดล็อกทหารเฉพาะตระกูล:
+    - Atreides: ทหารขว้างระเบิด
+    - Harkonnen: ทหาร Sardaukar
 
 actor-upgrade-light =
-    .name = Light Factory Upgrade
+    .name = อัปเกรดโรงงานยานเกราะเบา
     .description =
-    Unlocks additional light units:
-    - Missile Quad
+    ปลดล็อกยูนิตเบาเพิ่มเติม:
+    - รถสี่ล้อติดจรวด (Missile Quad)
 
-    Required to unlock a faction-specific light unit:
+    จำเป็นสำหรับปลดล็อกยูนิตเฉพาะตระกูล:
     - Ordos: Stealth Raider Trike
 
 actor-upgrade-heavy =
-    .name = Heavy Factory Upgrade
+    .name = อัปเกรดโรงงานยานเกราะหนัก
     .description =
-    Unlocks additional construction options:
-    - IX Research Center
+    ปลดล็อกสิ่งก่อสร้างเพิ่มเติม:
+    - ศูนย์วิจัยดาว Ix (IX Research Center)
 
-    Unlocks additional heavy units:
+    ปลดล็อกยูนิตหนักเพิ่มเติม:
     - Siege Tank
     - Missile Tank
-    - MCV
+    - รถ MCV
 
 actor-upgrade-hightech =
-    .name = High Tech Factory Upgrade
+    .name = อัปเกรดโรงงานไฮเทค
     .description =
-    Unlocks the Atreides Air Strike superweapon.
+    ปลดล็อกสุดยอดอาวุธโจมตีทางอากาศของ Atreides
 
 actor-deathhand =
-    .name = Death Hand
+    .name = ขีปนาวุธ Death Hand
     .encyclopedia =
-    Armed with atomic cluster munitions, it detonates above its target, inflicting great damage over a wide area.
+    ติดหัวรบนิวเคลียร์แบบคลัสเตอร์ ระเบิดเหนือเป้าหมายสร้างความเสียหายเป็นวงกว้าง
 
 ## structures.yaml
-notification-construction-complete = Construction complete.
-notification-unit-ready = Unit ready.
-notification-repairing = Repairing.
-notification-unit-repaired = Unit repaired.
-notification-select-target = Select target.
-notification-missile-launch-detected = Missile launch detected.
-notification-airstrike-ready = Airstrike ready.
-notification-building-lost = Building lost.
-notification-reinforcements-have-arrived = Reinforcements have arrived.
-notification-death-hand-missile-prepping = Death Hand missile prepping.
-notification-death-hand-missile-ready = Death Hand missile ready.
-notification-fremen-ready = Fremen ready.
-notification-saboteur-ready = Saboteur ready.
+notification-construction-complete = การก่อสร้างเสร็จสมบูรณ์
+notification-unit-ready = ยูนิตพร้อมแล้ว
+notification-repairing = กำลังซ่อมแซม
+notification-unit-repaired = ซ่อมแซมยูนิตเรียบร้อยแล้ว
+notification-select-target = เลือกเป้าหมาย
+notification-missile-launch-detected = ตรวจพบการยิงขีปนาวุธ
+notification-airstrike-ready = การโจมตีทางอากาศพร้อมใช้งาน
+notification-building-lost = สูญเสียสิ่งก่อสร้าง
+notification-reinforcements-have-arrived = กำลังเสริมมาถึงแล้ว
+notification-death-hand-missile-prepping = กำลังเตรียมขีปนาวุธ Death Hand
+notification-death-hand-missile-ready = ขีปนาวุธ Death Hand พร้อมยิง
+notification-fremen-ready = นักรบ Fremen พร้อมแล้ว
+notification-saboteur-ready = มือวินาศกรรมพร้อมแล้ว
 
 meta-concrete =
-    .generic-name = Structure
+    .generic-name = สิ่งก่อสร้าง
     .description =
-    Provides a strong foundation that
-    protects against terrain damage.
+    มอบรากฐานที่แข็งแกร่ง
+    ป้องกันความเสียหายจากพื้นผิวทะเลทราย
 
 actor-concrete-a =
-    .name = Concrete Slab
+    .name = แผ่นคอนกรีต
     .encyclopedia =
-    Buildings not constructed on a Concrete Slab will sustain ongoing damage from the harsh desert environment of Dune. While repairs are possible, placing structures on concrete prevents continuous weathering.
+    สิ่งก่อสร้างที่ไม่ได้ตั้งบนแผ่นคอนกรีตจะได้รับความเสียหายจากสภาพแวดล้อมทะเลทรายอย่างต่อเนื่อง
 
-    Concrete is vulnerable to most weapons and cannot be repaired once damaged.
+    แผ่นคอนกรีตเปราะบางต่ออาวุธส่วนใหญ่และไม่สามารถซ่อมแซมได้
 
-actor-concrete-b-name = Large Concrete Slab
+actor-concrete-b-name = แผ่นคอนกรีตขนาดใหญ่
 
 actor-construction-yard =
-    .name = Construction Yard
-    .description = Produces structures.
+    .name = ศูนย์ก่อสร้าง
+    .description = ผลิตสิ่งก่อสร้างต่างๆ
     .encyclopedia =
-    Serving as the foundation of any base built on Arrakis, the Construction Yard produces a small amount of power and enables the construction of new structures. Protect this structure! It is critical to the success of your base.
-
-    Construction yards are fairly strong, but vulnerable to all weapons to varying degrees.
+    รากฐานสำคัญของทุกฐานทัพบนดาว Arrakis ผลิตไฟฟ้าได้เล็กน้อยและใช้สร้างสิ่งก่อสร้างใหม่ๆ ควรปกป้องไว้ให้ดี
 
 actor-wind-trap =
-    .name = Wind Trap
+    .name = เครื่องดักลม (Wind Trap)
     .description =
-    Supplies power to other
-    structures.
+    จ่ายพลังงานไฟฟ้าให้สิ่งก่อสร้างอื่น
     .encyclopedia =
-    Produces power and water for your base. Large, above-ground ducts funnel wind currents underground into massive turbines, which drive power generators and humidity extractors.
-
-    Wind Traps are vulnerable to most weapons.
+    ผลิตพลังงานไฟฟ้าและน้ำสำหรับฐานทัพของคุณ
 
 actor-barracks =
-    .name = Barracks
-    .description = Trains infantry.
+    .name = ค่ายทหาร
+    .description = ฝึกยูนิตทหารราบ
     .encyclopedia =
-    Required for producing and training light infantry units, it can be upgraded to train advanced infantry in later missions.
-
-    Barracks are vulnerable to most weapons.
+    ใช้ฝึกยูนิตทหารราบเบา และสามารถอัปเกรดเพื่อฝึกทหารราบขั้นสูงได้
 
 actor-refinery =
-    .name = Spice Refinery
+    .name = โรงกลั่น Spice
     .description =
-    Harvesters unload Spice here
-    for processing.
+    รถเก็บแร่นำ Spice มาส่งเพื่อแปรรูปที่นี่
     .encyclopedia =
-    The basis of all Spice production on Dune. Harvesters transport mined Spice to the Refinery where it is converted into credits. Refined Spice is automatically distributed to Silos and Refineries for storage. Each refinery can store Spice. A Spice Harvester is delivered by Carryall once a Refinery is built.
-
-    Refineries are vulnerable to most weapons.
+    หัวใจของเศรษฐกิจบนดาว Dune รถเก็บแร่จะนำ Spice มาแปรรูปเป็นเงินทุนที่นี่ เมื่อสร้างเสร็จจะมียาน Carryall นำส่งรถเก็บแร่มาให้ 1 คัน
 
 actor-silo =
-    .name = Silo
-    .description = Stores excess harvested Spice.
+    .name = คลังเก็บ (Silo)
+    .description = เก็บ Spice ส่วนเกินที่เก็บเกี่ยวมาได้
     .encyclopedia =
-    Store mined Spice. Any surplus from Refineries is evenly distributed among all available Silos. If storage capacity is exceeded, excess Spice is lost. Destroyed or captured Silos redistribute their contents, provided there is sufficient space.
-
-    The Spice Silo is vulnerable to most weapons.
+    ใช้เก็บ Spice ส่วนเกินจากโรงกลั่น หากคลังเต็ม Spice ส่วนเกินจะสูญหาย
 
 actor-light-factory =
-    .name = Light Factory
-    .description = Produces light vehicles.
+    .name = โรงงานยานเกราะเบา
+    .description = ผลิตยานเกราะเบา
     .encyclopedia =
-    Required to produce small, lightly armored combat vehicles. It can be upgraded in later missions to manufacture more advanced light vehicles.
-
-    A Light Factory is vulnerable to most weapons.
+    ใช้ผลิตยานรบขนาดเล็กเกราะเบา และสามารถอัปเกรดเพื่อผลิตยูนิตที่ล้ำหน้าขึ้น
 
 actor-heavy-factory =
-    .name = Heavy Factory
-    .description = Produces heavy vehicles.
+    .name = โรงงานยานเกราะหนัก
+    .description = ผลิตยานเกราะหนัก
     .encyclopedia =
-    Enables the construction of heavy vehicles such as Harvesters and Combat Tanks. With upgrades, it unlocks advanced vehicles, though some may require additional buildings.
-
-    The Heavy Factory is vulnerable to most weapons.
+    ใช้ผลิตรถเก็บแร่และรถถังรบ เมื่ออัปเกรดจะปลดล็อกรถถังขั้นสูง
 
 actor-outpost =
-    .name = Outpost
+    .name = ด่านหน้าเรดาร์ (Outpost)
     .description =
-    Provides a radar map of the battlefield.
-    Requires power to operate.
-    Detects stealth units.
+    แสดงแผนที่เรดาร์ของสนามรบ
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
+    ตรวจจับยูนิตล่องหนได้
     .encyclopedia =
-    Once enough power is available, the Radar Outpost activates, providing a radar map.
-
-    The Radar Outpost is vulnerable to most weapons.
+    เมื่อมีพลังงานเพียงพอ ด่านหน้าเรดาร์จะทำงานและแสดงผลมินิแมป
 
 actor-starport =
-    .name = Starport
-    .description = Dropzone for quick reinforcements, at a price.
+    .name = ท่าจอดยาน (Starport)
+    .description = จุดสั่งซื้อกำลังเสริมด่วนด้วยเงินทุน
     .encyclopedia =
-    Unlocks intergalactic trade with the CHOAM Merchants' Guild, where vehicles and airborne units can be purchased at varying rates. This facility is essential for acquiring units from the Guild.
-
-    Even with heavy armor, the Starport is vulnerable to most weapons.
+    เปิดการค้ากับสมาคมพ่อค้า CHOAM เพื่อสั่งซื้อยานเกราะและอากาศยานได้โดยตรง
 
 actor-wall =
-    .name = Concrete Wall
-    .generic-name = Structure
-    .description = Stops units and blocks enemy fire.
+    .name = กำแพงคอนกรีต
+    .generic-name = สิ่งก่อสร้าง
+    .description = สกัดกั้นยูนิตและป้องกันกระสุนศัตรู
     .encyclopedia =
-    The most effective defensive barriers on Dune, blocking tank fire and impeding unit movement.
-
-    Walls can only be damaged by explosive weapons, missiles and shells. Similar to Concrete Slabs, they cannot be repaired once damaged.
+    แนวป้องกันที่มีประสิทธิภาพสูงสุดบน Dune ขวางกระสุนรถถังและยูนิตศัตรูได้
 
 actor-medium-gun-turret =
-    .name = Gun Turret
+    .name = ป้อมปืนใหญ่ (Gun Turret)
     .description =
-    Defensive structure. Detects stealth units.
-      Strong vs Light vehicles
-      Medium vs Infantry
-      Weak vs Tanks and Aircraft
+    สิ่งก่อสร้างป้องกันฐาน ตรวจจับยูนิตล่องหนได้
+      ได้เปรียบ: รถเกราะเบา
+      ปานกลาง: ทหารราบ
+      เสียเปรียบ: รถถัง และ อากาศยาน
     .encyclopedia =
-    A medium-range weapon that is effective against all types of vehicle, particularly heavily armored ones. It automatically fires upon any enemy unit within its range and requires power to operate.
-
-    The Gun Turret is resistant to small arms and explosive weapons, but vulnerable to missiles and heavy explosives.
+    ป้อมปืนระยะกลางที่ยิงศัตรูในระยะโดยอัตโนมัติ
 
 actor-large-gun-turret =
-    .name = Rocket Turret
+    .name = ป้อมปืนจรวด (Rocket Turret)
     .description =
-    Defensive structure. Detects stealth units.
-    Requires power to operate.
-      Strong vs Tanks, Aircraft, Moving targets
-      Weak vs Infantry
+    สิ่งก่อสร้างป้องกันฐาน ตรวจจับยูนิตล่องหนได้
+    ต้องใช้พลังงานไฟฟ้าในการทำงาน
+      ได้เปรียบ: รถถัง, อากาศยาน, เป้าหมายเคลื่อนที่
+      เสียเปรียบ: ทหารราบ
     .encyclopedia =
-    An enhanced defensive structure with a longer range and faster rate of fire than the Gun Turret. Its advanced targeting system requires power to operate.
-
-    The Rocket Turret is resistant to firearms and explosive weapons, but vulnerable to missiles and high-caliber guns.
+    ป้อมป้องกันที่อัปเกรดแล้ว มีระยะยิงไกลกว่าและยิงเร็วกว่าป้อมปืนใหญ่
 
 actor-repair-pad =
-    .name = Repair Pad
+    .name = ลานซ่อมบำรุง (Repair Pad)
     .description =
-    Repairs vehicles.
-    Allows MCVs to be built.
+    ซ่อมแซมยานพาหนะ
+    ปลดล็อกการสร้างรถ MCV
     .encyclopedia =
-    Repairs units for a fraction of their production cost.
-
-    The Repair Pad is vulnerable to most weapons.
+    ซ่อมแซมยูนิตด้วยค่าใช้จ่ายเพียงเล็กน้อย
 
 actor-high-tech-factory =
-    .name = High Tech Factory
-    .description = Unlocks advanced technology.
-    .airstrikepower-name = Air Strike
-    .airstrikepower-description = Ornithopters bomb the target.
+    .name = โรงงานไฮเทค
+    .description = ปลดล็อกเทคโนโลยีขั้นสูง
+    .airstrikepower-name = โจมตีทางอากาศ (Air Strike)
+    .airstrikepower-description = ส่งฝูงบิน Ornithopter ทิ้งระเบิดเป้าหมาย
     .encyclopedia =
-    Produces airborne units, and is required to build Carryalls. House Atreides can upgrade this facility to build Ornithopters for air strikes in later missions.
-
-    The High Tech Factory is vulnerable to most weapons.
+    ผลิตอากาศยานและจำเป็นสำหรับการสร้าง Carryall ตระกูล Atreides สามารถอัปเกรดเพื่อใช้พลังโจมตีทางอากาศได้
 
 actor-research-centre =
-    .name = IX Research Center
-    .description = Unlocks advanced tanks.
+    .name = ศูนย์วิจัยดาว Ix (IX Research Center)
+    .description = ปลดล็อกรถถังขั้นสูง
     .encyclopedia =
-    Provides technology upgrades for both structures and vehicles. This facility is required to develop advanced special weapons and prototypes.
-
-    The IX Research Center is vulnerable to most weapons.
+    วิจัยเทคโนโลยีขั้นสูงสำหรับสิ่งก่อสร้างและยานเกราะพิเศษ
 
 actor-palace =
-    .name = Palace
-    .description = Unlocks elite infantry and weapons.
+    .name = พระราชวัง (Palace)
+    .description = ปลดล็อกทหารราบชั้นยอดและสุดยอดอาวุธ
     .encyclopedia =
-    Serves as the command center once built, offering additional options and special weapons.
-
-    Even with heavy armor, the Palace is vulnerable to most weapons.
-    .nukepower-name = Death Hand
-    .nukepower-description = Launches an atomic missile at a target location.
-    .produceactorpower-fremen-name = Recruit Fremen
-    .produceactorpower-fremen-description = Elite infantry unit with assault rifles and rockets.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
-      Special Ability: Invisibility
-    .produceactorpower-saboteur-name = Recruit Saboteur
-    .produceactorpower-saboteur-description = Sneaky infantry with explosives.
-    Can be deployed to become invisible for a limited time.
-      Strong vs Buildings
-      Weak vs Everything
-      Special Ability: Destroys buildings
+    ศูนย์บัญชาการสูงสุดที่มอบตัวเลือกและอาวุธพิเศษประจำตระกูล
+    .nukepower-name = ขีปนาวุธ Death Hand
+    .nukepower-description = ยิงขีปนาวุธนิวเคลียร์ไปยังตำแหน่งเป้าหมาย
+    .produceactorpower-fremen-name = เรียกนักรบ Fremen
+    .produceactorpower-fremen-description = ทหารราบชั้นยอดพร้อมไรเฟิลและจรวด
+      ได้เปรียบ: ทหารราบ และ ยานเกราะ
+      เสียเปรียบ: ปืนใหญ่
+      ความสามารถพิเศษ: ล่องหนพรางตัว
+    .produceactorpower-saboteur-name = เรียกมือวินาศกรรม (Saboteur)
+    .produceactorpower-saboteur-description = หน่วยลอบเร้นพร้อมระเบิด
+    ล่องหนได้ชั่วคราว
+      ได้เปรียบ: สิ่งก่อสร้าง
+      เสียเปรียบ: ทุกยูนิต
+      ความสามารถพิเศษ: ทำลายสิ่งก่อสร้าง
 
 ## vehicles.yaml
 actor-mcv =
-    .name = Mobile Construction Vehicle
+    .name = รถศูนย์ก่อสร้างเคลื่อนที่ (MCV)
     .description =
-    Deploys into a Construction Yard.
-      Unarmed
+    กางออกเพื่อตั้งเป็นศูนย์ก่อสร้าง
+      ไม่มีอาวุธ
     .encyclopedia =
-    Must be driven to an area where it can be deployed. After finding a suitable rock surface, the MCV can be transformed into a Construction Yard.
-
-    MCVs are resistant to bullets and light-explosives. They are vulnerable to missiles and high-caliber guns.
+    ขับไปยังพื้นหินที่เหมาะสมเพื่อกางออกเป็นศูนย์ก่อสร้าง
 
 actor-harvester =
-    .name = Spice Harvester
+    .name = รถเก็บแร่ Spice (Harvester)
     .description =
-    Collects Spice for processing.
-      Unarmed
+    เก็บเกี่ยวแร่ Spice เพื่อนำไปแปรรูป
+      ไม่มีอาวุธ
     .encyclopedia =
-    Resistant to bullets, and to some degree, high explosives. They are vulnerable to missiles and high-caliber guns.
-
-    A Harvester is included with a Refinery.
+    ทนทานต่อกระสุนปืนเล็ก แถมมาพร้อมกับโรงกลั่น Spice เมื่อสร้างเสร็จ
 
 actor-trike =
-    .name = Trike
+    .name = รถสามล้อ Trike
     .description =
-    Fast scout.
-      Strong vs Infantry
-      Weak vs Tanks
+    รถลาดตระเวนความเร็วสูง
+      ได้เปรียบ: ทหารราบ
+      เสียเปรียบ: รถถัง
     .encyclopedia =
-    Lightly armored, three-wheeled vehicles armed with heavy machine guns, effective against infantry and lightly armored vehicles.
+    รถสามล้อเกราะเบาติดปืนกลหนัก เหมาะสำหรับลาดตระเวนและกำจัดทหารราบ
 
-    Trikes are vulnerable to most weapons, high-caliber guns are slightly less effective against them.
-
-    Summary:
-
-        - Explosion Radius: Small
-        - Vision: Large
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator
-        - Weak vs Combat tank, Siege tank, Grenadier, Sardaukars
-
-    Tip: Trike have 0.5 range advantage against light infantry. Move them back as soon as light infantry come too close.
+    สรุปข้อมูล:
+        - รัศมีระเบิด: เล็ก
+        - ระยะมองเห็น: กว้าง
+        - ได้เปรียบ: ทหารราบเบา, ทหารยิงจรวด, Missile Tank, Deviator
+        - เสียเปรียบ: รถถังรบ, Siege Tank, ทหารขว้างระเบิด, Sardaukar
 
 actor-quad =
-    .name = Missile Quad
+    .name = รถสี่ล้อติดจรวด (Missile Quad)
     .description =
-    Missile Scout.
-      Strong vs Vehicles
-      Weak vs Infantry, Tanks
+    รถสอดแนมติดจรวด
+      ได้เปรียบ: ยานเกราะ
+      เสียเปรียบ: ทหารราบ, รถถัง
     .encyclopedia =
-    Superior to the Trike in both armor and firepower, the Quad is a four-wheeled vehicle firing armor-piercing rockets. It is effective against most vehicles.
+    เกราะหนาและยิงแรงกว่า Trike ติดจรวดเจาะเกราะที่โจมตียานเกราะได้รุนแรง
 
-    Quads are resistant to bullets and, to a lesser degree, explosives. They are vulnerable to missiles and high-caliber guns.
-
-    Summary:
-
-        - Explosion Radius: Medium
-        - Vision: Medium
-        - Strong vs  Siege tanks, Sonic Tanks, Buildings.
-        - Weak vs Combat tanks, Troopers, Missile tanks
-
-    Tip: Quad Has big inaccuracy against moving targets. Get as close to the target as possible to get maximum damage.
+    สรุปข้อมูล:
+        - รัศมีระเบิด: ปานกลาง
+        - ระยะมองเห็น: ปานกลาง
+        - ได้เปรียบ: Siege Tank, Sonic Tank, สิ่งก่อสร้าง
+        - เสียเปรียบ: รถถังรบ, ทหารยิงจรวด, Missile Tank
 
 actor-siege-tank =
-    .name = Siege Tank
+    .name = รถถัง Siege Tank
     .description =
-    Siege Artillery.
-      Strong vs Infantry and Buildings
-      Weak vs Tanks
+    ปืนใหญ่อัตตาจร
+      ได้เปรียบ: ทหารราบ และ สิ่งก่อสร้าง
+      เสียเปรียบ: รถถัง
     .encyclopedia =
-    Incredibly effective against infantry and lightly armored vehicles, but struggles against heavily armored targets. It has a long firing range.
+    มีประสิทธิภาพสูงมากต่อทหารราบและรถเกราะเบา ระยะยิงไกลมาก
 
-    Siege Tanks are resistant to bullets, and to some degree, explosives. They are vulnerable to missiles and high-caliber guns.
-
-    Big loads of high explosive shells are reason of big explosion after vehicle is destroyed
-
-    Summary:
-
-        - Explosion Radius: Large
-        - Vision: Large
-        - Strong vs any Infantry, Trike, Deviator
-        - Weak vs Combat tank, Quad, Missile tank
-
-    Tip: Siege tank can shoot beyound they vision range.
+    สรุปข้อมูล:
+        - รัศมีระเบิด: กว้าง
+        - ระยะมองเห็น: กว้าง
+        - ได้เปรียบ: ทหารราบทุกชนิด, Trike, Deviator
+        - เสียเปรียบ: รถถังรบ, Quad, Missile Tank
 
 actor-missile-tank =
-    .name = Missile Tank
+    .name = รถถัง Missile Tank
     .description =
-    Rocket Artillery.
-      Strong vs Vehicles, Buildings and Aircraft
-      Weak vs Infantry
+    รถยิงจรวดระยะไกล
+      ได้เปรียบ: ยานเกราะ, สิ่งก่อสร้าง และ อากาศยาน
+      เสียเปรียบ: ทหารราบ
     .encyclopedia =
-    Shoots down aircraft and is effective against most targets, except infantry.
+    ยิงสกัดอากาศยานและโจมตีเป้าหมายส่วนใหญ่ได้ดี ยกเว้นทหารราบ
 
-    Missile Tanks are vulnerable to most weapons, high-caliber guns are slightly less effective.
-
-    Summary:
-
-        - Explosion Radius: Medium
-        - Vision: Large
-        - Strong vs Combat tank, Devastator, Quad
-        - Weak vs any Infantry type, Trike, Stealth Raider
-
-    Tip: Missile tank can shoot beyond they vision range.
-
+    สรุปข้อมูล:
+        - รัศมีระเบิด: ปานกลาง
+        - ระยะมองเห็น: กว้าง
+        - ได้เปรียบ: รถถังรบ, Devastator, Quad
+        - เสียเปรียบ: ทหารราบทุกชนิด, Trike, Stealth Raider
 
 actor-sonic-tank =
-    .name = Sonic Tank
+    .name = รถถังคลื่นเสียง (Sonic Tank)
     .description =
-    Fires sonic shocks.
-      Strong vs Infantry and Vehicles
-      Weak vs Tanks, Rocket Artillery
+    ยิงคลื่นเสียงกระแทกทำลายล้าง
+      ได้เปรียบ: ทหารราบ และ ยานเกราะ
+      เสียเปรียบ: รถถัง, รถยิงจรวด
     .encyclopedia =
-    Most effective against infantry and lightly armored vehicles, but weaker against armored targets.
+    คลื่นเสียงจะสร้างความเสียหายต่อทุกยูนิตที่ขวางหน้าในแนวลำแสง
 
-    Its sonic waves damage all units in their path.
-
-    Resistant to bullets and small-explosives, but vulnerable to missiles and high-caliber guns.
-
-    Summary:
-
-        - Explosion Radius: Very large
-        - Vision: Medium
-        - Strong: any Infantry, Siege tank, Missile tank, Deviator
-        - Weak vs Combat tank, Quad, Devastator
-
-    Tip: Sonic wave strength increase with range. Try shoot at maximum range to get maximum damage.
+    สรุปข้อมูล:
+        - รัศมีระเบิด: กว้างมาก
+        - ระยะมองเห็น: ปานกลาง
+        - ได้เปรียบ: ทหารราบทุกชนิด, Siege Tank, Missile Tank, Deviator
+        - เสียเปรียบ: รถถังรบ, Quad, Devastator
 
 actor-devastator =
-    .name = Devastator
+    .name = รถถัง Devastator
     .description =
-    Super Heavy Tank.
-      Strong vs Tanks
-      Weak vs Rocket Artillery
+    รถถังซูเปอร์เฮฟวี
+      ได้เปรียบ: รถถัง
+      เสียเปรียบ: รถยิงจรวด
     .encyclopedia =
-    As the most powerful tank on Dune, the Devastator is slow but highly effective against most units. It fires dual plasma charges and can self-destruct on command, damaging nearby units and structures.
+    รถถังที่ทรงพลังที่สุดบนดาว Dune เคลื่อนที่ช้าแต่ยิงปืนใหญ่พลาสมาคู่ และสามารถสั่งระเบิดตัวเองได้
 
-    Resistant to bullets and high explosives, but vulnerable to missiles and high-caliber guns.
-
-    Summary:
-
-        - Explosion Radius: Large
-        - Vision: Medium
-        - Strong: Combat tank, Siege tank, Light infantry, Sonic Tank
-        - Weak vs Troopers, Missile tank, Deviator
-
-    Tip: Devastator is vulnerable against lots of Troopers. Use selfdestruct instead.
+    สรุปข้อมูล:
+        - รัศมีระเบิด: กว้าง
+        - ระยะมองเห็น: ปานกลาง
+        - ได้เปรียบ: รถถังรบ, Siege Tank, ทหารราบเบา, Sonic Tank
+        - เสียเปรียบ: ทหารยิงจรวด, Missile Tank, Deviator
 
 actor-raider =
     .name = Raider Trike
     .description =
-    Improved Scout.
-      Strong vs Infantry and Light Vehicles
-      Weak vs Tanks
+    รถลาดตระเวนรุ่นอัปเกรด
+      ได้เปรียบ: ทหารราบ และ รถเกราะเบา
+      เสียเปรียบ: รถถัง
     .encyclopedia =
-    Raider Trikes, upgraded by House Ordos, have enhanced firepower, speed, and armor. Equipped with dual 20mm cannons, they are strong against infantry and lightly armored vehicles.
-
-    Raiders are vulnerable to most weapons, though high-caliber guns (combat tanks) are slightly less effective against them.
-
-    Summary:
-
-        - Explosion Radius: small
-        - Vision: Large
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator, Trike
-        - Weak vs Combat tank, Siege tank, Grenadier, Sardaukars, Quad
+    รถสามล้อที่อัปเกรดโดยตระกูล Ordos เร็วกว่าและยิงแรงกว่า Trike ปกติ
 
 actor-stealth-raider =
     .name = Stealth Raider Trike
     .description =
-    Invisible Raider Trike.
-      Strong vs Infantry and Light Vehicles
-      Weak vs Tanks
+    Raider Trike ที่ล่องหนได้
+      ได้เปรียบ: ทหารราบ และ รถเกราะเบา
+      เสียเปรียบ: รถถัง
     .encyclopedia =
-    A cloaked version of the Raider, good for stealth attacks. It uncloaks when it fires its machine guns.
-
-    Summary:
-
-        - Explosion Radius: Small
-        - Vision: Large
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator, Trike
-        - Weak vs Combat tank, Siege tank, Grenadier, Sardaukars
-
-    Tip: Siege and Missile tanks can shoot beyound they vision. Use Stealth raider to extend they vision so they can shoot at maximum range.
+    รุ่นพรางตัวของ Raider เหมาะสำหรับการซุ่มโจมตีและเปิดระยะมองเห็นให้ปืนใหญ่
 
 actor-deviator =
-    .name = Deviator
+    .name = รถถัง Deviator
     .description =
-    Fires a warhead that changes the
-    allegiance of enemy vehicles.
+    ยิงหัวรบแก๊สที่เปลี่ยนฝ่ายยานเกราะศัตรูชั่วคราว
     .encyclopedia =
-    Fires missiles that release a silicon cloud, temporarily altering the allegiance of targeted vehicles. Personnel are only slightly affected by the cloud.
-
-    The Deviator is vulnerable to most weapons, high-caliber guns are slightly less effective.
-
-    Summary:
-
-        - Explosion Radius: Small
-        - Vision: Medium
-        - Strong vs Combat tank,  Quad, Devastator, Missile tank
-        - Weak vs any infantry, Missile tank, Sonic Tank, Trike
-
-    Tip: Deviator reload time is very long. You Hold fire for some Deviators in your mix to always have missile ready when opportunity rise.
-
+    ยิงขีปนาวุธปล่อยแก๊สซิลิคอนทำให้ยานเกราะเป้าหมายเปลี่ยนมาเป็นฝ่ายเราชั่วคราว
 
 meta-combat-tank-description =
-    Main Battle Tank.
-      Strong vs Tanks
-      Weak vs Infantry
+    รถถังรบหลัก
+      ได้เปรียบ: รถถัง
+      เสียเปรียบ: ทหารราบ
 
 actor-combat-tank-a =
-    .name = Atreides Combat Tank
+    .name = รถถังรบ Atreides
     .encyclopedia =
-    Effective against most vehicles but less suited against lightly armored targets.
-
-    Resistant to bullets and heavy explosives, but vulnerable to missiles and high-caliber guns. Atreides Combat Tank is good compromise between mobility and Armor with slight range advantage.
-
-    Summary:
-
-        - Explosion Radius: medium
-        - Vision: Medium
-        - Strong vs Combat tank, Siege tank, Quad, Sonic Tank
-        - Weak vs Trooper, Missile tank, Devastator, Deviator
-
-    Atreides tank bonus: better range
+    รถถังรบหลักของตระกูล Atreides สมดุลทั้งความคล่องตัว เกราะ และได้เปรียบระยะยิงเล็กน้อย
 
 actor-combat-tank-h =
-    .name = Harkonnen Combat Tank
+    .name = รถถังรบ Harkonnen
     .encyclopedia =
-    Effective against most vehicles but less suited against lightly armored targets.
-
-    Stronger than its counterparts, but also slower and with lower rate of fire.
-
-    Summary:
-
-        - Explosion Radius: medium
-        - Vision: Medium
-        - Strong vs Combat tank, Siege tank, Quad, Sonic Tank
-        - Weak vs Trooper, Missile tank, Devastator, Deviator
-
-    Harkonnen tank bonus: Stronger Armor
+    รถถังรบหลักของตระกูล Harkonnen เกราะหนากว่าตระกูลอื่นแต่เคลื่อนที่และยิงช้ากว่า
 
 actor-combat-tank-o =
-    .name = Ordos Combat Tank
+    .name = รถถังรบ Ordos
     .encyclopedia =
-    Effective against most vehicles but less suited against lightly armored targets.
-
-    The fastest variant of Combat Tank, but also the weakest. Best rate of fire than its counterparts.
-
-    Summary:
-
-        - Explosion Radius: medium
-        - Vision: Medium
-        - Strong vs Combat tank, Siege tank, Quad, Sonic Tank
-        - Weak vs Trooper, Missile tank, Devastator, Deviator
-
-    Ordos tank bonus: rate of fire
+    รถถังรบหลักของตระกูล Ordos เร็วที่สุดและยิงถี่ที่สุดในบรรดารถถังรบ แต่เกราะบางที่สุด
 
 meta-destroyabletile =
-    .generic-name = Passage (destroyable)
-    .name = Passage (destroyable)
+    .generic-name = ทางผ่าน (ทำลายได้)
+    .name = ทางผ่าน (ทำลายได้)
 
 meta-destroyedtile =
-    .generic-name = Passage (repairable)
-    .name = Passage (repairable)
+    .generic-name = ทางผ่าน (ซ่อมแซมได้)
+    .name = ทางผ่าน (ซ่อมแซมได้)
 
 ## ai.yaml
 bot-omnius =
-    .name = Omnius
+    .name = ออมนิอุส (Omnius)
 
 bot-vidius =
-    .name = Vidious
+    .name = วิดิอุส (Vidius)
 
 bot-gladius =
-    .name = Gladius
+    .name = กลาดิอุส (Gladius)
 
 ## map-generators.yaml
-label-random-map = Random Map
-label-clear-map-generator-option-tile = Tile
+label-random-map = สุ่มแผนที่
+label-clear-map-generator-option-tile = พื้นผิว
 label-clear-map-generator-choice-tile-sand =
-   .label = Sand
+   .label = ทราย
 label-clear-map-generator-choice-tile-concrete =
-   .label = Concrete
+   .label = คอนกรีต
 label-clear-map-generator-choice-tile-dune =
-   .label = Dune
+   .label = เนินทราย
 label-clear-map-generator-choice-tile-rock =
-   .label = Rock
+   .label = หิน
 label-clear-map-generator-choice-tile-platform =
-   .label = Platform
+   .label = แท่นฐาน
 
-label-d2k-map-generator-option-seed = Seed
-label-d2k-map-generator-option-terrain-type = Terrain Type
+label-d2k-map-generator-option-seed = ค่าสุ่ม (Seed)
+label-d2k-map-generator-option-terrain-type = ประเภทภูมิประเทศ
 label-d2k-map-generator-choice-terrain-type-rocky =
-   .label = Rocky
+   .label = โขดหิน
 label-d2k-map-generator-choice-terrain-type-rough =
-   .label = Rough
+   .label = ขรุขระ
 label-d2k-map-generator-choice-terrain-type-flat =
-   .label = Flat
+   .label = ที่ราบ
 label-d2k-map-generator-choice-terrain-type-pockets =
-   .label = Pockets
-label-d2k-map-generator-option-players = Players
+   .label = แอ่งหิน
+label-d2k-map-generator-option-players = จำนวนผู้เล่น
 
-label-d2k-map-generator-option-symmetry = Symmetry
+label-d2k-map-generator-option-symmetry = ความสมมาตร
 label-d2k-map-generator-choice-mirror-none =
-   .label = None
+   .label = ไม่มี
 label-d2k-map-generator-choice-symmetry-mirror-horizontal =
-   .label = Mirror Horizontal
+   .label = สะท้อนแนวนอน
 label-d2k-map-generator-choice-symmetry-mirror-vertical =
-   .label = Mirror Vertical
+   .label = สะท้อนแนวตั้ง
 label-d2k-map-generator-choice-symmetry-mirror-diagonal-tl =
-   .label = Mirror Diagonal (Top-Left)
+   .label = สะท้อนแนวทแยง (บนซ้าย)
 label-d2k-map-generator-choice-symmetry-mirror-diagonal-tr =
-   .label = Mirror Diagonal (Top-Right)
+   .label = สะท้อนแนวทแยง (บนขวา)
 label-d2k-map-generator-choice-symmetry-mirror-2-rotations =
-   .label = 2 Rotations
+   .label = หมุนสมมาตร 2 ด้าน
 label-d2k-map-generator-choice-symmetry-mirror-3-rotations =
-   .label = 3 Rotations
+   .label = หมุนสมมาตร 3 ด้าน
 label-d2k-map-generator-choice-symmetry-mirror-4-rotations =
-   .label = 4 Rotations
+   .label = หมุนสมมาตร 4 ด้าน
 label-d2k-map-generator-choice-symmetry-mirror-5-rotations =
-   .label = 5 Rotations
+   .label = หมุนสมมาตร 5 ด้าน
 label-d2k-map-generator-choice-symmetry-mirror-6-rotations =
-   .label = 6 Rotations
+   .label = หมุนสมมาตร 6 ด้าน
 label-d2k-map-generator-choice-symmetry-mirror-7-rotations =
-   .label = 7 Rotations
+   .label = หมุนสมมาตร 7 ด้าน
 label-d2k-map-generator-choice-symmetry-mirror-8-rotations =
-   .label = 8 Rotations
+   .label = หมุนสมมาตร 8 ด้าน
 
-label-d2k-map-generator-option-resources = Resources
+label-d2k-map-generator-option-resources = แร่ Spice
 label-d2k-map-generator-choice-resources-none =
-   .label = None
+   .label = ไม่มี
 label-d2k-map-generator-choice-resources-low =
-   .label = Low
+   .label = น้อย
 label-d2k-map-generator-choice-resources-medium =
-   .label = Medium
+   .label = ปานกลาง
 label-d2k-map-generator-choice-resources-high =
-   .label = High
+   .label = มาก
 label-d2k-map-generator-choice-resources-very-high =
-   .label = Very High
+   .label = มากที่สุด
 label-d2k-map-generator-choice-resources-full =
-   .label = Full
+   .label = เต็มพื้นที่
 
-label-d2k-map-generator-option-worms = Worms
+label-d2k-map-generator-option-worms = หนอนทราย
 label-d2k-map-generator-choice-worms-none =
-   .label = None
+   .label = ไม่มี
 label-d2k-map-generator-choice-worms-low =
-   .label = Low
+   .label = น้อย
 label-d2k-map-generator-choice-worms-medium =
-   .label = Medium
+   .label = ปานกลาง
 label-d2k-map-generator-choice-worms-high =
-   .label = High
+   .label = มาก
 
-label-d2k-map-generator-option-density = Density
+label-d2k-map-generator-option-density = ความหนาแน่น
 label-d2k-map-generator-choice-density-players =
-   .label = Scale with players
+   .label = ปรับตามจำนวนผู้เล่น
 label-d2k-map-generator-choice-density-area-and-players =
-   .label = Scale with size and players
+   .label = ปรับตามขนาดแผนที่และผู้เล่น
 label-d2k-map-generator-choice-density-area-very-low =
-   .label = Very Low
+   .label = น้อยมาก
 label-d2k-map-generator-choice-density-area-low =
-   .label = Low
+   .label = น้อย
 label-d2k-map-generator-choice-density-area-medium =
-   .label = Medium
+   .label = ปานกลาง
 label-d2k-map-generator-choice-density-area-high =
-   .label = High
+   .label = มาก
 label-d2k-map-generator-choice-density-area-very-high =
-   .label = Very High
+   .label = มากที่สุด

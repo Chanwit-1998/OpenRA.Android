@@ -24,7 +24,7 @@ Background@MULTIPLAYER_CREATESERVER_PANEL:
 			Width: 215
 			MaxLength: 50
 			Height: 25
-			Text: My OpenRA Server
+			Text: เซิร์ฟเวอร์ OpenRA ของฉัน
 		Label@PASSWORD_LABEL:
 			Y: 80
 			Width: 105

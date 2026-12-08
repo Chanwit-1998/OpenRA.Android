@@ -1,7 +1,4 @@
 ## rules.yaml
-briefing = 
-    Khalkis island contains a large quantity of ore that we need.
+briefing = เกาะ Khalkis มีแร่จำนวนมากที่เราต้องการ ฝ่ายสัมพันธมิตรก็หมายตาจะตั้งฐานที่นั่นเช่นกัน จงขัดขวางพวกมันและยึดศูนย์เรดาร์เพื่อติดตามความเคลื่อนไหวของศัตรู
     
-    The Allies are well aware of our plans, and intend to establish their own base there. See to it that they fail.
     
-    Additionally, capture their radar center so we can track Allied activity in the area.

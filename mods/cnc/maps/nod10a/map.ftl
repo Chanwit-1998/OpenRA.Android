@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    GDI is developing an orbital weapon. Our spies have located the R&D center near a large lake.
+briefing =
+    ฝ่าย GDI กำลังพัฒนาอาวุธวงโคจร สายลับของเราพบศูนย์วิจัยใกล้ทะเลสาบใหญ่
+
+    ค้นหาฐานและใช้พลซุ่มยิงสังหารหัวหน้านักวิทยาศาสตร์ของพวกมัน
     
-    Find the base and use the sniper to take out their lead scientist.

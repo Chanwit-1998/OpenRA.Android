@@ -1,7 +1,7 @@
 ## rules.yaml
-briefing = 
-    We've lost contact with one of our outposts. Before it went offline, we received a brief communique about giant ants. We're unsure what to make of this report, so we need you to investigate.  
+briefing =
+    เราขาดการติดต่อกับด่านหน้าแห่งหนึ่ง ก่อนสัญญาณขาดหายได้รับรายงานแปลกๆ เกี่ยวกับมดยักษ์
+
+    ส่งหน่วยลาดตระเวนไปตรวจสอบ ทำให้ฐานกลับมาทำงานได้ และรายงานผลกลับมา หากมีภัยคุกคาม กำลังเสริมจะถูกส่งไปช่วย
     
-    Scout the area, bring the outpost back online, and report your findings. If there is a threat, reinforcements will be sent in to help you.  
     
-    Keep the base operational and maintain radio contact -- losing this outpost again is not an option.

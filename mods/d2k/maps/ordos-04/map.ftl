@@ -1,7 +1,7 @@
 ## rules.yaml
-briefing = 
-    The Smugglers at Sietch Tabr must be neutralized. Capture the Outpost where their families have taken shelter as insurance. The children's lives will assure the loyalties of their fathers. Use an Engineer to enter and capture the building.
+briefing =
+    ต้องจัดการพวก Smuggler ที่ Sietch Tabr ส่งวิศวกรไปยึดด่านหน้าที่ครอบครัวของพวกมันหลบภัยอยู่เพื่อบีบให้พวกมันยอมจำนน
+
+    ระวังพันธมิตรใหม่ของพวกมันอย่าง Harkonnen ที่อาจเข้ามาแทรกแซงด้วย
     
-    The Smugglers' new partners, the Harkonnen, may attempt to intervene. Harkonnen firepower is great, but we have recently acquired tanks that may counter this.
     
-    Ensure our investment is used wisely.

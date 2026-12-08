@@ -1,9 +1,8 @@
 ## rules.yaml
-briefing = 
-    GDI has left itself open to the deadliest weapon of all: information.
+briefing =
+    สายลับของเราแจ้งว่าฐาน GDI ในพื้นที่นี้มีเฮลิคอปเตอร์โจมตีรุ่นใหม่ Orca ประจำการอยู่
+
+    จงขโมยมันมา แล้วบินไปทำลายหมู่บ้านใกล้เคียง เพื่อโยนความผิดให้ฝ่าย GDI
     
-    Our spies have informed us that a GDI base in your area houses an advanced attack helicopter, the Orca.
     
-    Steal this weapon, then fly to the nearby village and destroy it.
     
-    The attack will be blamed on GDI.

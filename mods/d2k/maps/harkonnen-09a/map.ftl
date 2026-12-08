@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Only the Atreides and Imperial forces now remain. The Sardaukar, still scattered from their long march from the North, cannot amass their forces to attack. Only the destruction of the Emperor's base encampment will stop the flow of Imperial forces.
+briefing =
+    ตอนนี้เหลือเพียงกองกำลัง Atreides และจักรพรรดิเท่านั้น ทำลายค่ายฐานของจักรพรรดิเพื่อหยุดการส่งกำลังเสริม
+
+    จากนั้นหันไปจัดการตระกูล Atreides และกวาดล้างพวกมันให้สิ้นซาก ยึดครอง Arrakis เพื่อตระกูล Harkonnen!
     
-    Once this has been accomplished, turn on the Atreides and annihilate them. Claim Arrakis for House Harkonnen!

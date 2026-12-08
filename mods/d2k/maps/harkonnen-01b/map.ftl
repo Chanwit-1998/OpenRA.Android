@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Mine Spice from the Imperial Basin, before the Atreides try to seize the area. Execute anyone who tries to stop you.
+briefing =
+    ขุดแร่ Spice จากแอ่งจักรวรรดิ ก่อนที่พวก Atreides จะพยายามยึดพื้นที่ กำจัดทุกคนที่ขวางทาง
+
+    สร้าง Silo เพื่อเก็บ Spice และวางสิ่งก่อสร้างบนแผ่นคอนกรีตเสมอเพื่อป้องกันการกัดกร่อน
     
-    Build Silos to store Spice. Remember to place all buildings on concrete foundations to prevent erosion. Building without concrete is inefficient. Inefficiency will not be tolerated.

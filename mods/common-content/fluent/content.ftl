@@ -1,2 +1,2 @@
 ## Metadata
-mod-title = Mod Content Manager
+mod-title = ตัวจัดการเนื้อหาม็อด

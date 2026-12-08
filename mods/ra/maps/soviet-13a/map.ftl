@@ -1,2 +1,2 @@
 ## rules.yaml
-briefing = We have another chance to capture the Chronosphere. Take out the Radar Domes to sever their link with the Chronosphere. Then capture it!
+briefing = เรามีโอกาสอีกครั้งที่จะยึด Chronosphere ทำลายหอเรดาร์เพื่อตัดการเชื่อมต่อกับ Chronosphere จากนั้นเข้ายึดมัน!

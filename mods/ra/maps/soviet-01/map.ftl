@@ -1,5 +1,3 @@
 ## rules.yaml
-briefing = 
-    A pitiful excuse for resistance has barricaded itself in this village.
+briefing = กลุ่มต่อต้านที่น่าสมเพชได้ตั้งแนวป้องกันในหมู่บ้านนี้ สตาลินสั่งให้เชือดไก่ให้ลิงดู สังหารให้หมดและทำลายบ้านเรือนของพวกมัน ใช้เครื่องบิน Yak ช่วยสั่งสอนพวกกบฏ
     
-    Stalin has decided to make an example of them. Kill them all and destroy their homes. You will have Yak aircraft to use to teach these rebels a lesson.

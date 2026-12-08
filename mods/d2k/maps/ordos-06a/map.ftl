@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    The Starport must be protected. All other efforts are secondary. No House will be allowed to interfere with the arrival of our Ixian weaponry.
+briefing =
+    ต้องปกป้อง Starport ไว้ให้ได้ เรื่องอื่นเป็นรองทั้งหมด อย่าให้ตระกูลใดมาขัดขวางการมาถึงของอาวุธจากดาว Ix
+
+    เมื่อเราครอบครองเทคโนโลยีนี้แล้ว เราจะบดขยี้ศัตรูทั้งหมด จงเอาชีวิตรอดจนกว่าจะถึงเวลานั้น
     
-    Once we possess this illegal technology, we will confuse and crush our opponents. Until then, survive.

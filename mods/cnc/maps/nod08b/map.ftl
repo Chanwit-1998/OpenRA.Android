@@ -1,7 +1,9 @@
 ## rules.yaml
-briefing = 
-    Given our limited number of troops, you must make use of all available resources.
+briefing =
+    ด้วยจำนวนทหารที่จำกัด คุณต้องใช้ทรัพยากรที่มีอยู่ทั้งหมดให้คุ้มค่า
+
+    ค้นหาฐานทัพ GDI ที่ถูกทิ้งร้างในพื้นที่และทำให้กลับมาใช้งานได้อีกครั้ง เมื่อพร้อมแล้ว ใช้อาวุธของ GDI เองจัดการพวกมัน
+
+    อย่าให้กองกำลัง GDI เหลือรอดแม้แต่คนเดียว
     
-    Find the abandoned GDI base in the area and bring it back online. Once operational, use GDI's own weapons against them.
     
-    Ensure that no GDI forces survive.

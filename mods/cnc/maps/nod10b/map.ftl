@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    GDI is developing a new, heavily armored tank. Our spies have located the GDI R&D base.
+briefing =
+    ฝ่าย GDI กำลังพัฒนารถถังเกราะหนารุ่นใหม่ สายลับของเราพบฐานวิจัยแล้ว
+
+    ใช้หน่วยจู่โจมขนาดเล็กบุกเข้าฐาน ทำลายรถถังและโรงงานในฐานให้สิ้นซาก
     
-    Use your small strike force to breach the facility. Ensure the tanks in the base are destroyed, as well as the factory.

@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    One of our outposts is under heavy attack from a nearby Soviet base. Einstein, Tanya and many of our forces were evacuated by helicopter, but were shot down on the other side of the river. Fortunately they survived the crash, but are now stranded in enemy territory and must fight their way out. The air defenses must be eliminated before another Search & Rescue helicopter can arrive.
+briefing =
+    ด่านหน้าของเราถูกฐานโซเวียตใกล้เคียงโจมตีหนัก ไอน์สไตน์และทันย่าถูกยิงตกอีกฝั่งของแม่น้ำ แต่รอดชีวิต
+
+    ทำลายระบบป้องกันภัยทางอากาศเพื่อให้เฮลิคอปเตอร์กู้ภัยเข้าไปรับได้ ขณะเดียวกันผู้ที่อยู่ที่ฐานต้องต้านทานการบุกของโซเวียตไว้
     
-    Meanwhile, those left at the base need to fend off Soviet attacks.

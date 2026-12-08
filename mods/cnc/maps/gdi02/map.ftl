@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Defend your position, deploy the MCV, then build a sizable force to search out and destroy the Nod base in the area.
+briefing =
+    ป้องกันตำแหน่งของคุณ กางรถ MCV จากนั้นสร้างกองกำลังเพื่อค้นหาและทำลายฐาน Nod ในพื้นที่
+
+    ยูนิตและสิ่งก่อสร้าง Nod ทั้งหมดต้องถูกทำลายหรือยึดครอง
     
-    All Nod units and structures must be either destroyed or captured to complete the objective.

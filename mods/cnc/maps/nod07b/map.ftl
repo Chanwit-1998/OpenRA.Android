@@ -1,9 +1,12 @@
 ## rules.yaml
-briefing = 
-    The Brotherhood has located a huge field of Tiberium in the area.
+briefing =
+    ภราดรภาพแห่ง Nod พบทุ่งแร่ไทบีเรียมขนาดใหญ่ในพื้นที่นี้
+
+    หมู่บ้านใกล้เคียงได้อ้างสิทธิ์เหนือทุ่งแร่นั้น
+
+    กำจัดชาวบ้านทั้งหมดเพื่อป้องกันความเสี่ยงต่อคนงานของเรา
+
+    มีรายงานว่ากองกำลัง GDI ในพื้นที่มีน้อยมาก การกำจัดพวกมันจึงเป็นเป้าหมายรอง
     
-    The nearby village has laid claim to the field.
     
-    Eliminate the villagers, to prevent any risk of infection to our workers.
     
-    GDI forces are reported to be minimal, so their elimination is of secondary importance.

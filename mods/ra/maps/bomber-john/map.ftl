@@ -1,19 +1,17 @@
 ## rules.yaml
 notification-ironcurtain =
-    .charging = Iron curtain charging.
-    .ready = Iron curtain ready.
+    .charging = กำลังชาร์จม่านเหล็ก
+    .ready = ม่านเหล็กพร้อมใช้งาน
 
-actor-mnlyr-name = Bomber
+actor-mnlyr-name = เครื่องบินทิ้งระเบิด
 
 actor-minvv =
-    .description = Bomb which explodes after 8 seconds
-    .name = Bomb
+    .description = ระเบิดที่จะทำงานใน 8 วินาที
+    .name = ระเบิด
 
 ## rules.yaml
 actor-player =
     .chronoshiftpower-name = Chronoshift
-    .chronoshiftpower-description = Teleport a group of vehicles across
-    the map.
-    .grantexternalconditionpower-ironcurtain-name = Invulnerability
-    .grantexternalconditionpower-ironcurtain-description = Makes a unit invulnerable
-    for 3 seconds.
+    .chronoshiftpower-description = วาร์ปกลุ่มยานพาหนะข้ามแผนที่
+    .grantexternalconditionpower-ironcurtain-name = เกราะอมตะ
+    .grantexternalconditionpower-ironcurtain-description = ทำให้ยูนิตเป็นอมตะเป็นเวลา 3 วินาที

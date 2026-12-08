@@ -1,5 +1,6 @@
 ## rules.yaml
-briefing = 
-    Strengthen your forces at our mining camp in the Imperial Basin. The Atreides must be punished for their insolence. Teach them the consequences of opposing House Harkonnen.
+briefing =
+    เสริมกำลังพลที่ค่ายเหมืองแร่ของเราในแอ่งจักรวรรดิ ตระกูล Atreides ต้องถูกลงโทษในความโอหัง สั่งสอนให้พวกมันรู้ถึงผลของการต่อต้านตระกูล Harkonnen
+
+    เรดาร์ของเราจะช่วยคุณค้นหาเป้าหมาย
     
-    Our radar will help you find your targets.

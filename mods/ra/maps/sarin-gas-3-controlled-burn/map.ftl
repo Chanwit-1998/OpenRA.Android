@@ -1,7 +1,7 @@
 ## rules.yaml
-briefing = 
-    We have infiltrated the Soviets' Sarin facility. However, the main entrance is guarded by a wall of Tesla coils. We can't move a large force in until they are taken down.
+briefing =
+    เราแทรกซึมเข้าฐานซารินได้แล้ว แต่ทางเข้าหลักมีเสาเทสลาคุ้มกันอยู่
+
+    ตัดระบบไฟฟ้าทางตะวันออกหรือทำลายโรงไฟฟ้า จากนั้นทำลายฐานศัตรู แต่ต้องยึดอาคารแปรรูปซารินทั้งหมดไว้โดยไม่ให้เสียหาย
     
-    Infiltrate the power grid to the east or destroy the power plants. Once done, reinforcements will arrive.
     
-    Destroy the Soviet compound, but capture all of the Sarin processor buildings intact -- we can't risk a chemical spill.

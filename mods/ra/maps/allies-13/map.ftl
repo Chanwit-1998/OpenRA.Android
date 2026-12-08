@@ -1,10 +1,11 @@
 ## rules.yaml
-briefing = 
-    LANDCOM 16 HQS.
-    TOP SECRET.
-    TO: FIELD COMMANDER A9
+briefing =
+    กองบัญชาการ LANDCOM 16
+    ลับที่สุด
+    ถึง: ผู้บัญชาการภาคสนาม A9
+
+    หน่วยข่าวกรองตรวจพบการเคลื่อนไหวขนาดใหญ่ของโซเวียตในพื้นที่ของคุณ สะพานใกล้เคียงคือเส้นทางสำคัญในการรุกคืบของโซเวียต ทำลายสะพานทั้งหมดโดยเร็วที่สุด ทันย่าจะคอยช่วยเหลือ จงรักษาชีวิตเธอไว้ให้ได้
+
+    รหัสยืนยัน 1612 - จบการสื่อสาร
     
-    CONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPOSIONS SHOULD DESTROY FACILITY.
-    GET OUT BEFORE NERVE GAS IS USED.
     
-    TRANSMISSION ENDS.

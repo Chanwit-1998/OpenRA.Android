@@ -1,2 +1,2 @@
 ## rules.yaml
-briefing = GDI has imported a Nuclear Detonator in an attempt to sway a few local political leaders. Infiltrate the base and steal the detonator. A chopper will be sent to meet you at a designated landing zone. Look for the landing flare once you have stolen the device.
+briefing = ฝ่าย GDI ได้นำเข้าตัวจุดชนวนนิวเคลียร์เพื่อหวังกดดันผู้นำทางการเมืองในท้องถิ่น แทรกซึมเข้าไปในฐานและขโมยตัวจุดชนวนมา เฮลิคอปเตอร์จะถูกส่งไปรับคุณที่จุดลงจอดที่กำหนด มองหาพลุสัญญาณเมื่อคุณขโมยอุปกรณ์ได้แล้ว

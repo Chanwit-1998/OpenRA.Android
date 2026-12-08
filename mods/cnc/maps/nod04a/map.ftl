@@ -1,2 +1,2 @@
 ## rules.yaml
-briefing = GDI is trying to relocate a village of sympathetic civilians. Intercept the convoy and destroy it. Ensure that no villagers survive — this will serve as a warning to any other natives who may oppose us.
+briefing = ฝ่าย GDI กำลังพยายามอพยพหมู่บ้านที่สนับสนุนพวกมัน ดักโจมตีขบวนรถและทำลายให้สิ้นซาก อย่าให้ชาวบ้านรอดชีวิตแม้แต่คนเดียว

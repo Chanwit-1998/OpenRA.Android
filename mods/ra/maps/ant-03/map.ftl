@@ -1,7 +1,7 @@
 ## rules.yaml
-briefing = 
-    The source of the ants' activity has been pinpointed to this area, we suspect that their nests are here -- they must be destroyed!
+briefing =
+    พบต้นตอของฝูงมดยักษ์ในพื้นที่นี้ คาดว่ารังของพวกมันอยู่ที่นี่และต้องถูกทำลาย!
+
+    ทีมผู้เชี่ยวชาญพลเรือนกำลังเดินทางมา ใช้พวกเขารมแก๊สทำลายรังมดทุกแห่งและกำจัดมดทั้งหมดที่พบ
     
-    A team of civilian specialists is en-route to your location. Use them to gas all the ant nests and exterminate any ants that you encounter.
     
-    Be careful -- these creatures can chew through anything. Good luck.

@@ -1,17 +1,17 @@
 dropdown-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = ระดับความยาก
+    .description = ระดับความยากของภารกิจ
 
 options-difficulty =
-    .easy = Easy
-    .normal = Normal
-    .hard = Hard
-    .tough = Real tough guy
+    .easy = ง่าย
+    .normal = ปกติ
+    .hard = ยาก
+    .tough = โหดสุดขีด (Real tough guy)
 
 ## rules.yaml
-briefing = 
-    Soviet forces are trying to retake the pass you cleared for our convoys.
+briefing =
+    กองกำลังโซเวียตกำลังพยายามยึดช่องเขาที่คุณเพิ่งเคลียร์ไว้คืน
+
+    อย่าปล่อยให้เกิดขึ้น รักษาช่องเขาและทำลายยูนิตและสิ่งก่อสร้างโซเวียตทั้งหมดในเขตนี้
     
-    Don't let this happen. Hold the pass and prevent the Soviets from taking this vital area.
     
-    Destroy all Soviet units and buildings in this region.

@@ -28,7 +28,7 @@ namespace OpenRA
 		{
 			lock (SyncObject)
 			{
-				var culture = Game.Settings?.Game?.Language ?? manifest.FluentCulture ?? "en";
+				var culture = "th";
 				modFluentBundle = new FluentBundle(culture, manifest.FluentMessages, fileSystem);
 				if (fileSystem is Map map && map.FluentMessageDefinitions != null)
 				{

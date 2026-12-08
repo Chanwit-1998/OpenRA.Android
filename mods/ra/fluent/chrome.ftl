@@ -1,64 +1,61 @@
 ## ingame-observer.yaml
-label-economy-stats-harvesters-header = Harvesters
-label-economy-stats-derricks-header = Oil Derricks
-
-
+label-economy-stats-harvesters-header = รถเก็บแร่
+label-economy-stats-derricks-header = แท่นขุดเจาะน้ำมัน
 
 ## ingame-player.yaml
 button-command-bar-force-move =
-    .tooltip = Force Move
+    .tooltip = บังคับเคลื่อนที่
     .tooltipdesc =
-    Selected units will move to the desired location
-     - Default activity for the target is suppressed
-     - Vehicles will attempt to crush enemies at the target location
-     - Helicopters will land at the target location
-     - Chrono Tanks will teleport towards the target location
+    ยูนิตที่เลือกจะเคลื่อนที่ไปยังตำแหน่งที่กำหนด
+     - ยกเลิกคำสั่งอัตโนมัติสำหรับเป้าหมายนั้น
+     - ยานเกราะจะพยายามบดขยี้ศัตรูที่ตำแหน่งเป้าหมาย
+     - เฮลิคอปเตอร์จะลงจอดที่ตำแหน่งเป้าหมาย
+     - รถถังโครโน (Chrono Tank) จะวาร์ปไปยังตำแหน่งเป้าหมาย
 
-    Left-click icon then right-click on target.
-    Hold <(Alt)> to activate temporarily while commanding units.
+    คลิกซ้ายที่ไอคอนแล้วคลิกขวาที่เป้าหมาย
+    กด <(Alt)> ค้างไว้เพื่อใช้งานชั่วคราวขณะสั่งการยูนิต
 
 button-command-bar-force-attack =
-    .tooltip = Force Attack
+    .tooltip = บังคับโจมตี
     .tooltipdesc =
-    Selected units will attack the targeted unit or location
-     - Default activity for the target is suppressed
-     - Allows targeting of own or ally forces
-     - Long-range artillery units will always target the
-       location, ignoring units and buildings
+    ยูนิตที่เลือกจะโจมตียูนิตหรือตำแหน่งเป้าหมาย
+     - ยกเลิกคำสั่งอัตโนมัติสำหรับเป้าหมายนั้น
+     - สามารถเลือกยิงฝ่ายตนเองหรือพันธมิตรได้
+     - ปืนใหญ่ระยะไกลจะยิงไปยังตำแหน่งที่กำหนดเสมอ
+       โดยไม่สนยูนิตและสิ่งก่อสร้าง
 
-    Left-click icon then right-click on target.
-    Hold <(Ctrl)> to activate temporarily while commanding units.
+    คลิกซ้ายที่ไอคอนแล้วคลิกขวาที่เป้าหมาย
+    กด <(Ctrl)> ค้างไว้เพื่อใช้งานชั่วคราวขณะสั่งการยูนิต
 
 button-command-bar-deploy =
-    .tooltip = Deploy
+    .tooltip = กางฐาน / ใช้งาน
     .tooltipdesc =
-    Selected units will perform their default deploy activity
-     - MCVs will unpack into a Construction Yard
-     - Construction Yards will re-pack into a MCV
-     - Transports will unload their passengers
-     - Demolition Trucks and MAD Tanks will self-destruct
-     - Minelayers will deploy a mine
-     - Aircraft will return to base
+    ยูนิตที่เลือกจะทำงานตามคำสั่ง Deploy เริ่มต้น
+     - รถ MCV จะกางเป็นศูนย์ก่อสร้าง (Construction Yard)
+     - ศูนย์ก่อสร้างจะพับกลับเป็นรถ MCV
+     - ยานลำเลียงจะปล่อยทหารหรือยูนิตที่บรรทุกอยู่
+     - รถบรรทุกระเบิด (Demolition Truck) และ MAD Tank จะจุดชนวนทำลายตัวเอง
+     - รถวางทุ่นระเบิด (Minelayer) จะวางทุ่นระเบิด
+     - อากาศยานจะบินกลับฐาน
 
-    Acts immediately on selected units.
+    ทำงานทันทีกับยูนิตที่เลือกอยู่
 
-button-command-bar-select-all = ALL
-button-command-bar-select-all-tooltip = Select all units on screen
+button-command-bar-select-all = ทั้งหมด
+button-command-bar-select-all-tooltip = เลือกยูนิตทั้งหมดบนหน้าจอ
 button-command-bar-deselect = X
-button-command-bar-deselect-tooltip = Deselect all units
+button-command-bar-deselect-tooltip = ยกเลิกการเลือกยูนิตทั้งหมด
 
+button-top-buttons-beacon-tooltip = ปักหมุดสัญญาณ
+button-top-buttons-sell-tooltip = ขายสิ่งก่อสร้าง
+button-top-buttons-power-tooltip = ลดการใช้พลังงาน
+button-top-buttons-repair-tooltip = ซ่อมแซม
 
-button-top-buttons-beacon-tooltip = Place Beacon
-button-top-buttons-sell-tooltip = Sell
-button-top-buttons-power-tooltip = Power Down
-button-top-buttons-repair-tooltip = Repair
-
-button-production-types-building-tooltip = Buildings
-button-production-types-defense-tooltip = Defense
-button-production-types-infantry-tooltip = Infantry
-button-production-types-vehicle-tooltip = Vehicles
-button-production-types-aircraft-tooltip = Aircraft
-button-production-types-naval-tooltip = Naval
+button-production-types-building-tooltip = สิ่งก่อสร้าง
+button-production-types-defense-tooltip = ป้องกันฐาน
+button-production-types-infantry-tooltip = ทหารราบ
+button-production-types-vehicle-tooltip = ยานเกราะ
+button-production-types-aircraft-tooltip = อากาศยาน
+button-production-types-naval-tooltip = ทัพเรือ
 
 ## ingame-debug.yaml
-button-debug-panel-power-outage = Power Outage
+button-debug-panel-power-outage = ตัดไฟชั่วคราว

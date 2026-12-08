@@ -1,9 +1,8 @@
 ## rules.yaml
-briefing = 
-    Take out the Nod turrets along the shore so Gunboats can approach the Nod base.
+briefing =
+    ทำลายป้อมปืน Nod ตามแนวชายฝั่งเพื่อให้เรือปืน (Gunboat) เข้าใกล้ฐาน Nod ได้
+
+    ฐาน Nod ต้องถูกทำลาย จับตาดูอาวุธใหม่ที่มีข่าวลือว่ากำลังพัฒนาอยู่ด้วย
     
-    The Nod base must be destroyed.
     
-    If Gunboats can get in, they should be able to destroy the base with ease.
     
-    Keep an eye out for the new weapon rumored to be under development.

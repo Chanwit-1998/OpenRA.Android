@@ -1,884 +1,884 @@
 ## Buttons
-button-cancel = Cancel
-button-retry = Retry
-button-back = Back
-button-continue = Continue
-button-quit = Quit
+button-cancel = ยกเลิก
+button-retry = ลองใหม่
+button-back = ย้อนกลับ
+button-continue = ดำเนินการต่อ
+button-quit = ออก
 
 ## Server Orders
-notification-custom-rules = This map contains custom rules. Game experience may change.
-notification-two-humans-required = This server requires at least two human players to start a match.
-notification-unknown-server-command = Unknown server command: { $command }.
-notification-admin-start-game = Only the host can start the game.
-notification-no-start-until-required-slots-full = Unable to start the game until required slots are full.
-notification-no-start-without-players = Game cannot start without players.
-notification-insufficient-enabled-spawn-points = Unable to start the game until more spawn points are enabled.
-notification-malformed-command = Malformed { $command } command.
-notification-state-unchanged-ready = Cannot change state when marked as ready.
-notification-invalid-faction-selected = Invalid faction selected: { $faction }.
-notification-state-unchanged-game-started = State cannot be changed once the game has started ({ $command }).
-notification-requires-host = Only the host can do that.
-notification-invalid-bot-slot = Cannot add bots to a slot with another client.
-notification-invalid-bot-type = Invalid bot type.
-notification-admin-change-map = Only the host can change the map.
-notification-player-disconnected = { $player } has disconnected.
-notification-team-player-disconnected = { $player } (Team { $team }) has disconnected.
-notification-observer-disconnected = { $player } (Spectator) has disconnected.
-notification-unknown-map = Map was not found on server.
-notification-searching-map = Searching for map on the Resource Center...
-notification-admin-change-configuration = Only the host can change the configuration.
-notification-changed-map = { $player } changed the map to { $map }.
-notification-hidden-map-has-been-previewed = This generated map has been previewed by the admin during creation.
-notification-you-were-kicked = You have been kicked from the server.
-notification-admin-kicked = { $admin } kicked { $player } from the server.
-notification-kicked = { $player } was kicked from the server.
-notification-temp-ban = { $admin } temporarily banned { $player } from the server.
-notification-admin-transfer-admin = Only admins can transfer admin to another player.
-notification-admin-move-spectators = Only the host can move players to spectators.
-notification-empty-slot = No one in that slot.
-notification-move-spectators = { $admin } moved { $player } to spectators.
-notification-nick-changed = { $player } is now known as { $name }.
-notification-player-dropped = A player has been dropped after timing out.
-notification-connection-problems = { $player } is experiencing connection problems.
-notification-timeout-dropped = { $player } has been dropped after timing out.
+notification-custom-rules = แผนที่นี้มีกฎที่กำหนดเอง รูปแบบการเล่นอาจเปลี่ยนแปลงได้
+notification-two-humans-required = เซิร์ฟเวอร์นี้ต้องการผู้เล่นที่เป็นคนอย่างน้อย 2 คนจึงจะเริ่มเกมได้
+notification-unknown-server-command = ไม่รู้จักคำสั่งเซิร์ฟเวอร์: { $command }
+notification-admin-start-game = เฉพาะโฮสต์เท่านั้นที่สามารถเริ่มเกมได้
+notification-no-start-until-required-slots-full = ไม่สามารถเริ่มเกมได้จนกว่าช่องที่จำเป็นจะเต็ม
+notification-no-start-without-players = ไม่สามารถเริ่มเกมได้โดยไม่มีผู้เล่น
+notification-insufficient-enabled-spawn-points = ไม่สามารถเริ่มเกมได้จนกว่าจะเปิดจุดเกิดเพิ่มเติม
+notification-malformed-command = รูปแบบคำสั่ง { $command } ไม่ถูกต้อง
+notification-state-unchanged-ready = ไม่สามารถเปลี่ยนสถานะเมื่อกดพร้อมแล้ว
+notification-invalid-faction-selected = ฝ่ายที่เลือกไม่ถูกต้อง: { $faction }
+notification-state-unchanged-game-started = ไม่สามารถเปลี่ยนสถานะได้หลังจากเกมเริ่มแล้ว ({ $command })
+notification-requires-host = เฉพาะโฮสต์เท่านั้นที่ทำสิ่งนี้ได้
+notification-invalid-bot-slot = ไม่สามารถเพิ่มบอทในช่องที่มีผู้เล่นอื่นอยู่แล้ว
+notification-invalid-bot-type = ประเภทบอทไม่ถูกต้อง
+notification-admin-change-map = เฉพาะโฮสต์เท่านั้นที่สามารถเปลี่ยนแผนที่ได้
+notification-player-disconnected = { $player } ตัดการเชื่อมต่อแล้ว
+notification-team-player-disconnected = { $player } (ทีม { $team }) ตัดการเชื่อมต่อแล้ว
+notification-observer-disconnected = { $player } (ผู้ชม) ตัดการเชื่อมต่อแล้ว
+notification-unknown-map = ไม่พบแผนที่บนเซิร์ฟเวอร์
+notification-searching-map = กำลังค้นหาแผนที่บน Resource Center...
+notification-admin-change-configuration = เฉพาะโฮสต์เท่านั้นที่สามารถเปลี่ยนการตั้งค่าได้
+notification-changed-map = { $player } เปลี่ยนแผนที่เป็น { $map }
+notification-hidden-map-has-been-previewed = แผนที่ที่สร้างขึ้นนี้ถูกแอดมินดูตัวอย่างแล้วระหว่างการสร้าง
+notification-you-were-kicked = คุณถูกเตะออกจากเซิร์ฟเวอร์
+notification-admin-kicked = { $admin } เตะ { $player } ออกจากเซิร์ฟเวอร์
+notification-kicked = { $player } ถูกเตะออกจากเซิร์ฟเวอร์
+notification-temp-ban = { $admin } แบน { $player } จากเซิร์ฟเวอร์ชั่วคราว
+notification-admin-transfer-admin = เฉพาะแอดมินเท่านั้นที่สามารถโอนสิทธิ์แอดมินให้ผู้เล่นอื่นได้
+notification-admin-move-spectators = เฉพาะโฮสต์เท่านั้นที่สามารถย้ายผู้เล่นไปเป็นผู้ชมได้
+notification-empty-slot = ไม่มีใครอยู่ในช่องนั้น
+notification-move-spectators = { $admin } ย้าย { $player } ไปเป็นผู้ชม
+notification-nick-changed = { $player } เปลี่ยนชื่อเป็น { $name }
+notification-player-dropped = ผู้เล่นถูกตัดออกจากเกมเนื่องจากหมดเวลาเชื่อมต่อ
+notification-connection-problems = { $player } กำลังประสบปัญหาการเชื่อมต่อ
+notification-timeout-dropped = { $player } ถูกตัดออกจากเกมเนื่องจากหมดเวลาเชื่อมต่อ
 notification-timeout-dropped-in =
     { $timeout ->
-        [one] { $player } will be dropped in { $timeout } second.
-       *[other] { $player } will be dropped in { $timeout } seconds.
+        [one] { $player } จะถูกตัดออกจากเกมใน { $timeout } วินาที
+       *[other] { $player } จะถูกตัดออกจากเกมใน { $timeout } วินาที
     }
-notification-error-game-started = The game has already started.
-notification-requires-password = Server requires a password.
-notification-incorrect-password = Incorrect password.
-notification-incompatible-mod = Server is running an incompatible mod.
-notification-incompatible-version = Server is running an incompatible version.
-notification-incompatible-protocol = Server is running an incompatible protocol.
-notification-you-were-banned = You have been banned from the server.
-notification-you-were-temp-banned = You have been temporarily banned from the server.
-notification-game-full = The game is full.
-notification-new-admin = { $player } is now the admin.
-notification-invalid-configuration-command = Invalid configuration command.
-notification-admin-option = Only the host can set that option.
-notification-error-number-teams = Could not parse the number of teams: { $raw }.
-notification-admin-kick = Only the host can kick players.
-notification-kick-self = The host cannot kick themselves.
-notification-kick-none = No one in that slot.
-notification-no-kick-game-started = Only spectators and defeated players can be kicked after the game has started.
-notification-admin-clear-spawn = Only admins can clear spawn points.
-notification-spawn-occupied = You cannot occupy the same spawn point as another player.
-notification-spawn-locked = The spawn point is locked to another player slot.
-notification-admin-lobby-info = Only the host can set lobby info.
-notification-invalid-lobby-info = Invalid lobby info sent.
-notification-player-color-terrain = Color was adjusted to be less similar to the terrain.
-notification-player-color-player = Color was adjusted to be less similar to another player.
-notification-invalid-player-color = Unable to determine a valid player color. A random color has been selected.
-notification-invalid-error-code = Failed to parse error message.
-notification-master-server-connected = Master server communication established.
-notification-master-server-error = Master server communication failed.
-notification-game-offline = Game has not been advertised online.
-notification-no-port-forward = Server port is not accessible from the internet.
-notification-blacklisted-server-name = Server name contains a blacklisted word.
-notification-requires-authentication = Server requires players to have an OpenRA forum account.
-notification-no-permission-to-join = You do not have permission to join this server.
-notification-slot-closed = Your slot was closed by the host.
+notification-error-game-started = เกมได้เริ่มขึ้นแล้ว
+notification-requires-password = เซิร์ฟเวอร์นี้ต้องใช้รหัสผ่าน
+notification-incorrect-password = รหัสผ่านไม่ถูกต้อง
+notification-incompatible-mod = เซิร์ฟเวอร์กำลังรันม็อดที่ไม่เข้ากัน
+notification-incompatible-version = เซิร์ฟเวอร์กำลังรันเวอร์ชันที่ไม่เข้ากัน
+notification-incompatible-protocol = เซิร์ฟเวอร์กำลังใช้โปรโตคอลที่ไม่เข้ากัน
+notification-you-were-banned = คุณถูกแบนจากเซิร์ฟเวอร์นี้
+notification-you-were-temp-banned = คุณถูกแบนจากเซิร์ฟเวอร์นี้ชั่วคราว
+notification-game-full = ห้องเกมเต็มแล้ว
+notification-new-admin = { $player } ได้รับสิทธิ์แอดมินคนใหม่
+notification-invalid-configuration-command = คำสั่งตั้งค่าไม่ถูกต้อง
+notification-admin-option = เฉพาะโฮสต์เท่านั้นที่สามารถตั้งค่าตัวเลือกนี้ได้
+notification-error-number-teams = ไม่สามารถอ่านจำนวนทีมได้: { $raw }
+notification-admin-kick = เฉพาะโฮสต์เท่านั้นที่สามารถเตะผู้เล่นได้
+notification-kick-self = โฮสต์ไม่สามารถเตะตัวเองได้
+notification-kick-none = ไม่มีใครอยู่ในช่องนั้น
+notification-no-kick-game-started = หลังจากเกมเริ่มแล้ว สามารถเตะได้เฉพาะผู้ชมและผู้เล่นที่แพ้แล้วเท่านั้น
+notification-admin-clear-spawn = เฉพาะแอดมินเท่านั้นที่สามารถล้างจุดเกิดได้
+notification-spawn-occupied = คุณไม่สามารถเลือกจุดเกิดเดียวกับผู้เล่นอื่นได้
+notification-spawn-locked = จุดเกิดนี้ถูกล็อกไว้สำหรับผู้เล่นช่องอื่น
+notification-admin-lobby-info = เฉพาะโฮสต์เท่านั้นที่สามารถตั้งค่าข้อมูลล็อบบี้ได้
+notification-invalid-lobby-info = ข้อมูลล็อบบี้ที่ส่งมาไม่ถูกต้อง
+notification-player-color-terrain = สีถูกปรับให้กลมกลืนน้อยลงกับพื้นผิวแผนที่
+notification-player-color-player = สีถูกปรับให้แตกต่างจากผู้เล่นคนอื่นมากขึ้น
+notification-invalid-player-color = ไม่สามารถกำหนดสีผู้เล่นที่ถูกต้องได้ ระบบได้สุ่มสีให้แทน
+notification-invalid-error-code = ไม่สามารถประมวลผลข้อความแสดงข้อผิดพลาดได้
+notification-master-server-connected = เชื่อมต่อกับเซิร์ฟเวอร์หลักสำเร็จแล้ว
+notification-master-server-error = เชื่อมต่อกับเซิร์ฟเวอร์หลักล้มเหลว
+notification-game-offline = เกมนี้ไม่ได้ถูกประกาศออนไลน์
+notification-no-port-forward = ไม่สามารถเข้าถึงพอร์ตของเซิร์ฟเวอร์จากอินเทอร์เน็ตได้
+notification-blacklisted-server-name = ชื่อเซิร์ฟเวอร์มีคำต้องห้าม
+notification-requires-authentication = เซิร์ฟเวอร์นี้ต้องการผู้เล่นที่มีบัญชีฟอรัม OpenRA
+notification-no-permission-to-join = คุณไม่มีสิทธิ์เข้าร่วมเซิร์ฟเวอร์นี้
+notification-slot-closed = ช่องของคุณถูกโฮสต์ปิดไปแล้ว
 
 ## ServerOrders, UnitOrders
-notification-joined = { $player } has joined the game.
-notification-lobby-disconnected = { $player } has left.
+notification-joined = { $player } เข้าร่วมเกมแล้ว
+notification-lobby-disconnected = { $player } ออกจากเกมแล้ว
 
 ## UnitOrders
-notification-game-has-started = The game has started.
-notification-game-paused = The game has been paused by { $player }.
-notification-game-unpaused = The game has been un-paused by { $player }.
+notification-game-has-started = เกมเริ่มขึ้นแล้ว
+notification-game-paused = เกมถูกหยุดชั่วคราวโดย { $player }
+notification-game-unpaused = { $player } กลับมาเล่นเกมต่อแล้ว
 
 ## Server
-notification-game-started = Game started.
+notification-game-started = เริ่มเกมแล้ว
 
 ## PlayerMessageTracker
 notification-chat-temp-disabled =
     { $remaining ->
-        [one] Chat is disabled. Please try again in { $remaining } second.
-       *[other] Chat is disabled. Please try again in { $remaining } seconds.
+        [one] แชทถูกระงับชั่วคราว กรุณาลองใหม่ในอีก { $remaining } วินาที
+       *[other] แชทถูกระงับชั่วคราว กรุณาลองใหม่ในอีก { $remaining } วินาที
     }
 
 ## VoteKickTracker
-notification-unable-to-start-a-vote = Unable to start a vote.
-notification-insufficient-votes-to-kick = Insufficient votes to kick player { $kickee }.
-notification-kick-already-voted = You have already voted.
-notification-vote-kick-started = Player { $kicker } has started a vote to kick player { $kickee }.
-notification-vote-kick-in-progress = { $percentage }% of players have voted to kick player { $kickee }.
-notification-vote-kick-ended = Vote to kick player { $kickee } has failed.
+notification-unable-to-start-a-vote = ไม่สามารถเริ่มการโหวตได้
+notification-insufficient-votes-to-kick = คะแนนโหวตไม่พอที่จะเตะผู้เล่น { $kickee }
+notification-kick-already-voted = คุณได้ลงคะแนนโหวตไปแล้ว
+notification-vote-kick-started = ผู้เล่น { $kicker } ได้เริ่มโหวตเตะผู้เล่น { $kickee }
+notification-vote-kick-in-progress = ผู้เล่น { $percentage }% โหวตให้เตะ { $kickee }
+notification-vote-kick-ended = การโหวตเตะผู้เล่น { $kickee } ไม่ผ่าน
 
 ## ActorEditLogic
-label-duplicate-actor-id = Duplicate Actor ID
-label-actor-id = Enter an Actor ID
-label-actor-owner = Owner
+label-duplicate-actor-id = Actor ID ซ้ำกัน
+label-actor-id = ใส่ Actor ID
+label-actor-owner = เจ้าของ
 
 ## ActorSelectorLogic
-label-actor-type = Type: { $actorType }
+label-actor-type = ประเภท: { $actorType }
 
 ## CommonSelectorLogic
 options-common-selector =
-    .search-results = Search Results
-    .all = All
-    .multiple = Multiple
-    .none = None
+    .search-results = ผลการค้นหา
+    .all = ทั้งหมด
+    .multiple = หลายรายการ
+    .none = ไม่มี
 
 ## SaveMapLogic
-label-unpacked-map = unpacked
+label-unpacked-map = แตกไฟล์แล้ว
 
 dialog-save-map-failed =
-    .title = Failed to save map
-    .prompt = See debug.log for details.
-    .confirm = OK
+    .title = บันทึกแผนที่ล้มเหลว
+    .prompt = ดูรายละเอียดเพิ่มเติมได้ใน debug.log
+    .confirm = ตกลง
 
 dialog-overwrite-map-failed =
-    .title = Warning
-    .prompt = By saving you will overwrite
-    an already existing map.
-    .confirm = Save
+    .title = คำเตือน
+    .prompt = การบันทึกนี้จะเขียนทับ
+    แผนที่ที่มีอยู่เดิม
+    .confirm = บันทึก
 
 dialog-overwrite-map-outside-edit =
-    .title = Warning
-    .prompt = The map has been edited from outside the editor.
-    By saving you may overwrite progress.
-    .confirm = Save
+    .title = คำเตือน
+    .prompt = แผนที่นี้ถูกแก้ไขจากภายนอกตัวแก้ไขแผนที่
+    การบันทึกอาจเขียนทับความคืบหน้าเดิม
+    .confirm = บันทึก
 
-notification-save-current-map = Saved current map.
+notification-save-current-map = บันทึกแผนที่ปัจจุบันแล้ว
 
 ## GameInfoLogic
 menu-game-info =
-    .objectives = Objectives
-    .briefing = Briefing
-    .options = Options
-    .debug = Cheats
-    .chat = Chat
+    .objectives = เป้าหมาย
+    .briefing = บทสรุปภารกิจ
+    .options = ตัวเลือก
+    .debug = สูตรโกง
+    .chat = แชท
 
 ## GameInfoObjectivesLogic, GameInfoStatsLogic
-label-mission-in-progress = In progress
-label-mission-accomplished = Accomplished
-label-mission-failed = Failed
+label-mission-in-progress = กำลังดำเนินการ
+label-mission-accomplished = ภารกิจสำเร็จ
+label-mission-failed = ภารกิจล้มเหลว
 
 ## GameInfoStatsLogic
-label-mute-player = Mute this player
-label-unmute-player = Unmute this player
-button-kick-player = Kick this player
-button-vote-kick-player = Vote to kick this player
+label-mute-player = ปิดเสียงผู้เล่นนี้
+label-unmute-player = เปิดเสียงผู้เล่นนี้
+button-kick-player = เตะผู้เล่นนี้
+button-vote-kick-player = โหวตเตะผู้เล่นนี้
 
 dialog-kick =
-    .title = Kick { $player }?
-    .prompt = This player will not be able to rejoin the game.
-    .confirm = Kick
+    .title = เตะ { $player } หรือไม่?
+    .prompt = ผู้เล่นนี้จะไม่สามารถกลับเข้ามาในเกมนี้ได้อีก
+    .confirm = เตะออก
 
 dialog-vote-kick =
-    .title = Vote to kick { $player }?
-    .prompt = This player will not be able to rejoin the game.
+    .title = โหวตเตะ { $player } หรือไม่?
+    .prompt = ผู้เล่นนี้จะไม่สามารถกลับเข้ามาในเกมนี้ได้อีก
     .prompt-break-bots =
     { $bots ->
-        [one] Kicking the game admin will also kick 1 bot.
-       *[other] Kicking the game admin will also kick { $bots } bots.
+        [one] การเตะผู้ดูแลห้องจะเตะบอทออกด้วย 1 ตัว
+       *[other] การเตะผู้ดูแลห้องจะเตะบอทออกด้วย { $bots } ตัว
     }
-    .vote-start = Start Vote
-    .vote-for = Vote For
-    .vote-against = Vote Against
-    .vote-cancel = Abstain
+    .vote-start = เริ่มโหวต
+    .vote-for = เห็นด้วย
+    .vote-against = ไม่เห็นด้วย
+    .vote-cancel = งดออกเสียง
 
-notification-vote-kick-disabled = Vote kick is disabled on this server.
+notification-vote-kick-disabled = ระบบโหวตเตะถูกปิดใช้งานบนเซิร์ฟเวอร์นี้
 
 ## GameTimerLogic
-label-paused = Paused
-label-max-speed = Max Speed
-label-replay-speed = { $percentage }% Speed
-label-replay-complete = { $percentage }% complete
+label-paused = หยุดชั่วคราว
+label-max-speed = ความเร็วสูงสุด
+label-replay-speed = ความเร็ว { $percentage }%
+label-replay-complete = เสร็จสิ้น { $percentage }%
 
 ## LobbyLogic, InGameChatLogic
-label-chat-disabled = Chat Disabled
+label-chat-disabled = แชทถูกปิดใช้งาน
 label-chat-availability =
     { $seconds ->
-        [one] Chat available in { $seconds } second...
-       *[other] Chat available in { $seconds } seconds...
+        [one] แชทใช้งานได้ในอีก { $seconds } วินาที...
+       *[other] แชทใช้งานได้ในอีก { $seconds } วินาที...
     }
 
 ## LobbyLogic, ServerListLogic
-label-bot-player = AI Player
+label-bot-player = ผู้เล่น AI
 
 ## LobbyLogic
-notification-lobby-option = { $name }: { $value }.
-notification-lobby-option-changed = { $name } changed to { $value }.
-notification-map-bots-disabled = Bots have been disabled on this map.
+notification-lobby-option = { $name }: { $value }
+notification-lobby-option-changed = เปลี่ยน { $name } เป็น { $value }
+notification-map-bots-disabled = บอทถูกปิดใช้งานในแผนที่นี้
 
 ## IngameMenuLogic
 menu-ingame =
-    .leave = Leave
-    .abort = Abort Mission
-    .restart = Restart
-    .surrender = Surrender
-    .load-game = Load Game
-    .save-game = Save Game
-    .music = Music
-    .settings = Settings
-    .return-to-map = Return to map
-    .resume = Resume
-    .save-map = Save Map
-    .exit-map = Exit Map Editor
-    .next-mission = Next Mission
+    .leave = ออกจากเกม
+    .abort = ยกเลิกภารกิจ
+    .restart = เริ่มใหม่
+    .surrender = ยอมแพ้
+    .load-game = โหลดเกม
+    .save-game = บันทึกเกม
+    .music = เพลงประกอบ
+    .settings = ตั้งค่า
+    .return-to-map = กลับไปยังแผนที่
+    .resume = เล่นต่อ
+    .save-map = บันทึกแผนที่
+    .exit-map = ออกจากตัวแก้ไขแผนที่
+    .next-mission = ภารกิจถัดไป
 
 dialog-leave-mission =
-    .title = Leave Mission
-    .prompt = Leave this game and return to the menu?
-    .confirm = Leave
-    .cancel = Stay
+    .title = ออกจากภารกิจ
+    .prompt = ต้องการออกจากเกมนี้และกลับไปที่เมนูหรือไม่?
+    .confirm = ออก
+    .cancel = อยู่ต่อ
 
 dialog-restart-mission =
-    .title = Restart
-    .prompt = Are you sure you want to restart?
-    .confirm = Restart
-    .cancel = Stay
+    .title = เริ่มใหม่
+    .prompt = คุณแน่ใจหรือไม่ว่าต้องการเริ่มใหม่?
+    .confirm = เริ่มใหม่
+    .cancel = อยู่ต่อ
 
 dialog-surrender =
-    .title = Surrender
-    .prompt = Are you sure you want to surrender?
-    .confirm = Surrender
-    .cancel = Stay
+    .title = ยอมแพ้
+    .prompt = คุณแน่ใจหรือไม่ว่าต้องการยอมแพ้?
+    .confirm = ยอมแพ้
+    .cancel = อยู่ต่อ
 
 dialog-error-max-player =
-    .title = Error: Max player count exceeded
-    .prompt = There are too many players defined ({ $players }/{ $max }).
-    .confirm = Back
+    .title = ข้อผิดพลาด: เกินจำนวนผู้เล่นสูงสุด
+    .prompt = มีการกำหนดจำนวนผู้เล่นมากเกินไป ({ $players }/{ $max })
+    .confirm = ย้อนกลับ
 
 dialog-exit-map-editor =
-    .title = Exit Map Editor
-    .prompt-unsaved = Exit and lose all unsaved changes?
-    .prompt-deleted = The map may have been deleted outside the editor
-    .confirm-anyway = Exit anyway
-    .confirm = Exit
+    .title = ออกจากตัวแก้ไขแผนที่
+    .prompt-unsaved = ออกและละทิ้งการเปลี่ยนแปลงที่ยังไม่ได้บันทึกหรือไม่?
+    .prompt-deleted = แผนที่อาจถูกลบจากภายนอกตัวแก้ไขแผนที่
+    .confirm-anyway = ออกต่อไป
+    .confirm = ออก
 
 dialog-play-map-warning =
-    .title = Warning
-    .prompt = The map may have been deleted or contains
-    errors that prevent it from being loaded.
-    .cancel = Okay
+    .title = คำเตือน
+    .prompt = แผนที่อาจถูกลบหรือมีข้อผิดพลาด
+    ทำให้ไม่สามารถโหลดได้
+    .cancel = ตกลง
 
 dialog-exit-to-map-editor =
-    .title = Leave Mission
-    .prompt = Leave this game and return to the editor?
-    .confirm = Back To Editor
-    .cancel = Stay
+    .title = ออกจากภารกิจ
+    .prompt = ต้องการออกจากเกมนี้และกลับไปยังตัวแก้ไขแผนที่หรือไม่?
+    .confirm = กลับไปตัวแก้ไข
+    .cancel = อยู่ต่อ
 
 ## IngamePowerBarLogic
 ## IngamePowerCounterLogic
-label-power-usage = Power Usage: { $usage }/{ $capacity }
-label-infinite-power = Infinite
+label-power-usage = การใช้พลังงาน: { $usage }/{ $capacity }
+label-infinite-power = ไม่จำกัด
 
 ## IngameSiloBarLogic
 ## IngameCashCounterLogic
-label-silo-usage = Silo Usage: { $usage }/{ $capacity }
+label-silo-usage = คลังแร่: { $usage }/{ $capacity }
 
 ## ObserverShroudSelectorLogic
 options-shroud-selector =
-    .all-players = All Players
-    .disable-shroud = Disable Shroud
-    .other = Other
+    .all-players = ผู้เล่นทั้งหมด
+    .disable-shroud = ปิดหมอกแผนที่
+    .other = อื่นๆ
 
 ## ObserverStatsLogic
 options-observer-stats =
-    .none = Information: None
-    .basic = Basic
-    .economy = Economy
-    .production = Production
-    .support-powers = Support Powers
-    .combat = Combat
-    .army = Army
-    .earnings-graph = Earnings (graph)
-    .army-graph = Army (graph)
+    .none = ข้อมูล: ไม่แสดง
+    .basic = พื้นฐาน
+    .economy = เศรษฐกิจ
+    .production = การผลิต
+    .support-powers = พลังสนับสนุน
+    .combat = การรบ
+    .army = กองทัพ
+    .earnings-graph = รายได้ (กราฟ)
+    .army-graph = กองทัพ (กราฟ)
 
 ## WorldTooltipLogic
-label-unrevealed-terrain = Unrevealed Terrain
+label-unrevealed-terrain = พื้นที่ที่ยังไม่สำรวจ
 
 ## KickClientLogic
 dialog-kick-client =
-    .prompt = Kick { $player }?
+    .prompt = ต้องการเตะ { $player } หรือไม่?
 
 ## KickSpectatorsLogic
 dialog-kick-spectators =
     .prompt =
     { $count ->
-        [one] Are you sure you want to kick one spectator?
-       *[other] Are you sure you want to kick { $count } spectators?
+        [one] คุณแน่ใจหรือไม่ว่าต้องการเตะผู้ชม 1 คน?
+       *[other] คุณแน่ใจหรือไม่ว่าต้องการเตะผู้ชม { $count } คน?
     }
 
 ## LobbyLogic
 options-slot-admin =
-    .add-bots = Add
-    .remove-bots = Remove
-    .configure-bots = Configure Bots
-    .teams-count = { $count } Teams
-    .humans-vs-bots = Humans vs Bots
-    .free-for-all = Free for all
-    .configure-teams = Configure Teams
+    .add-bots = เพิ่มบอท
+    .remove-bots = ลบบอท
+    .configure-bots = ตั้งค่าบอท
+    .teams-count = { $count } ทีม
+    .humans-vs-bots = คนปะทะบอท
+    .free-for-all = ตะลุมบอน (FFA)
+    .configure-teams = ตั้งค่าทีม
 
 ## LobbyLogic, InGameChatLogic
-button-general-chat = All
-button-team-chat = Team
+button-general-chat = ทั้งหมด
+button-team-chat = ทีม
 
 ## LobbyOptionsLogic, MissionBrowserLogic
-label-not-available = Not Available
+label-not-available = ไม่พร้อมใช้งาน
 
 ## LobbyUtils
 options-lobby-slot =
-    .slot = Slot
-    .open = Open
-    .closed = Closed
-    .bots = Bots
-    .bots-disabled = Bots Disabled
+    .slot = ช่องผู้เล่น
+    .open = เปิดว่าง
+    .closed = ปิด
+    .bots = บอท
+    .bots-disabled = ปิดใช้งานบอท
 
 ## MapPreviewLogic
-label-connecting = Connecting...
-label-downloading-map = Downloading { $size } kB
-label-downloading-map-progress = Downloading { $size } kB ({ $progress }%)
-button-retry-install = Retry Install
-button-retry-search = Retry Search
+label-connecting = กำลังเชื่อมต่อ...
+label-downloading-map = กำลังดาวน์โหลด { $size } kB
+label-downloading-map-progress = กำลังดาวน์โหลด { $size } kB ({ $progress }%)
+button-retry-install = ลองติดตั้งใหม่
+button-retry-search = ลองค้นหาใหม่
 ## also MapChooserLogic
-label-created-by = Created by { $author }
+label-created-by = สร้างโดย { $author }
 
 ## SpawnSelectorTooltipLogic
-label-disabled-spawn = Disabled spawn
-label-available-spawn = Available spawn
+label-disabled-spawn = จุดเกิดถูกปิดใช้งาน
+label-available-spawn = จุดเกิดว่าง
 
 ## DisplaySettingsLogic
 options-camera =
-    .close = Close
-    .medium = Medium
-    .far = Far
-    .furthest = Furthest
+    .close = ใกล้
+    .medium = ปานกลาง
+    .far = ไกล
+    .furthest = ไกลที่สุด
 
 options-display-mode =
-    .windowed = Windowed
-    .legacy-fullscreen = Fullscreen (Legacy)
-    .fullscreen = Fullscreen
+    .windowed = หน้าต่าง
+    .legacy-fullscreen = เต็มจอ (แบบเก่า)
+    .fullscreen = เต็มจอ
 
-label-video-display-index = Display { $number }
+label-video-display-index = หน้าจอที่ { $number }
 
 options-status-bars =
-    .standard = Standard
-    .show-on-damage = Show On Damage
-    .always-show = Always Show
+    .standard = มาตรฐาน
+    .show-on-damage = แสดงเมื่อเสียหาย
+    .always-show = แสดงตลอดเวลา
 
 options-target-lines =
-    .automatic = Automatic
-    .manual = Manual
-    .disabled = Disabled
+    .automatic = อัตโนมัติ
+    .manual = กำหนดเอง
+    .disabled = ปิดใช้งาน
 
-checkbox-frame-limiter = Enable Frame Limiter ({ $fps } FPS)
+checkbox-frame-limiter = เปิดใช้ตัวจำกัดเฟรมเรต ({ $fps } FPS)
 
 ## HotkeysSettingsLogic
-label-original-notice = The default is "{ $key }"
-label-duplicate-notice = This is already used for "{ $key }" in the { $context } context
-hotkey-context-any = Any
+label-original-notice = ค่าเริ่มต้นคือ "{ $key }"
+label-duplicate-notice = ปุ่มนี้ถูกใช้ไปแล้วสำหรับ "{ $key }" ในบริบท { $context }
+hotkey-context-any = ทั้งหมด
 
 ## GameplaySettingsLogic
 auto-save-interval =
-    .disabled = Disabled
+    .disabled = ปิดใช้งาน
     .options =
         { $seconds ->
-            [one] 1 second
-           *[other] { $seconds } seconds
+            [one] 1 วินาที
+           *[other] { $seconds } วินาที
         }
     .minute-options =
         { $minutes ->
-            [one] 1 minute
-           *[other] { $minutes } minutes
+            [one] 1 นาที
+           *[other] { $minutes } นาที
         }
 
-auto-save-max-file-number = { $saves } saves
+auto-save-max-file-number = { $saves } ไฟล์
 
 ## InputSettingsLogic
 options-mouse-scroll-type =
-    .disabled = Disabled
-    .standard = Standard
-    .inverted = Inverted
-    .joystick = Joystick
+    .disabled = ปิดใช้งาน
+    .standard = มาตรฐาน
+    .inverted = กลับด้าน
+    .joystick = จอยสติ๊ก
 
 ## InputSettingsLogic, IntroductionPromptLogic
 options-control-scheme =
-    .classic = Classic
-    .modern = Modern
-    .otherrts = Other RTS
+    .classic = คลาสสิก
+    .modern = สมัยใหม่
+    .otherrts = เกม RTS อื่นๆ
 
 ## SettingsLogic
 dialog-settings-save =
-    .title = Restart Required
-    .prompt = Some changes will not be applied until
-    the game is restarted.
-    .cancel = Continue
+    .title = ต้องรีสตาร์ทเกม
+    .prompt = การเปลี่ยนแปลงบางอย่างจะมีผลหลังจาก
+    รีสตาร์ทเกมใหม่
+    .cancel = ดำเนินการต่อ
 
 dialog-settings-restart =
-    .title = Restart Now?
-    .prompt = Some changes will not be applied until
-    the game is restarted. Restart now?
-    .confirm = Restart Now
-    .cancel = Restart Later
+    .title = รีสตาร์ทตอนนี้เลยหรือไม่?
+    .prompt = การเปลี่ยนแปลงบางอย่างจะมีผลหลังจากรีสตาร์ทเกม
+    ต้องการรีสตาร์ทตอนนี้เลยหรือไม่?
+    .confirm = รีสตาร์ทตอนนี้
+    .cancel = รีสตาร์ทภายหลัง
 
 dialog-settings-reset =
-    .title = Reset { $panel }
-    .prompt = Are you sure you want to reset
-    all settings in this panel?
-    .confirm = Reset
-    .cancel = Cancel
+    .title = รีเซ็ต { $panel }
+    .prompt = คุณแน่ใจหรือไม่ว่าต้องการรีเซ็ต
+    การตั้งค่าทั้งหมดในหน้านี้?
+    .confirm = รีเซ็ต
+    .cancel = ยกเลิก
 
 ## AssetBrowserLogic
-label-all-packages = All Packages
-label-length-in-seconds = { $length } sec
+label-all-packages = แพ็กเกจทั้งหมด
+label-length-in-seconds = { $length } วินาที
 
 ## ConnectionLogic
-label-connecting-to-endpoint = Connecting to { $endpoint }...
-label-could-not-connect-to-target = Could not connect to { $target }
-label-unknown-error = Unknown error
-label-password-required = Password Required
-label-connection-failed = Connection Failed
-notification-mod-switch-failed = Failed to switch mod.
+label-connecting-to-endpoint = กำลังเชื่อมต่อกับ { $endpoint }...
+label-could-not-connect-to-target = ไม่สามารถเชื่อมต่อกับ { $target }
+label-unknown-error = ข้อผิดพลาดที่ไม่ทราบสาเหตุ
+label-password-required = ต้องใช้รหัสผ่าน
+label-connection-failed = การเชื่อมต่อล้มเหลว
+notification-mod-switch-failed = สลับม็อดล้มเหลว
 
 ## GameSaveBrowserLogic
 dialog-rename-save =
-    .title = Rename Save
-    .prompt = Enter a new file name:
-    .confirm = Rename
+    .title = เปลี่ยนชื่อไฟล์เซฟ
+    .prompt = ใส่ชื่อไฟล์ใหม่:
+    .confirm = เปลี่ยนชื่อ
 
 dialog-delete-save =
-    .title = Delete selected game save?
-    .prompt = Delete '{ $save }'.
-    .confirm = Delete
+    .title = ลบไฟล์เซฟที่เลือกหรือไม่?
+    .prompt = ลบ '{ $save }'
+    .confirm = ลบ
 
 dialog-delete-all-saves =
-    .title = Delete all game saves?
+    .title = ลบไฟล์เซฟทั้งหมดหรือไม่?
     .prompt =
     { $count ->
-        [one] Delete { $count } save.
-       *[other] Delete { $count } saves.
+        [one] ลบ { $count } ไฟล์เซฟ
+       *[other] ลบ { $count } ไฟล์เซฟ
     }
-    .confirm = Delete All
+    .confirm = ลบทั้งหมด
 
-notification-save-deletion-failed = Failed to delete save file '{ $savePath }'. See the logs for details.
+notification-save-deletion-failed = ลบไฟล์เซฟ '{ $savePath }' ล้มเหลว ดูรายละเอียดเพิ่มเติมในไฟล์ log
 
 dialog-overwrite-save =
-    .title = Overwrite saved game?
-    .prompt = Overwrite { $file }?
-    .confirm = Overwrite
+    .title = บันทึกทับไฟล์เซฟเดิมหรือไม่?
+    .prompt = ต้องการบันทึกทับ { $file } หรือไม่?
+    .confirm = บันทึกทับ
 
 ## MainMenuLogic
-label-loading-news = Loading news
-label-news-retrieval-failed = Failed to retrieve news: { $message }
-label-news-parsing-failed = Failed to parse news: { $message }
-label-author-datetime = by { $author } at { $datetime }
+label-loading-news = กำลังโหลดข่าวสาร
+label-news-retrieval-failed = ดึงข่าวสารล้มเหลว: { $message }
+label-news-parsing-failed = ประมวลผลข่าวสารล้มเหลว: { $message }
+label-author-datetime = โดย { $author } เมื่อ { $datetime }
 
 ## MapChooserLogic
-label-all-maps = All Maps
-label-no-matches = No matches
+label-all-maps = แผนที่ทั้งหมด
+label-no-matches = ไม่พบรายการที่ตรงกัน
 label-player-count =
     { $players ->
-        [one] { $players } Player
-       *[other] { $players } Players
+        [one] { $players } ผู้เล่น
+       *[other] { $players } ผู้เล่น
     }
-label-map-size-huge = Huge
-label-map-size-large = Large
-label-map-size-medium = Medium
-label-map-size-small = Small
+label-map-size-huge = ใหญ่มาก
+label-map-size-large = ใหญ่
+label-map-size-medium = ปานกลาง
+label-map-size-small = เล็ก
 label-map-searching-count =
     { $count ->
-        [one] Searching the OpenRA Resource Center for { $count } map...
-       *[other] Searching the OpenRA Resource Center for { $count } maps...
+        [one] กำลังค้นหา { $count } แผนที่บน OpenRA Resource Center...
+       *[other] กำลังค้นหา { $count } แผนที่บน OpenRA Resource Center...
     }
 label-map-unavailable-count =
     { $count ->
-        [one] { $count } map was not found on the OpenRA Resource Center
-       *[other] { $count } maps were not found on the OpenRA Resource Center
+        [one] ไม่พบ { $count } แผนที่บน OpenRA Resource Center
+       *[other] ไม่พบ { $count } แผนที่บน OpenRA Resource Center
     }
 
-notification-map-deletion-failed = Failed to delete map '{ $map }'. See the debug.log file for details.
+notification-map-deletion-failed = ลบแผนที่ '{ $map }' ล้มเหลว ดูรายละเอียดในไฟล์ debug.log
 
 dialog-delete-map =
-    .title = Delete map
-    .prompt = Delete the map '{ $title }'?
-    .confirm = Delete
+    .title = ลบแผนที่
+    .prompt = ลบแผนที่ '{ $title }'?
+    .confirm = ลบ
 
 dialog-delete-all-maps =
-    .title = Delete maps
-    .prompt = Delete all maps on this page?
-    .confirm = Delete
+    .title = ลบแผนที่
+    .prompt = ลบแผนที่ทั้งหมดในหน้านี้หรือไม่?
+    .confirm = ลบ
 
 options-order-maps =
-    .player-count = Players
-    .title = Title
-    .date = Date
-    .size = Size
+    .player-count = จำนวนผู้เล่น
+    .title = ชื่อแผนที่
+    .date = วันที่
+    .size = ขนาด
 
-button-mapchooser-system-maps-tab = Official Maps
-button-mapchooser-remote-maps-tab = Server Maps
-button-mapchooser-user-maps-tab = Custom Maps
-button-mapchooser-generated-maps-tab = Generate Map
+button-mapchooser-system-maps-tab = แผนที่ทางการ
+button-mapchooser-remote-maps-tab = แผนที่เซิร์ฟเวอร์
+button-mapchooser-user-maps-tab = แผนที่กำหนดเอง
+button-mapchooser-generated-maps-tab = สุ่มสร้างแผนที่
 
 ## MissionBrowserLogic
 dialog-no-video =
-    .title = Video not installed
+    .title = ยังไม่ได้ติดตั้งวิดีโอ
     .prompt =
-        The game videos can be installed from the
-        "Manage Content" menu.
-    .cancel = Back
+        สามารถติดตั้งวิดีโอของเกมได้จาก
+        เมนู "จัดการเนื้อหาเกม"
+    .cancel = ย้อนกลับ
 
 dialog-cant-play-video =
-    .title = Unable to play video
-    .prompt = Something went wrong during video playback.
-    .cancel = Back
+    .title = ไม่สามารถเล่นวิดีโอได้
+    .prompt = เกิดข้อผิดพลาดระหว่างการเล่นวิดีโอ
+    .cancel = ย้อนกลับ
 
 ## MusicPlayerLogic
-label-sound-muted = Audio has been muted in settings.
-label-no-song-playing = No song is playing
+label-sound-muted = เสียงถูกปิดไว้ในการตั้งค่า
+label-no-song-playing = ไม่มีเพลงที่กำลังเล่น
 
 ## MuteHotkeyLogic
-label-audio-muted = Audio muted.
-label-audio-unmuted = Audio unmuted.
+label-audio-muted = ปิดเสียงแล้ว
+label-audio-unmuted = เปิดเสียงแล้ว
 
 ## PlayerProfileLogic
-label-loading-player-profile = Loading player profile...
-label-loading-player-profile-failed = Failed to load player profile.
+label-loading-player-profile = กำลังโหลดโปรไฟล์ผู้เล่น...
+label-loading-player-profile-failed = โหลดโปรไฟล์ผู้เล่นล้มเหลว
 
 ## ProductionTooltipLogic, EncyclopediaLogic
-label-requires = Requires { $prerequisites }.
+label-requires = ต้องมี { $prerequisites }
 
 ## ReplayBrowserLogic
-label-duration = Duration: { $time }
+label-duration = ระยะเวลา: { $time }
 
 options-replay-type =
-    .singleplayer = Singleplayer
-    .multiplayer = Multiplayer
+    .singleplayer = เล่นคนเดียว
+    .multiplayer = เล่นหลายคน
 
 options-winstate =
-    .victory = Victory
-    .defeat = Defeat
+    .victory = ชนะ
+    .defeat = แพ้
 
 options-save-type =
-    .autosave = Autosave
-    .manual = Manual save
+    .autosave = บันทึกอัตโนมัติ
+    .manual = บันทึกด้วยตนเอง
 
 options-replay-date =
-    .today = Today
-    .last-week = Last 7 days
-    .last-fortnight = Last 14 days
-    .last-month = Last 30 days
+    .today = วันนี้
+    .last-week = 7 วันที่ผ่านมา
+    .last-fortnight = 14 วันที่ผ่านมา
+    .last-month = 30 วันที่ผ่านมา
 
 options-replay-duration =
-    .very-short = Under 5 min
-    .short = Short (10 min)
-    .medium = Medium (30 min)
-    .long = Long (60+ min)
+    .very-short = ต่ำกว่า 5 นาที
+    .short = สั้น (10 นาที)
+    .medium = ปานกลาง (30 นาที)
+    .long = ยาว (60+ นาที)
 
 dialog-rename-replay =
-    .title = Rename Replay
-    .prompt = Enter a new file name:
-    .confirm = Rename
+    .title = เปลี่ยนชื่อรีเพลย์
+    .prompt = ใส่ชื่อไฟล์ใหม่:
+    .confirm = เปลี่ยนชื่อ
 
 dialog-delete-replay =
-    .title = Delete selected replay?
-    .prompt = Delete replay { $replay }?
-    .confirm = Delete
+    .title = ลบรีเพลย์ที่เลือกหรือไม่?
+    .prompt = ลบรีเพลย์ { $replay }?
+    .confirm = ลบ
 
 dialog-delete-all-replays =
-    .title = Delete all selected replays?
+    .title = ลบรีเพลย์ที่เลือกทั้งหมดหรือไม่?
     .prompt =
     { $count ->
-        [one] Delete { $count } replay.
-       *[other] Delete { $count } replays.
+        [one] ลบ { $count } รีเพลย์
+       *[other] ลบ { $count } รีเพลย์
     }
-    .confirm = Delete All
+    .confirm = ลบทั้งหมด
 
-notification-replay-deletion-failed = Failed to delete replay file '{ $file }'. See the debug.log file for details.
+notification-replay-deletion-failed = ลบไฟล์รีเพลย์ '{ $file }' ล้มเหลว ดูรายละเอียดในไฟล์ debug.log
 
 ## ReplayUtils
--incompatible-replay-recorded = It was recorded with
+-incompatible-replay-recorded = ไฟล์นี้ถูกบันทึกด้วย
 
 dialog-incompatible-replay =
-    .title = Incompatible Replay
-    .prompt = Replay metadata could not be read.
-    .confirm = OK
-    .prompt-unknown-version = { -incompatible-replay-recorded } an unknown version.
-    .prompt-unknown-mod = { -incompatible-replay-recorded } an unknown mod.
-    .prompt-unavailable-mod = { -incompatible-replay-recorded } an unavailable mod: { $mod }.
-    .prompt-incompatible-version = { -incompatible-replay-recorded } an incompatible version:
-    { $version }.
-    .prompt-unavailable-map = { -incompatible-replay-recorded } an unavailable map:
-    { $map }.
+    .title = รีเพลย์ไม่รองรับ
+    .prompt = ไม่สามารถอ่านข้อมูลเมตาของรีเพลย์ได้
+    .confirm = ตกลง
+    .prompt-unknown-version = { -incompatible-replay-recorded } เวอร์ชันที่ไม่รู้จัก
+    .prompt-unknown-mod = { -incompatible-replay-recorded } ม็อดที่ไม่รู้จัก
+    .prompt-unavailable-mod = { -incompatible-replay-recorded } ม็อดที่ไม่มีอยู่: { $mod }
+    .prompt-incompatible-version = { -incompatible-replay-recorded } เวอร์ชันที่ไม่เข้ากัน:
+    { $version }
+    .prompt-unavailable-map = { -incompatible-replay-recorded } แผนที่ที่ไม่มีอยู่:
+    { $map }
 
 # SelectUnitsByTypeHotkeyLogic
-nothing-selected = Nothing selected.
+nothing-selected = ไม่ได้เลือกยูนิตใด
 
 ## SelectUnitsByTypeHotkeyLogic, SelectAllUnitsHotkeyLogic
 selected-units-across-screen =
     { $units ->
-        [one] Selected one unit across screen.
-       *[other] Selected { $units } units across screen.
+        [one] เลือก 1 ยูนิตบนหน้าจอ
+       *[other] เลือก { $units } ยูนิตบนหน้าจอ
     }
 
 selected-units-across-map =
     { $units ->
-        [one] Selected one unit across map.
-       *[other] Selected { $units } units across map.
+        [one] เลือก 1 ยูนิตทั่วแผนที่
+       *[other] เลือก { $units } ยูนิตทั่วแผนที่
     }
 
 ## ServerCreationLogic
-label-internet-server-nat-A = Internet Server (UPnP/NAT-PMP
-label-internet-server-nat-B-enabled = Enabled
-label-internet-server-nat-B-not-supported = Not Supported
-label-internet-server-nat-B-disabled = Disabled
+label-internet-server-nat-A = เซิร์ฟเวอร์อินเทอร์เน็ต (UPnP/NAT-PMP
+label-internet-server-nat-B-enabled = เปิดใช้งาน
+label-internet-server-nat-B-not-supported = ไม่รองรับ
+label-internet-server-nat-B-disabled = ปิดใช้งาน
 label-internet-server-nat-C = ):
 
-label-local-server = Local Server:
+label-local-server = เซิร์ฟเวอร์ในวง LAN:
 
 dialog-server-creation-failed =
-    .prompt = Could not listen on port { $port }.
-    .prompt-port-used = Check if the port is already being used.
-    .prompt-error = Error is: "{ $message }" ({ $code }).
-    .title = Server Creation Failed
-    .cancel = Back
+    .prompt = ไม่สามารถเปิดรับการเชื่อมต่อบนพอร์ต { $port }
+    .prompt-port-used = กรุณาตรวจสอบว่าพอร์ตนี้ถูกใช้งานอยู่แล้วหรือไม่
+    .prompt-error = ข้อผิดพลาด: "{ $message }" ({ $code })
+    .title = สร้างเซิร์ฟเวอร์ล้มเหลว
+    .cancel = ย้อนกลับ
 
 ## ServerListLogic
 label-players-online-count =
     { $players ->
-        [one] { $players } Player Online
-       *[other] { $players } Players Online
+        [one] ผู้เล่นออนไลน์ { $players } คน
+       *[other] ผู้เล่นออนไลน์ { $players } คน
     }
 
-label-search-status-failed = Failed to query server list.
-label-search-status-no-games = No games found. Try changing filters.
-label-no-server-selected = No Server Selected
+label-search-status-failed = ดึงรายชื่อเซิร์ฟเวอร์ล้มเหลว
+label-search-status-no-games = ไม่พบห้องเกม ลองเปลี่ยนตัวกรอง
+label-no-server-selected = ยังไม่ได้เลือกเซิร์ฟเวอร์
 
-label-map-status-searching = Searching...
-label-map-classification-unknown = Unknown Map
+label-map-status-searching = กำลังค้นหา...
+label-map-classification-unknown = แผนที่ไม่ทราบชื่อ
 
 label-players-count =
     { $players ->
-        [0] No Players
-        [one] One Player
-       *[other] { $players } Players
+        [0] ไม่มีผู้เล่น
+        [one] ผู้เล่น 1 คน
+       *[other] ผู้เล่น { $players } คน
     }
 
 label-bots-count =
     { $bots ->
-        [0] No Bots
-        [one] One Bot
-       *[other] { $bots } Bots
+        [0] ไม่มีบอท
+        [one] บอท 1 ตัว
+       *[other] บอท { $bots } ตัว
     }
 
 ## ServerListLogic, ReplayBrowserLogic, ObserverShroudSelectorLogic
-label-players = Players
+label-players = ผู้เล่น
 
 ## ServerListLogic, GameInfoStatsLogic
-label-spectators = Spectators
+label-spectators = ผู้ชม
 label-spectators-count =
     { $spectators ->
-        [0] No Spectators
-        [one] One Spectator
-       *[other] { $spectators } Spectators
+        [0] ไม่มีผู้ชม
+        [one] ผู้ชม 1 คน
+       *[other] ผู้ชม { $spectators } คน
     }
 
 ## ServerlistLogic, GameInfoStatsLogic, ObserverShroudSelectorLogic, SpawnSelectorTooltipLogic, ReplayBrowserLogic
-label-team-name = Team { $team }
-label-no-team = No Team
+label-team-name = ทีม { $team }
+label-no-team = ไม่มีทีม
 
-label-playing = Playing
-label-waiting = Waiting
+label-playing = กำลังเล่น
+label-waiting = กำลังรอ
 
 label-other-players-count =
     { $players ->
-        [one] One other player
-       *[other] { $players } other players
+        [one] ผู้เล่นอื่น 1 คน
+       *[other] ผู้เล่นอื่น { $players } คน
     }
 
 label-in-progress-for =
     { $minutes ->
-        [0] In progress for less than a minute.
-        [one] In progress for { $minutes } minute.
-       *[other] In progress for { $minutes } minutes.
+        [0] กำลังเล่นมาไม่ถึง 1 นาที
+        [one] กำลังเล่นมาแล้ว { $minutes } นาที
+       *[other] กำลังเล่นมาแล้ว { $minutes } นาที
     }
 
-label-password-protected = Password protected
-label-waiting-for-players = Waiting for players
-label-server-shutting-down = Server shutting down
-label-unknown-server-state = Unknown server state
+label-password-protected = มีรหัสผ่านป้องกัน
+label-waiting-for-players = กำลังรอผู้เล่น
+label-server-shutting-down = เซิร์ฟเวอร์กำลังปิดตัว
+label-unknown-server-state = ไม่ทราบสถานะเซิร์ฟเวอร์
 
 ## Game
-notification-saved-screenshot = Saved screenshot { $filename }
+notification-saved-screenshot = บันทึกภาพหน้าจอ { $filename } แล้ว
 
 ## ChatCommands
-notification-invalid-command = { $name } is not a valid command.
+notification-invalid-command = { $name } ไม่ใช่คำสั่งที่ถูกต้อง
 
 ## DebugMenuLogic
-tooltip-debug-command = Cheat command: { $command }
+tooltip-debug-command = คำสั่งสูตรโกง: { $command }
 
 ## DebugVisualizationCommands
-description-combat-geometry = toggles combat geometry overlay.
-description-render-geometry = toggles render geometry overlay.
-description-screen-map-overlay = toggles screen map overlay.
-description-depth-buffer = toggles depth buffer overlay.
-description-actor-tags-overlay = toggles actor tags overlay.
+description-combat-geometry = เปิด/ปิดขอบเขตการรบ
+description-render-geometry = เปิด/ปิดขอบเขตการวาด
+description-screen-map-overlay = เปิด/ปิดแผนที่หน้าจอ
+description-depth-buffer = เปิด/ปิดบัฟเฟอร์ความลึก
+description-actor-tags-overlay = เปิด/ปิดแท็กยูนิต
 
 ## DevCommands
-notification-invalid-cash-amount = Invalid cash amount.
-description-toggle-visibility = toggles visibility checks and minimap.
-description-give-cash = gives the default or specified amount of money.
-description-give-cash-all = gives the default or specified amount of money to all players and AI.
-description-instant-building = toggles instant building.
-description-build-anywhere = toggles the ability to build anywhere.
-description-unlimited-power = toggles infinite power.
-description-enable-tech = toggles the ability to build everything.
-description-fast-charge = toggles near-instant support power charging.
-description-dev-cheat-all = toggles all cheats and gives you some cash for your trouble.
-description-dev-crash = crashes the game.
-description-levelup-actor = adds a specified number of levels to the selected actors.
-description-player-experience = adds a specified amount of player experience to the local player.
-description-power-outage = causes a 5-second power outage for the local player.
-description-grow-resources = grows resources on the map.
-description-clear-shroud = reveals the entire map.
-description-reset-shroud = hides the entire map.
-description-heal-selected-actors = heals selected actors.
-description-kill-selected-actors = kills selected actors.
-description-dispose-selected-actors = disposes selected actors.
+notification-invalid-cash-amount = จำนวนเงินไม่ถูกต้อง
+description-toggle-visibility = เปิด/ปิดการตรวจสอบระยะมองเห็นและมินิแมป
+description-give-cash = เพิ่มเงินตามค่าเริ่มต้นหรือจำนวนที่ระบุ
+description-give-cash-all = เพิ่มเงินให้ผู้เล่นและ AI ทั้งหมด
+description-instant-building = เปิด/ปิดการสร้างทันที
+description-build-anywhere = เปิด/ปิดการสร้างได้ทุกที่
+description-unlimited-power = เปิด/ปิดพลังงานไม่จำกัด
+description-enable-tech = เปิด/ปิดการสร้างได้ทุกอย่าง
+description-fast-charge = เปิด/ปิดการชาร์จพลังสนับสนุนเกือบทันที
+description-dev-cheat-all = เปิดสูตรโกงทั้งหมดและเพิ่มเงินให้
+description-dev-crash = ทำให้เกมแครช (สำหรับทดสอบ)
+description-levelup-actor = เพิ่มเลเวลให้ยูนิตที่เลือกตามจำนวนที่ระบุ
+description-player-experience = เพิ่มค่าประสบการณ์ให้ผู้เล่น
+description-power-outage = ทำให้ไฟฟ้าดับ 5 วินาทีสำหรับผู้เล่น
+description-grow-resources = เร่งการเติบโตของแร่บนแผนที่
+description-clear-shroud = เปิดเผยแผนที่ทั้งหมด
+description-reset-shroud = ซ่อนแผนที่ทั้งหมด
+description-heal-selected-actors = รักษายูนิตที่เลือก
+description-kill-selected-actors = ทำลายยูนิตที่เลือก
+description-dispose-selected-actors = ลบยูนิตที่เลือกออกจากแผนที่
 
 ## DevCommands, DebugVisualizationCommands, CustomTerrainDebugOverlay, ActorMapOverlay, CellTriggerOverlay, ExitsDebugOverlayManager, HierarchicalPathFinderOverlay, PathFinderOverlay, TerrainGeometryOverlay
-notification-cheats-disabled = Cheats are disabled.
+notification-cheats-disabled = สูตรโกงถูกปิดใช้งานอยู่
 
 ## HelpCommands
-notification-available-commands = Here are the available commands:
-description-no-description = no description available.
-description-help-description = provides useful info about various commands.
+notification-available-commands = คำสั่งที่สามารถใช้งานได้:
+description-no-description = ไม่มีคำอธิบาย
+description-help-description = แสดงข้อมูลที่เป็นประโยชน์เกี่ยวกับคำสั่งต่างๆ
 
 ## PlayerCommands
-description-pause-description = pause or unpause the game.
-description-surrender-description = self-destruct everything and lose the game.
+description-pause-description = หยุดชั่วคราวหรือเล่นเกมต่อ
+description-surrender-description = ทำลายฐานตัวเองทั้งหมดและยอมแพ้
 
 ## DeveloperMode, GainsExperience, PowerManager
-notification-cheat-used = Cheat used: { $cheat } by { $player }{ $suffix }.
+notification-cheat-used = ใช้สูตรโกง: { $cheat } โดย { $player }{ $suffix }
 
 ## DeveloperMode, DebugVisualizationCommands, CustomTerrainDebugOverlay, ActorMapOverlay, CellTriggerOverlay, ExitsDebugOverlayManager, HierarchicalPathFinderOverlay, PathFinderOverlay, TerrainGeometryOverlay
-notification-cheat-enabled = Cheat enabled: { $cheat } by { $player }.
-notification-cheat-disabled = Cheat disabled: { $cheat } by { $player }.
+notification-cheat-enabled = เปิดใช้สูตรโกง: { $cheat } โดย { $player }
+notification-cheat-disabled = ปิดใช้สูตรโกง: { $cheat } โดย { $player }
 
 ## CustomTerrainDebugOverlay
-description-custom-terrain-debug-overlay = toggles the custom terrain debug overlay.
+description-custom-terrain-debug-overlay = เปิด/ปิดโอเวอร์เลย์ภูมิประเทศพิเศษ
 
 ## CellTriggerOverlay
-description-cell-triggers-overlay = toggles the script triggers overlay.
+description-cell-triggers-overlay = เปิด/ปิดโอเวอร์เลย์ทริกเกอร์สคริปต์
 
 ## HierarchicalPathFinderOverlay
-description-hpf-debug-overlay = toggles the hierarchical pathfinder overlay.
+description-hpf-debug-overlay = เปิด/ปิดโอเวอร์เลย์ระบบค้นหาเส้นทางแบบลำดับชั้น
 
 ## PathFinderOverlay
-description-path-debug-overlay = toggles a visualization of path searching.
+description-path-debug-overlay = เปิด/ปิดการแสดงผลการค้นหาเส้นทาง
 
 ## TerrainGeometryOverlay
-description-terrain-geometry-overlay = toggles the terrain geometry overlay.
+description-terrain-geometry-overlay = เปิด/ปิดโอเวอร์เลย์ขอบเขตภูมิประเทศ
 
 ## ActorMapOverlay
-description-actor-map-overlay = toggles the actor map overlay.
+description-actor-map-overlay = เปิด/ปิดโอเวอร์เลย์แผนที่ยูนิต
 
 ## MapOptions, MissionBrowserLogic
 options-game-speed =
-    .slowest = Slowest
-    .slower = Slower
-    .normal = Normal
-    .fast = Fast
-    .faster = Faster
-    .fastest = Fastest
+    .slowest = ช้าที่สุด
+    .slower = ช้าลง
+    .normal = ปกติ
+    .fast = เร็ว
+    .faster = เร็วขึ้น
+    .fastest = เร็วที่สุด
 
 ## TimeLimitManager
 options-time-limit =
-    .no-limit = No limit
+    .no-limit = ไม่จำกัดเวลา
     .options =
         { $minutes ->
-            [one] { $minutes } minute
-           *[other] { $minutes } minutes
+            [one] { $minutes } นาที
+           *[other] { $minutes } นาที
         }
 
-notification-time-limit-expired = Time limit has expired.
+notification-time-limit-expired = หมดเวลาการแข่งขันแล้ว
 
 ## EditorActorBrush
-notification-added-actor = Added { $name } ({ $id })
+notification-added-actor = เพิ่ม { $name } ({ $id }) แล้ว
 
 ## EditorCopyPasteBrush
-notification-copied-tiles = Copied { $tiles } tiles
-notification-copied-actors = Copied { $actors } actors
-notification-copied-tiles-actors = Copied { $tiles } tiles and { $actors } actors
+notification-copied-tiles = คัดลอก { $tiles } ไทล์แล้ว
+notification-copied-actors = คัดลอก { $actors } ยูนิต/สิ่งก่อสร้างแล้ว
+notification-copied-tiles-actors = คัดลอก { $tiles } ไทล์ และ { $actors } ยูนิต/สิ่งก่อสร้างแล้ว
 
 ## EditorDefaultBrush
-notification-selected-area = Selected area { $x },{ $y } ({ $width },{ $height })
-notification-removed-area = Removed area { $x },{ $y } ({ $width },{ $height })
-notification-selected-actor = Selected actor { $id }
-notification-cleared-selection = Cleared selection
-notification-removed-actor = Removed { $name } ({ $id })
-notification-removed-resource = Removed { $type }
-notification-moved-actor = Moved { $id } from { $x1 },{ $y1 } to { $x2 },{ $y2 }
+notification-selected-area = เลือกพื้นที่ { $x },{ $y } ({ $width },{ $height })
+notification-removed-area = ลบพื้นที่ { $x },{ $y } ({ $width },{ $height })
+notification-selected-actor = เลือก { $id }
+notification-cleared-selection = ล้างการเลือกแล้ว
+notification-removed-actor = ลบ { $name } ({ $id }) แล้ว
+notification-removed-resource = ลบ { $type } แล้ว
+notification-moved-actor = ย้าย { $id } จาก { $x1 },{ $y1 } ไปยัง { $x2 },{ $y2 }
 
 ## EditorResourceBrush
 notification-added-resource =
     { $count ->
-       [one] Added one cell of { $type }
-      *[other] Added { $count } cells of { $type }
+       [one] เพิ่ม { $type } 1 ช่อง
+      *[other] เพิ่ม { $type } { $count } ช่อง
     }
 
 ## EditorTileBrush
-notification-added-tile = Added tile { $id }
-notification-filled-tile = Filled with tile { $id }
+notification-added-tile = เพิ่มไทล์ { $id }
+notification-filled-tile = เติมด้วยไทล์ { $id }
 
 ## EditorMarkerLayerBrush
 notification-added-marker-tiles-markers =
-    .red = red
-    .orange = orange
-    .yellow = yellow
-    .green = green
-    .cyan = cyan
-    .blue = blue
-    .purple = purple
-    .magenta = magenta
+    .red = แดง
+    .orange = ส้ม
+    .yellow = เหลือง
+    .green = เขียว
+    .cyan = ฟ้าอมเขียว
+    .blue = น้ำเงิน
+    .purple = ม่วง
+    .magenta = บานเย็น
 notification-added-marker-tiles =
     { $count ->
-       [one] Added { $type } marker tile
-      *[other] Added { $count } { $type } marker tiles
+       [one] เพิ่มไทล์มาร์กเกอร์สี{ $type }
+      *[other] เพิ่มไทล์มาร์กเกอร์สี{ $type } { $count } ช่อง
     }
 notification-removed-marker-tiles =
     { $count ->
-       [one] Removed marker tile
-      *[other] Removed { $count } marker tiles
+       [one] ลบไทล์มาร์กเกอร์แล้ว
+      *[other] ลบไทล์มาร์กเกอร์ { $count } ช่องแล้ว
     }
 notification-cleared-selected-marker-tiles =
     { $count ->
-       [one] Cleared { $type } marker tile
-      *[other] Cleared { $count } { $type } marker tiles
+       [one] ล้างไทล์มาร์กเกอร์สี{ $type }แล้ว
+      *[other] ล้างไทล์มาร์กเกอร์สี{ $type } { $count } ช่องแล้ว
     }
-notification-cleared-all-marker-tiles = Cleared { $count } marker tiles
+notification-cleared-all-marker-tiles = ล้างไทล์มาร์กเกอร์ { $count } ช่องแล้ว
 
 ## EditorActionManager
-notification-opened = Opened
+notification-opened = เปิดแล้ว
 
 ## MapOverlaysLogic
 mirror-mode =
-    .none = None
-    .flip = Flip
-    .rotate = Rotate
+    .none = ไม่มี
+    .flip = พลิกกลับ
+    .rotate = หมุน
 
 ## ActorEditLogic
-notification-edited-actor = Edited { $name } ({ $id })
-notification-edited-actor-id = Edited { $name } ({ $old-id }-> { $new-id })
+notification-edited-actor = แก้ไข { $name } ({ $id }) แล้ว
+notification-edited-actor-id = แก้ไข { $name } ({ $old-id }-> { $new-id }) แล้ว
 
 ## ConquestVictoryConditions, StrategicVictoryConditions
-notification-player-is-victorious = { $player } is victorious.
-notification-player-is-defeated = { $player } is defeated.
+notification-player-is-victorious = { $player } เป็นฝ่ายชนะ
+notification-player-is-defeated = { $player } เป็นฝ่ายพ่ายแพ้
 
 ## OrderManager
-notification-desync-compare-logs = Out of sync in frame { $frame }.
-    Compare syncreport.log with other players.
+notification-desync-compare-logs = ข้อมูลไม่ตรงกัน (Out of sync) ที่เฟรม { $frame }
+    กรุณาเปรียบเทียบไฟล์ syncreport.log กับผู้เล่นคนอื่น
 
 ## WidgetUtils
-label-win-state-won = Won
-label-win-state-lost = Lost
-label-client-state-disconnected = Gone
+label-win-state-won = ชนะ
+label-win-state-lost = แพ้
+label-client-state-disconnected = หลุดการเชื่อมต่อ
 
 ## Player
 enumerated-bot-name =
@@ -894,11 +894,11 @@ keycode-modifier =
     .meta = Meta
     .cmd = Cmd
     .shift = Shift
-    .none = None
+    .none = ไม่มี
 
 ## KeycodeExts
 keycode =
-    .unknown = Undefined
+    .unknown = ไม่ระบุ
     .return = Return
     .escape = Escape
     .backspace = Backspace
@@ -990,10 +990,10 @@ keycode =
     .delete = Delete
     .end = End
     .pagedown = PageDown
-    .right = Right
-    .left = Left
-    .down = Down
-    .up = Up
+    .right = ขวา
+    .left = ซ้าย
+    .down = ลง
+    .up = ขึ้น
     .numlockclear = Numlock
     .kp_divide = Keypad /
     .kp_multiply = Keypad *
@@ -1138,15 +1138,15 @@ keycode =
     .mouse5 = Mouse 5
 
 ## MapGeneratorToolLogic
-notification-map-generator-generated = Generated using { $name }
+notification-map-generator-generated = สร้างด้วย { $name } แล้ว
 
 dialog-notification-map-generator-failed =
-    .title = Map generation failed
-    .prompt = See debug.log for details.
-    .cancel = Dismiss
+    .title = การสร้างแผนที่ล้มเหลว
+    .prompt = ดูรายละเอียดเพิ่มเติมได้ใน debug.log
+    .cancel = ปิด
 
 ## EditorTilingPathBrush
-notification-tiling-path-started = Started tiling path
-notification-tiling-path-updated = Updated tiling path
-notification-tiling-path-reset = Discarded tiling path
-notification-tiling-path-painted = Painted tiling path
+notification-tiling-path-started = เริ่มวาดเส้นทางไทล์แล้ว
+notification-tiling-path-updated = อัปเดตเส้นทางไทล์แล้ว
+notification-tiling-path-reset = ยกเลิกเส้นทางไทล์แล้ว
+notification-tiling-path-painted = วาดเส้นทางไทล์ลงแผนที่แล้ว

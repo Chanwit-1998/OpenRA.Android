@@ -1,5 +1,3 @@
 ## rules.yaml
-briefing = 
-    A spy who compromised the security of a northern sarin gas site has been traced back to Lund, Sweden, by Nadia's intelligence groups.
+briefing = สายลับที่เจาะระบบฐานแก๊สซารินทางเหนือถูกแกะรอยมาถึงเมือง Lund ประเทศสวีเดน หน่วยรบโซเวียตถูกส่งไปตามล่าสังหารมันแล้ว
     
-    He has been marked for death and a squad of Soviet troops has been dispatched to to hunt him down.

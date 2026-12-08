@@ -1,7 +1,9 @@
 ## rules.yaml
 briefing =
-    The Atreides and Harkonnen are supported by our deceitful Emperor.  They shelter in the ridges to the East.  Our mercenaries will engage them. Again, the hired soldiers will desert if they sustain too many casualties.  Watch for their treachery. With or without them, House Ordos must triumph.
+    ทั้ง Atreides และ Harkonnen ต่างได้รับการสนับสนุนจากจักรพรรดิเจ้าเล่ห์ พวกมันตั้งมั่นอยู่บนสันเขาทางตะวันออก
 
-    Spies report increasing Atreides troop movements in the region. Use the information wisely.
+    ทหารรับจ้างของเราจะเข้าปะทะ แต่ระวังอย่าให้พวกมันสูญเสียมากเกินไปจนถอนตัว ไม่ว่าจะมีพวกมันหรือไม่ ตระกูล Ordos ต้องชนะ
 
-    Objective:  Eradicate all hostile forces. That is the mission. 
+    เป้าหมาย: กวาดล้างกองกำลังศัตรูทั้งหมด
+
+

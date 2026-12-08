@@ -1,68 +1,67 @@
 ## encyclopedia.yaml, mainmenu.yaml
-label-mentat-title = Mentat
-button-mods-title = Mods
-button-panel-language = Language
-button-close = Close
+label-mentat-title = เมนแทต (Mentat)
+button-mods-title = ม็อด
+button-panel-language = ภาษา
+button-close = ปิด
 
 ## ingame-menu.yaml
-label-menu-buttons-title = Options
+label-menu-buttons-title = ตัวเลือก
 
 ## ingame-observer.yaml
-button-observer-widget-options = Options
-label-economy-stats-harvesters-header = Harvesters
-label-economy-stats-carryalls-header = Carryalls
-label-deliver-in-timer = DELIVERY IN: { $time }
+button-observer-widget-options = ตัวเลือก
+label-economy-stats-harvesters-header = รถเก็บแร่
+label-economy-stats-carryalls-header = ยานลำเลียง Carryall
+label-deliver-in-timer = จัดส่งใน: { $time }
 
 ## ingame-player.yaml
 button-command-bar-force-move =
-    .tooltip = Force Move
+    .tooltip = บังคับเคลื่อนที่
     .tooltipdesc =
-    Selected units will move to the desired location
-     - Default activity for the target is suppressed
-     - Vehicles will attempt to crush enemies at the target location
-     - Deployed thumpers will undeploy and move to the target location
+    ยูนิตที่เลือกจะเคลื่อนที่ไปยังตำแหน่งที่กำหนด
+     - ยกเลิกคำสั่งอัตโนมัติสำหรับเป้าหมายนั้น
+     - ยานเกราะจะพยายามบดขยี้ศัตรูที่ตำแหน่งเป้าหมาย
+     - เครื่องส่งเสียงล่อหนอน (Thumper) ที่กางอยู่จะพับเก็บและเคลื่อนที่ไปยังตำแหน่งเป้าหมาย
 
-    Left-click icon then right-click on target.
-    Hold <(Alt)> to activate temporarily while commanding units.
+    คลิกซ้ายที่ไอคอนแล้วคลิกขวาที่เป้าหมาย
+    กด <(Alt)> ค้างไว้เพื่อใช้งานชั่วคราวขณะสั่งการยูนิต
 
 button-command-bar-force-attack =
-    .tooltip = Force Attack
+    .tooltip = บังคับโจมตี
     .tooltipdesc =
-    Selected units will attack the targeted unit or location
-     - Default activity for the target is suppressed
-     - Allows targeting of own or ally forces
+    ยูนิตที่เลือกจะโจมตียูนิตหรือตำแหน่งเป้าหมาย
+     - ยกเลิกคำสั่งอัตโนมัติสำหรับเป้าหมายนั้น
+     - สามารถเลือกยิงฝ่ายตนเองหรือพันธมิตรได้
 
-    Left-click icon then right-click on target.
-    Hold <(Ctrl)> to activate temporarily while commanding units.
+    คลิกซ้ายที่ไอคอนแล้วคลิกขวาที่เป้าหมาย
+    กด <(Ctrl)> ค้างไว้เพื่อใช้งานชั่วคราวขณะสั่งการยูนิต
 
 button-command-bar-guard =
-    .tooltip = Guard
+    .tooltip = คุ้มกัน
     .tooltipdesc =
-    Selected units will follow the targeted unit.
+    ยูนิตที่เลือกจะติดตามและคุ้มกันยูนิตเป้าหมาย
 
-    Left-click icon then right-click on target unit.
+    คลิกซ้ายที่ไอคอนแล้วคลิกขวาที่ยูนิตเป้าหมาย
 
 button-command-bar-deploy =
-    .tooltip = Deploy
+    .tooltip = กางฐาน / ใช้งาน
     .tooltipdesc =
-    Selected units will perform their default deploy activity
-     - MCVs will unpack into a Construction Yard
-     - Thumpers will start or stop attracting worms
-     - Devastators will become immobilized and explode
+    ยูนิตที่เลือกจะทำงานตามคำสั่ง Deploy เริ่มต้น
+     - รถ MCV จะกางเป็นศูนย์ก่อสร้าง (Construction Yard)
+     - เครื่องล่อหนอน (Thumper) จะเริ่มหรือหยุดดึงดูดหนอนทราย
+     - รถถัง Devastator จะหยุดนิ่งและระเบิดตัวเอง
 
+button-top-buttons-repair-tooltip = ซ่อมแซม
+button-top-buttons-sell-tooltip = ขายสิ่งก่อสร้าง
+button-top-buttons-beacon-tooltip = ปักหมุดสัญญาณ
+button-top-buttons-power-tooltip = ลดการใช้พลังงาน
 
-button-top-buttons-repair-tooltip = Repair
-button-top-buttons-sell-tooltip = Sell
-button-top-buttons-beacon-tooltip = Place Beacon
-button-top-buttons-power-tooltip = Power Down
+purchase-panel-button-tooltip = สั่งซื้อยูนิตที่เลือก
+purchase-panel-label-delivery = จัดส่งใน:
 
-purchase-panel-button-tooltip = Order selected units
-purchase-panel-label-delivery = DELIVERY IN:
-
-button-production-types-building-tooltip = Buildings
-button-production-types-infantry-tooltip = Infantry
-button-production-types-vehicle-tooltip = Light Vehicles
-button-production-types-tanks-tooltip = Heavy Vehicles
-button-production-types-aircraft-tooltip = Aircraft
-button-production-types-starport-tooltip = Starport
-button-production-types-upgrade-tooltip = Upgrades
+button-production-types-building-tooltip = สิ่งก่อสร้าง
+button-production-types-infantry-tooltip = ทหารราบ
+button-production-types-vehicle-tooltip = ยานเกราะเบา
+button-production-types-tanks-tooltip = ยานเกราะหนัก
+button-production-types-aircraft-tooltip = อากาศยาน
+button-production-types-starport-tooltip = ท่าจอดยาน (Starport)
+button-production-types-upgrade-tooltip = อัปเกรด

@@ -1,179 +1,178 @@
 ## campaign.lua
-objective-failed = Objective Failed
-objective-completed = Objective Completed
+objective-failed = ภารกิจล้มเหลว
+objective-completed = ภารกิจสำเร็จ
 
-primary = Primary
-secondary = Secondary
+primary = ภารกิจหลัก
+secondary = ภารกิจรอง
 
-new-primary-objective = New Primary Objective
-new-secondary-objective = New Secondary Objective
+new-primary-objective = ภารกิจหลักใหม่
+new-secondary-objective = ภารกิจรองใหม่
 
-mentat = Mentat
+mentat = เมนแทต (Mentat)
 
 ## atreides-01ab, atreides03ab, harkonnen-01a, ordos-05
-harvested-resources = Harvested resources: { $harvested }/{ $goal }
-harvest-spice = Harvest { $spice } Solaris worth of Spice.
-not-enough-silos = We don't have enough silo space to store the required amount of Spice!
+harvested-resources = เก็บเกี่ยวทรัพยากรแล้ว: { $harvested }/{ $goal }
+harvest-spice = เก็บเกี่ยวเครื่องเทศ (Spice) ให้ได้มูลค่า { $spice } Solaris
+not-enough-silos = เรามีพื้นที่คลังแร่ไม่พอสำหรับเก็บ Spice ตามจำนวนที่ต้องการ!
 
 ## atreides-01ab, harkonnen-01ab, ordos01ab
-build-concrete = Build a concrete foundation before placing structures.
-build-wind-trap = Build a Wind Trap to generate power.
-build-refinery = Build a Refinery to collect Spice.
-build-silo = Build a Silo to store additional Spice.
+build-concrete = สร้างฐานคอนกรีตก่อนวางสิ่งก่อสร้าง
+build-wind-trap = สร้างเครื่องดักลม (Wind Trap) เพื่อผลิตพลังงานไฟฟ้า
+build-refinery = สร้างโรงกลั่น (Refinery) เพื่อเก็บเกี่ยว Spice
+build-silo = สร้างคลังเก็บ (Silo) เพื่อเก็บ Spice เพิ่มเติม
 
 ## atreides-01ab, ordos01a, ordos-03ab
-eliminate-harkonnen-units-reinforcements = Eliminate all Harkonnen units and reinforcements in the area.
+eliminate-harkonnen-units-reinforcements = กำจัดยูนิตและกำลังเสริมของตระกูล Harkonnen ทั้งหมดในพื้นที่
 
 ## atreides-02a, atreides-04, atreides-05, ordos-02ab, ordos-03ab, ordos-04, ordos-06a
-harkonnen-annihilated = The Harkonnen have been annihilated!
+harkonnen-annihilated = ตระกูล Harkonnen ถูกกวาดล้างจนสิ้นซาก!
 
 ## atreides-02a, ordos02ab
-destroy-harkonnen-forces = Destroy all Harkonnen forces.
+destroy-harkonnen-forces = ทำลายกองกำลัง Harkonnen ทั้งหมด
 
 ## atreides-02b, atreides-03b, harkonnen-05, harkonnen-06ab, harkonnen-08
-ordos-annihilated = The Ordos have been annihilated!
+ordos-annihilated = ตระกูล Ordos ถูกกวาดล้างจนสิ้นซาก!
 
 ## atreides-02b, atreides-03b, harkonnen-03ab, ordos-03a
-upgrade-barracks-light-factory = Upgrade the Barracks and Light Factory to enable advanced unit production.
+upgrade-barracks-light-factory = อัปเกรดค่ายทหารและโรงงานยานเกราะเบาเพื่อผลิตยูนิตขั้นสูง
 
 ## atreides-02b
-eliminate-ordos-units-reinforcements = Eliminate all Ordos forces and reinforcements in the area.
+eliminate-ordos-units-reinforcements = กำจัดกองกำลังและกำลังเสริมของตระกูล Ordos ทั้งหมดในพื้นที่
 
 ## atreides-04, ordos-04, ordos-06a
-destroy-harkonnen = Destroy the Harkonnen.
+destroy-harkonnen = ทำลายตระกูล Harkonnen
 
 ## atreides-04
-fremen-leader = Fremen Leader
-sietch-integrity = Sietch structural integrity: { $integrity }%
-protect-fremen-sietch = Protect the Fremen Sietch.
-keep-sietch-intact = Keep the Sietch { $integrity }% intact!
-fremen-sietch-southeast = Fremen Sietch detected to the southeast.
-harkonnen-units-approaching = Harkonnen units approaching!
-sietch-destroyed = Sietch destroyed!
-fremen-sietch-under-attack = The Fremen Sietch is under attack!
+fremen-leader = ผู้นำชาว Fremen
+sietch-integrity = ความสมบูรณ์ของโครงสร้าง Sietch: { $integrity }%
+protect-fremen-sietch = ปกป้องฐานถ้ำ Fremen Sietch
+keep-sietch-intact = รักษา Sietch ให้อยู่ในสภาพ { $integrity }%!
+fremen-sietch-southeast = ตรวจพบฐาน Fremen Sietch ทางทิศตะวันออกเฉียงใต้
+harkonnen-units-approaching = ยูนิต Harkonnen กำลังเคลื่อนพลเข้ามา!
+sietch-destroyed = Sietch ถูกทำลายแล้ว!
+fremen-sietch-under-attack = ฐาน Fremen Sietch กำลังถูกโจมตี!
 
 ## atreides-05, atreides-06ab harkonnen-06ab, harkonnen09ab
-smugglers-annihilated = The Smugglers have been annihilated!
+smugglers-annihilated = พวกผู้ลักลอบค้าของเถื่อน (Smugglers) ถูกกวาดล้างแล้ว!
 
 ## atreides-05
-incoming-mercenary-force = Hostile mercenary force incoming.
-contraband-has-arrived = The contraband has arrived!
-contraband-confiscated = Contraband has arrived and been confiscated.
-contraband-not-confiscated = The Smuggler contraband has arrived, but confiscation is impossible due to the heavy defenses of the Starport.
-contraband-arrives-in = The contraband arriving in { $time }
-capture-barracks-sietch-tabr = Capture the Barracks at Sietch Tabr.
-annihilate-harkonnen-units-reinforcements = Annihilate all Harkonnen reinforcements.
-capture-smuggler-starport-confiscate-contraband = Capture the Smuggler Starport and
-    confiscate the contraband.
-contraband-approaching-starport-north-in = The contraband is approaching the Starport to the north in { $time }
-starport-destroyed-no-contraband = Starport destroyed! Contraband cannot land.
-do-not-destroy-starport = Do not destroy the Starport!
-defend-captured-starport = Defend the captured Starport.
-do-not-destroy-barracks = Do not destroy the Barracks!
-hostages-released = Hostages released!
-stay-away-from-starport = Stay away from our Starport.
-smuggler-leader = Smuggler Leader.
-were-warned-will-pay = You were warned. Now you will pay.
-destroy-smugglers-mercenaries = Destroy the Smugglers and their mercenaries.
-starport-destroyed = Starport destroyed.
-capture-harkonnen-barracks-release-hostages = Capture the Harkonnen barracks to release the hostages.
-use-engineer-hint = Use engineers to reclaim destroyed vehicles.
+incoming-mercenary-force = กองกำลังทหารรับจ้างศัตรูกำลังบุกเข้ามา
+contraband-has-arrived = สินค้าเถื่อนมาถึงแล้ว!
+contraband-confiscated = สินค้าเถื่อนมาถึงและถูกยึดไว้เรียบร้อยแล้ว
+contraband-not-confiscated = สินค้าเถื่อนมาถึงแล้ว แต่ไม่สามารถยึดได้เนื่องจาก Starport มีการป้องกันหนาแน่น
+contraband-arrives-in = สินค้าเถื่อนจะมาถึงใน { $time }
+capture-barracks-sietch-tabr = ยึดค่ายทหารที่ Sietch Tabr
+annihilate-harkonnen-units-reinforcements = กวาดล้างกำลังเสริม Harkonnen ทั้งหมด
+capture-smuggler-starport-confiscate-contraband = ยึดท่าจอดยานของ Smuggler และยึดสินค้าเถื่อน
+contraband-approaching-starport-north-in = สินค้าเถื่อนกำลังเข้าใกล้ Starport ทางทิศเหนือใน { $time }
+starport-destroyed-no-contraband = Starport ถูกทำลายแล้ว! สินค้าเถื่อนไม่สามารถลงจอดได้
+do-not-destroy-starport = ห้ามทำลาย Starport!
+defend-captured-starport = ปกป้อง Starport ที่ยึดมาได้
+do-not-destroy-barracks = ห้ามทำลายค่ายทหาร!
+hostages-released = ปล่อยตัวประกันแล้ว!
+stay-away-from-starport = จงอยู่ห่างจาก Starport ของเรา
+smuggler-leader = ผู้นำ Smuggler
+were-warned-will-pay = เราเตือนเจ้าแล้ว คราวนี้เจ้าต้องชดใช้
+destroy-smugglers-mercenaries = ทำลายพวก Smuggler และทหารรับจ้างของพวกมัน
+starport-destroyed = Starport ถูกทำลายแล้ว
+capture-harkonnen-barracks-release-hostages = ยึดค่ายทหาร Harkonnen เพื่อปล่อยตัวประกัน
+use-engineer-hint = ใช้วิศวกรกู้คืนซากยานเกราะที่ถูกทำลาย
 
 ## atreides-06ab
-destroy-smugglers = Destroy the Smugglers.
+destroy-smugglers = ทำลายพวก Smugglers
 
 ## atreides-06a
-capture-or-destroy-ordos-starport = Capture or destroy the Ordos Starport.
-ordos-starport-destroyed = Ordos Starport destroyed.
+capture-or-destroy-ordos-starport = ยึดหรือทำลาย Starport ของ Ordos
+ordos-starport-destroyed = Starport ของ Ordos ถูกทำลายแล้ว
 
 ## atreides-06b
-destroy-mercenaries = Destroy Mercenaries.
-destroy-ordos-starport = Destroy Ordos Starport.
+destroy-mercenaries = ทำลายพวกทหารรับจ้าง
+destroy-ordos-starport = ทำลาย Starport ของ Ordos
 
 ## atreides-07
-its-a-trap = WARNING: Harkonnen not retreating.  It is a trap!
+its-a-trap = คำเตือน: Harkonnen ไม่ได้ล่าถอย มันเป็นกับดัก!
 
 ## harkonnen-01ab, harkonnen-03ab
-eliminate-atreides-units-reinforcements = Eliminate all Atreides forces and reinforcements in the area.
+eliminate-atreides-units-reinforcements = กำจัดกองกำลังและกำลังเสริมของตระกูล Atreides ทั้งหมดในพื้นที่
 
 ## atreides-06b harkonnen-08
-mercenaries-annihilated = The Mercenaries have been annihilated!
+mercenaries-annihilated = พวกทหารรับจ้างถูกกวาดล้างจนสิ้นซาก!
 
 ## harkonnen-02ab, harkonnen-03ab, harkonnen-04, harkonnen-07, harkonnen-08, harkonnen-09, ordos-05, ordos-06a
-atreides-annihilated = The Atreides have been annihilated!
+atreides-annihilated = ตระกูล Atreides ถูกกวาดล้างจนสิ้นซาก!
 
 ## harkonnen-02ab, harkonnen-03ab, harkonnen-04
-destroy-atreides-forces = Destroy all Atreides forces.
+destroy-atreides-forces = ทำลายกองกำลัง Atreides ทั้งหมด
 
 ## harkonnen-04, harkonnen-07, harkonnen-08, harkonnen-09ab, ordos-05, ordos-06a
-destroy-atreides = Destroy the Atreides.
+destroy-atreides = ทำลายตระกูล Atreides
 
 ## harkonnen-04
-fremen-annihilated = The Fremen have been annihilated!
-destroy-fremen = Destroy the Fremen.
-fremen-spotted-north-southwest = Fremen concentrations spotted to the north and southwest.
+fremen-annihilated = ชาว Fremen ถูกกวาดล้างจนสิ้นซาก!
+destroy-fremen = ทำลายชาว Fremen
+fremen-spotted-north-southwest = ตรวจพบการรวมตัวของชาว Fremen ทางทิศเหนือและตะวันตกเฉียงใต้
 
 ## harkonnen-05
-imperial-ships-penetrating-defense-grid = Imperial ships are penetrating the defense grid!
-enemy-carryall-drop-detected = Enemy carryall drop detected!
-keep-modified-outpost-intact = Keep the modified Outpost intact.
-protect-outpost = Protect the Outpost from attack.
+imperial-ships-penetrating-defense-grid = ยานของจักรวรรดิกำลังฝ่าแนวป้องกันเข้ามา!
+enemy-carryall-drop-detected = ตรวจพบการหย่อนกำลังพลจาก Carryall ของศัตรู!
+keep-modified-outpost-intact = รักษาด่านหน้าดัดแปลงให้อยู่ในสภาพสมบูรณ์
+protect-outpost = ปกป้องด่านหน้าจากการโจมตี
 
 ## harkonnen-05, harkonnen-09ab
-destroy-imperial-forces = Destroy the Imperial forces.
+destroy-imperial-forces = ทำลายกองกำลังของจักรวรรดิ
 
 ## harkonnen-05, harkonnen-07, harkonnen-09ab
-emperor-annihilated = The Emperor has been annihilated!
+emperor-annihilated = กองทัพจักรพรรดิถูกกวาดล้างจนสิ้นซาก!
 
 ## harkonnen-05, harkonnen-08, atreides06a
-destroy-ordos = Destroy the Ordos.
+destroy-ordos = ทำลายตระกูล Ordos
 
 ## harkonnen-06ab
-ixian-transports-detected = Ixian transports detected.
-capture-destroy-ordos-starport = Capture or destroy the Ordos Starport.
-smuggler-warning-harkonnen = Mind your own business Harkonnen.
-smuggler-warning-ordos = Mind your own business Ordos.
+ixian-transports-detected = ตรวจพบยานลำเลียงของดาว Ix
+capture-destroy-ordos-starport = ยึดหรือทำลาย Starport ของ Ordos
+smuggler-warning-harkonnen = อย่ามายุ่งเรื่องของคนอื่น Harkonnen
+smuggler-warning-ordos = อย่ามายุ่งเรื่องของคนอื่น Ordos
 
 ## harkonnen-06ab, harkonnen-09ab
-smugglers-now-hostile = The Smugglers are now hostile!
+smugglers-now-hostile = พวก Smugglers กลายเป็นศัตรูแล้ว!
 
 ## harkonnen-07
-high-tech-factory-neutralized-imperial-reinforcements = High Tech Factory neutralized! Atreides cut off from Imperial reinforcements!
-capture-atreides-construction-yard-south = Capture the Atreides Construction Yard in the south.
-destroy-corrino = Destroy the Corrino.
-destroy-atreides-high-tech-factory-imperial-reinforcements = Destroy the Atreides High Tech Factory to cut them off from Imperial reinforcements.
+high-tech-factory-neutralized-imperial-reinforcements = ทำลายโรงงานไฮเทคสำเร็จ! Atreides ถูกตัดขาดจากกำลังเสริมของจักรวรรดิแล้ว!
+capture-atreides-construction-yard-south = ยึดศูนย์ก่อสร้างของ Atreides ทางทิศใต้
+destroy-corrino = ทำลายตระกูล Corrino
+destroy-atreides-high-tech-factory-imperial-reinforcements = ทำลายโรงงานไฮเทคของ Atreides เพื่อตัดกำลังเสริมจากจักรวรรดิ
 
 ## harkonnen-08
-atreides-hostile = The Atreides are now hostile!
-ally-mercenaries = Persuade the Mercenaries to fight alongside House Harkonnen.
-mercenary-leader-captured-allied = Leader Captured. The mercenaries have been persuaded to fight with House Harkonnen.
-cannot-stand-harkonnen-must-become-neutral = We cannot stand against the Harkonnen. We must become neutral.
-atreides-commander = Atreides Commander
+atreides-hostile = ตระกูล Atreides กลายเป็นศัตรูแล้ว!
+ally-mercenaries = เกลี้ยกล่อมให้พวกทหารรับจ้างมาร่วมรบเคียงข้างตระกูล Harkonnen
+mercenary-leader-captured-allied = จับกุมผู้นำสำเร็จ พวกทหารรับจ้างยอมเข้าร่วมรบกับตระกูล Harkonnen แล้ว
+cannot-stand-harkonnen-must-become-neutral = เราไม่อาจต้านทาน Harkonnen ได้ เราต้องวางตัวเป็นกลาง
+atreides-commander = ผู้บัญชาการ Atreides
 
 ## harkonnen-09ab
-build-deploy-mcv = Build and deploy an MCV to establish a Construction Yard.
-husk-reclaimed-harkonnen = We reclaimed some Atreides wreckage from battle.
-engineers-hint = Our engineers maybe find then useful.
+build-deploy-mcv = สร้างและกางรถ MCV เพื่อตั้งศูนย์ก่อสร้าง
+husk-reclaimed-harkonnen = เรากู้คืนซากรถถังของ Atreides จากสนามรบได้บางส่วน
+engineers-hint = วิศวกรของเราน่าจะใช้ประโยชน์จากพวกมันได้
 
 ## ordos-01ab, ordos-02ab, ordos-03ab, ordos-04, ordos-05
-outpost-not-captured-destroyed = Do not let the Outpost be captured or destroyed.
-capture-smuggler-outpost = Capture the Smuggler Outpost.
-do-not-destroy-outpost = Do not destroy the Outpost!
-warning-large-force-approaching = WARNING: Large enemy force approaching!
+outpost-not-captured-destroyed = อย่าให้ด่านหน้าถูกยึดหรือถูกทำลาย
+capture-smuggler-outpost = ยึดด่านหน้าของ Smuggler
+do-not-destroy-outpost = ห้ามทำลายด่านหน้า!
+warning-large-force-approaching = คำเตือน: กองกำลังศัตรูขนาดใหญ่กำลังเข้ามาใกล้!
 
 ## ordos-05
-capture-atreides-starport-establish-base = Capture the Atreides Starport and establish a base.
+capture-atreides-starport-establish-base = ยึด Starport ของ Atreides และตั้งฐานทัพ
 
 ## ordos-06a
-ixian-reinforcements-arrived = Ixian reinforcements have arrived!
-deliveries-arriving-massive-reinforcements = Deliveries are beginning to arrive; massive reinforcements expected!
-initial-reinforcements-arrive-in = Initial reinforcements will arrive in { $time }
-additional-reinforcements-arrive-in = Additional reinforcements will arrive in { $time }
-defend-starport = Defend the Starport.
-ixian-reinforcements-in = The first batch of Ixian reinforcements will arrive in { $time }
-enemy-reinforcements-arrived = Enemy reinforcements have arrived.
+ixian-reinforcements-arrived = กำลังเสริมจากดาว Ix มาถึงแล้ว!
+deliveries-arriving-massive-reinforcements = การจัดส่งกำลังเริ่มต้นขึ้น คาดว่าจะมีกำลังเสริมจำนวนมากตามมา!
+initial-reinforcements-arrive-in = กำลังเสริมชุดแรกจะมาถึงใน { $time }
+additional-reinforcements-arrive-in = กำลังเสริมเพิ่มเติมจะมาถึงใน { $time }
+defend-starport = ปกป้อง Starport
+ixian-reinforcements-in = กำลังเสริมชุดแรกจากดาว Ix จะมาถึงใน { $time }
+enemy-reinforcements-arrived = กำลังเสริมศัตรูมาถึงแล้ว
 
 ## ordos-07, ordos-08, ordos-09a, ordos-09b
-mercenary-leader = Mercenary Leader:
-mercenaries-loses = We're losing too many men!
-mercenaries-become-neutral = We've lost too many men. We must withdraw our support!
+mercenary-leader = ผู้นำทหารรับจ้าง:
+mercenaries-loses = พวกเราสูญเสียกำลังพลมากเกินไปแล้ว!
+mercenaries-become-neutral = เราสูญเสียคนมากเกินไป เราจำเป็นต้องถอนกำลังสนับสนุน!
