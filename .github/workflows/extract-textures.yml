@@ -1,0 +1,26 @@
+name: Extract Game Textures
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/extract-textures.yml'
+
+jobs:
+  extract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Pillow
+        run: pip install pillow
+      - name: Extract Textures to PNG
+        run: python extract_textures.py
+      - name: Upload Textures Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenRA-Textures-PNG
+          path: extracted_textures/
