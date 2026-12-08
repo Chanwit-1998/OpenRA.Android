@@ -74,7 +74,7 @@ namespace OpenRA
 		public readonly string TerrainFormat;
 
 		// TODO: This should be controlled by a user-selected translation bundle!
-		public readonly string FluentCulture = "th";
+		public readonly string FluentCulture = "en";
 		public readonly bool AllowUnusedFluentMessagesInExternalPackages = true;
 
 		static readonly FrozenSet<string> ReservedModuleNames = new HashSet<string>
