@@ -26,15 +26,15 @@ jobs:
       - name: Install Android workload
         run: dotnet workload install android
 
-      - name: Build Android APK (arm64)
-        run: dotnet publish OpenRA.Android/OpenRA.Android.csproj -c Release -f net10.0-android -r android-arm64 -p:AndroidPackageFormat=apk
+      - name: Package game assets
+        run: pwsh OpenRA.Android/package-assets.ps1
 
-      - name: Check generated APK files
-        run: find OpenRA.Android/bin -name "*.apk"
+      - name: Build Android APK
+        run: dotnet publish OpenRA.Android/OpenRA.Android.csproj -f net10.0-android -c Release -p:AndroidPackageFormat=apk /nr:false
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: OpenRA-Android-Thai-APK
-          path: OpenRA.Android/bin/**/*-Signed.apk
+          path: bin/**/*-Signed.apk
           if-no-files-found: error
