@@ -586,7 +586,7 @@ MGG:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 330
-		Prerequisites: atek, ~vehicles.england, ~techlevel.high
+		Prerequisites: ~disabled
 		Description: actor-mgg.description
 	Valued:
 		Cost: 1000
@@ -626,7 +626,7 @@ MRJ:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 320
-		Prerequisites: atek, ~vehicles.allies, ~techlevel.high
+		Prerequisites: ~disabled
 		Description: actor-mrj.description
 	Health:
 		HP: 22000
@@ -659,7 +659,7 @@ TTNK:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 330
-		Prerequisites: tsla, stek, ~vehicles.russia, ~techlevel.high
+		Prerequisites: ~disabled
 		Description: actor-ttnk.description
 	Valued:
 		Cost: 1350
@@ -793,7 +793,7 @@ CTNK:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 330
-		Prerequisites: atek, ~vehicles.germany, ~techlevel.high
+		Prerequisites: ~disabled
 		Description: actor-ctnk.description
 	Valued:
 		Cost: 1350
@@ -836,7 +836,7 @@ QTNK:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 420
-		Prerequisites: fix, stek, ~vehicles.soviet, ~techlevel.high
+		Prerequisites: ~disabled
 		Description: actor-qtnk.description
 	Valued:
 		Cost: 2000
@@ -879,7 +879,7 @@ STNK:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 330
-		Prerequisites: atek, ~vehicles.france, ~techlevel.high
+		Prerequisites: ~disabled
 		Description: actor-stnk.description
 	Valued:
 		Cost: 1000
@@ -928,6 +928,61 @@ STNK:
 	-MustBeDestroyed:
 	ProducibleWithLevel:
 		Prerequisites: vehicles.upgraded
+	WithProductionIconOverlay:
+		Types: Veterancy
+		Prerequisites: vehicles.upgraded
+
+KTY:
+	Inherits: ^Vehicle
+	Inherits@GAINSEXPERIENCE: ^GainsExperience
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 235
+		Prerequisites: ~weap, dome, ~techlevel.medium
+		Description: actor-kty.description
+	Valued:
+		Cost: 1100
+	Tooltip:
+		Name: actor-kty.name
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+	Health:
+		HP: 18000
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 68
+	RevealsShroud:
+		MinRange: 4c0
+		Range: 6c0
+		RevealGeneratedShroud: False
+	RevealsShroud@GAPGEN:
+		Range: 4c0
+	Armament:
+		Weapon: KatyushaRocket
+		ReloadingCondition: reloading
+	AutoTarget:
+		ScanRadius: 10
+	AttackFrontal:
+		TargetFrozenActors: True
+		ForceFireIgnoresActors: True
+		FacingTolerance: 0
+	RenderSprites:
+		Image: v2rl
+	WithFacingSpriteBody:
+		RequiresCondition: !reloading
+		Name: loaded
+	WithFacingSpriteBody@EMPTY:
+		RequiresCondition: reloading
+		Sequence: empty-idle
+		Name: reloading
+	FireWarheadsOnDeath:
+		Weapon: V2Explode
+	ProducibleWithLevel:
+		Prerequisites: vehicles.upgraded
+	Selectable:
+		DecorationBounds: 1194, 1194
 	WithProductionIconOverlay:
 		Types: Veterancy
 		Prerequisites: vehicles.upgraded

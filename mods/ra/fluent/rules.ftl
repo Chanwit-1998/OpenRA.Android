@@ -1094,3 +1094,14 @@ label-ra-map-generator-choice-civilian-density-very-high =
    .label = มากที่สุด
 label-ra-map-generator-choice-civilian-density-max =
    .label = สูงสุด
+
+actor-kty =
+    .name = รถยิงจรวดคัตยูชา (WW2)
+    .description =
+        รถบรรทุกยิงจรวดหลายลำกล้อง ยิงถล่มพื้นที่ระยะไกล
+        แข็งแกร่งต่อทหารราบและสิ่งก่อสร้าง เกราะบาง
+actor-zero =
+    .name = เครื่องบินรบซีโร่ (A6M Zero)
+    .description =
+        เครื่องบินขับไล่ใบพัดความเร็วสูงจากยุคสงครามโลก
+        ยิงสกัดเครื่องบินและโจมตีเป้าหมายภาคพื้นได้คล่องตัว

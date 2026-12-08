@@ -861,4 +861,3 @@ label-game-admin = ผู้ดูแลห้องเกม
 button-language-th = ภาษาไทย
 
 label-virtual-mouse-checkbox = เปิดใช้งานเมาส์จำลองบนจอ (Trackpad + ปุ่มคลิกซ้าย/ขวา)
-label-command-bar-scale-slider = ขนาดแถบคำสั่งด้านซ้าย:

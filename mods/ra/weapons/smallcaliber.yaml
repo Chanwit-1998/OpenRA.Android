@@ -330,3 +330,23 @@ Colt45:
 	Range: 7c0
 	Warhead@1Dam: SpreadDamage
 		Damage: 10000
+
+ZeroCannon:
+	Inherits: ^HeavyMG
+	Burst: 2
+	BurstDelays: 0
+	ReloadDelay: 4
+	Range: 5c512
+	MinRange: 2c0
+	ValidTargets: Ground, Water, GroundActor, WaterActor, AirborneActor
+	Projectile: InstantHit
+		Blockable: false
+	Warhead@1Dam: SpreadDamage
+		Damage: 3600
+		ValidTargets: GroundActor, WaterActor, AirborneActor
+		Versus:
+			None: 100
+			Wood: 55
+			Light: 70
+			Heavy: 30
+			Concrete: 25

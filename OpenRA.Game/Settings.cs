@@ -334,7 +334,6 @@ namespace OpenRA
 		public int MouseScrollDeadzone = 8;
 		public int TouchHoldDuration = 1000;
 		public bool VirtualMouse = false;
-		public int CommandBarScale = 100;
 		public string CustomContentPath = "";
 		public string LastActiveMod = "ra";
 		public string Language = "en";

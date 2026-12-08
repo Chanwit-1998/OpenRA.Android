@@ -180,15 +180,6 @@ namespace OpenRA.Mods.Common.Widgets.Logic
 					}
 
 					SettingsUtils.BindCheckboxPref(panel, "VIRTUAL_MOUSE_CHECKBOX", gameSettings, "VirtualMouse");
-					SettingsUtils.BindIntSliderPref(panel, "COMMAND_BAR_SCALE_SLIDER", gameSettings, "CommandBarScale");
-					var barScaleSlider = panel.GetOrNull<SliderWidget>("COMMAND_BAR_SCALE_SLIDER");
-					var barScaleLabel = panel.GetOrNull<LabelWidget>("COMMAND_BAR_SCALE_VALUE");
-					if (barScaleSlider != null && barScaleLabel != null)
-					{
-						void UpdateBarScaleLabel() => barScaleLabel.Text = FormatCommandBarScale(gameSettings.CommandBarScale);
-						UpdateBarScaleLabel();
-						barScaleSlider.OnChange += _ => UpdateBarScaleLabel();
-					}
 				}
 			}
 
@@ -214,7 +205,6 @@ namespace OpenRA.Mods.Common.Widgets.Logic
 				gameSettings.ZoomModifier = defaultGameSettings.ZoomModifier;
 				gameSettings.TouchHoldDuration = defaultGameSettings.TouchHoldDuration;
 				gameSettings.VirtualMouse = defaultGameSettings.VirtualMouse;
-				gameSettings.CommandBarScale = defaultGameSettings.CommandBarScale;
 
 				var holdSlider = panel.GetOrNull<SliderWidget>("HOLD_DELAY_SLIDER");
 				if (holdSlider != null)
@@ -224,31 +214,12 @@ namespace OpenRA.Mods.Common.Widgets.Logic
 				if (holdLabel != null)
 					holdLabel.Text = $"{gameSettings.TouchHoldDuration} ms ({gameSettings.TouchHoldDuration / 1000f:F1}s)";
 
-				var barScaleSlider = panel.GetOrNull<SliderWidget>("COMMAND_BAR_SCALE_SLIDER");
-				if (barScaleSlider != null)
-					barScaleSlider.Value = gameSettings.CommandBarScale;
-
-				var barScaleLabel = panel.GetOrNull<LabelWidget>("COMMAND_BAR_SCALE_VALUE");
-				if (barScaleLabel != null)
-					barScaleLabel.Text = FormatCommandBarScale(gameSettings.CommandBarScale);
 
 				panel.Get<SliderWidget>("SCROLLSPEED_SLIDER").Value = gameSettings.ViewportEdgeScrollStep;
 				panel.Get<SliderWidget>("UI_SCROLLSPEED_SLIDER").Value = gameSettings.UIScrollSpeed;
 
 				MakeMouseFocusSettingsLive(gameSettings);
 			};
-		}
-
-		static string FormatCommandBarScale(int scale)
-		{
-			var tag = scale switch
-			{
-				< 90 => "เล็ก",
-				<= 115 => "ปกติ",
-				<= 150 => "ใหญ่",
-				_ => "ใหญ่มาก"
-			};
-			return $"{scale}% ({tag})";
 		}
 
 		public static void ShowMouseControlDropdown(DropDownButtonWidget dropdown, Dictionary<MouseControlStyle, string> controlTypes, GameSettings gameSettings)

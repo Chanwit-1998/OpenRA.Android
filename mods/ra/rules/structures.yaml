@@ -85,7 +85,7 @@ GAP:
 	Buildable:
 		Queue: Defense
 		BuildPaletteOrder: 110
-		Prerequisites: atek, ~structures.allies, ~techlevel.high
+		Prerequisites: ~disabled
 		Description: actor-gap.description
 	Selectable:
 		Bounds: 1024, 1024
@@ -400,7 +400,7 @@ IRON:
 	Buildable:
 		Queue: Defense
 		BuildPaletteOrder: 130
-		Prerequisites: stek, ~structures.soviet, ~techlevel.unrestricted
+		Prerequisites: ~disabled
 		BuildLimit: 1
 		Description: actor-iron.description
 	Valued:
@@ -473,7 +473,7 @@ PDOX:
 	Buildable:
 		Queue: Defense
 		BuildPaletteOrder: 120
-		Prerequisites: atek, ~structures.allies, ~techlevel.unrestricted
+		Prerequisites: ~disabled
 		BuildLimit: 1
 		Description: actor-pdox.description
 	Valued:
@@ -569,7 +569,7 @@ TSLA:
 	Buildable:
 		Queue: Defense
 		BuildPaletteOrder: 80
-		Prerequisites: weap, ~structures.soviet, ~techlevel.medium
+		Prerequisites: ~disabled
 		Description: actor-tsla.description
 	Valued:
 		Cost: 1200
@@ -779,7 +779,7 @@ HBOX:
 	Buildable:
 		Queue: Defense
 		BuildPaletteOrder: 50
-		Prerequisites: tent, ~structures.allies, ~techlevel.medium
+		Prerequisites: ~techlevel.medium
 		Description: actor-hbox.description
 	Valued:
 		Cost: 750
