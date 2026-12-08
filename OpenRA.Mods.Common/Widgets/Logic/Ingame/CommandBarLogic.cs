@@ -15,6 +15,7 @@ using System.Globalization;
 using System.Linq;
 using OpenRA.Mods.Common.Orders;
 using OpenRA.Mods.Common.Traits;
+using OpenRA.Primitives;
 using OpenRA.Traits;
 using OpenRA.Widgets;
 
@@ -24,6 +25,10 @@ namespace OpenRA.Mods.Common.Widgets
 	public class CommandBarLogic : ChromeLogic
 	{
 		readonly World world;
+		readonly Widget commandBarWidget;
+		readonly Widget commandBarBg;
+		readonly Dictionary<Widget, Rectangle> originalBounds = [];
+		int appliedScale = -1;
 
 		int selectionHash;
 		Actor[] selectedActors = [];
@@ -45,6 +50,12 @@ namespace OpenRA.Mods.Common.Widgets
 		public CommandBarLogic(Widget widget, World world, Dictionary<string, MiniYaml> logicArgs)
 		{
 			this.world = world;
+			commandBarWidget = widget;
+			commandBarBg = widget.Parent?.GetOrNull("COMMAND_BAR_BACKGROUND");
+			CaptureOriginalBounds(commandBarWidget);
+			if (commandBarBg != null)
+				originalBounds[commandBarBg] = commandBarBg.Bounds;
+			ApplyCommandBarScale();
 
 			var highlightOnButtonPress = false;
 			if (logicArgs.TryGetValue("HighlightOnButtonPress", out var entry))
@@ -492,6 +503,54 @@ namespace OpenRA.Mods.Common.Widgets
 				world.IssueOrder(o);
 
 			orders.PlayVoiceForOrders();
+		}
+
+		void CaptureOriginalBounds(Widget w)
+		{
+			if (w == null)
+				return;
+
+			originalBounds[w] = w.Bounds;
+			foreach (var child in w.Children)
+				CaptureOriginalBounds(child);
+		}
+
+		void ApplyCommandBarScale()
+		{
+			var scalePct = Math.Clamp(Game.Settings?.Game?.CommandBarScale ?? 100, 50, 250);
+			if (appliedScale == scalePct)
+				return;
+
+			appliedScale = scalePct;
+			var scale = scalePct / 100f;
+
+			foreach (var (w, orig) in originalBounds)
+			{
+				if (w == commandBarWidget || w == commandBarBg)
+				{
+					w.Bounds = new Rectangle(
+						orig.X,
+						orig.Y,
+						Math.Max(1, (int)MathF.Round(orig.Width * scale)),
+						Math.Max(1, (int)MathF.Round(orig.Height * scale)));
+				}
+				else
+				{
+					w.Bounds = new Rectangle(
+						(int)MathF.Round(orig.X * scale),
+						(int)MathF.Round(orig.Y * scale),
+						Math.Max(1, (int)MathF.Round(orig.Width * scale)),
+						Math.Max(1, (int)MathF.Round(orig.Height * scale)));
+				}
+			}
+		}
+
+		public override void Tick()
+		{
+			base.Tick();
+			var scalePct = Math.Clamp(Game.Settings?.Game?.CommandBarScale ?? 100, 50, 250);
+			if (appliedScale != scalePct)
+				ApplyCommandBarScale();
 		}
 	}
 }

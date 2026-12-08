@@ -750,6 +750,34 @@ namespace OpenRA
 		// - things that depend on a particular world should be queuing them on the world actor.
 		static volatile ActionQueue delayedActions = new();
 
+		static void DrawVirtualMouseOverlay(Renderer renderer)
+		{
+			var adapter = TouchInputAdapter.Instance;
+			var (leftRect, rightRect) = adapter.GetVirtualMouseButtonRects();
+
+			void DrawButton(Rectangle rect, string label, bool pressed)
+			{
+				var bg = pressed ? Color.FromArgb(190, 220, 60, 60) : Color.FromArgb(145, 20, 24, 30);
+				var border = pressed ? Color.FromArgb(245, 255, 210, 120) : Color.FromArgb(200, 210, 210, 210);
+				var tl = new Vector3(rect.Left, rect.Top, 0);
+				var br = new Vector3(rect.Right, rect.Bottom, 0);
+				renderer.RgbaColorRenderer.FillRect(tl, br, bg);
+				renderer.RgbaColorRenderer.DrawRect(tl, br, 1.5f, border);
+
+				if (renderer.Fonts != null && (renderer.Fonts.TryGetValue("Bold", out var font) || renderer.Fonts.TryGetValue("Regular", out font)))
+				{
+					var size = font.Measure(label);
+					var textPos = new Vector2(
+						rect.Left + (rect.Width - size.X) / 2f,
+						rect.Top + (rect.Height - size.Y) / 2f);
+					font.DrawText(label, textPos, Color.White);
+				}
+			}
+
+			DrawButton(leftRect, "L", adapter.IsVirtualLeftDown);
+			DrawButton(rightRect, "R", adapter.IsVirtualRightDown);
+		}
+
 		public static void RunAfterTick(Action a) { delayedActions.Add(a, RunTime); }
 		public static void RunAfterDelay(int delayMilliseconds, Action a) { delayedActions.Add(a, RunTime + delayMilliseconds); }
 
@@ -888,11 +916,17 @@ namespace OpenRA
 
 					Ui.Draw();
 
+					if (TouchInputAdapter.Instance.IsVirtualMouseEnabled)
+						DrawVirtualMouseOverlay(Renderer);
+
 					if (HideCursor)
 						Cursor?.SetCursor(null);
 					else
 					{
-						Cursor?.SetCursor(Ui.Root.GetCursorOuter(Viewport.LastMousePos) ?? "default");
+						var cursorPos = TouchInputAdapter.Instance.IsVirtualMouseEnabled
+							? TouchInputAdapter.Instance.VirtualMousePos
+							: Viewport.LastMousePos;
+						Cursor?.SetCursor(Ui.Root.GetCursorOuter(cursorPos) ?? "default");
 						Cursor?.Render(Renderer);
 					}
 				}

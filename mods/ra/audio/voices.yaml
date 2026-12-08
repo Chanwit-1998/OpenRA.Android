@@ -1,12 +1,14 @@
 GenericVoice:
+	DefaultVariant: .aud
 	Variants:
-		allies: .v01,.v03
-		england: .v01,.v03
-		france: .v01,.v03
-		germany: .v01,.v03
-		soviet: .r01,.r03
-		russia: .r01,.r03
-		ukraine: .r01,.r03
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: await1,ready,report1,yessir1
 		Action: ackno,affirm1,noprob,overout,ritaway,roger,ugotit
@@ -16,35 +18,69 @@ GenericVoice:
 	DisableVariants: Die, Burned, Zapped
 
 VehicleVoice:
+	DefaultVariant: .aud
 	Variants:
-		allies: .v00,.v02
-		england: .v00,.v02
-		france: .v00,.v02
-		germany: .v00,.v02
-		soviet: .r00,.r02
-		russia: .r00,.r02
-		ukraine: .r00,.r02
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: vehic1,yessir1,report1,await1
 		Action: ackno,affirm1
 
 EngineerVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: eengin1,eyessir1
 		Action: eaffirm1,emovout1
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 MedicVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: mrespon1,myessir1
 		Action: maffirm1,mmovout1
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 MechanicVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: mhuh1,mhowdy1,mlaff1
 		Move: mboss1,mhear1,myes1,mrise1
@@ -52,8 +88,19 @@ MechanicVoice:
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 TanyaVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: yo1,yes1,yeah1
 		Move: onit1,cmon1,rokroll1
@@ -64,6 +111,7 @@ TanyaVoice:
 		Build: laugh1
 		Kill: gotit1,lefty1
 		Demolish: keepem1,tuffguy1
+	DisableVariants: Die, Burned, Zapped
 
 DogVoice:
 	Voices:
@@ -75,6 +123,16 @@ DogVoice:
 		Zapped: dogw6
 
 SpyVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: syessir1,scomnd1
 		Move: sonway1,sindeed1
@@ -82,8 +140,19 @@ SpyVoice:
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 ThiefVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: swhat1,syeah1
 		Move: saffirm1,smout1,sokay1
@@ -91,32 +160,76 @@ ThiefVoice:
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 CivilianMaleVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: guyyeah1
 		Action: guyokay1
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 CivilianFemaleVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: girlyeah
 		Action: girlokay
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 EinsteinVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: einah1
 		Action: einok1,einyes1
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 ShokVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: jjuice1,jjump1,jyes1
 		Move: jdance1,jchrge1,jpower1
@@ -124,6 +237,7 @@ ShokVoice:
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped
 
 AntVoice:
 	Voices:
@@ -134,6 +248,16 @@ AntVoice:
 		Zapped: antdie
 
 StavrosVoice:
+	DefaultVariant: .aud
+	Variants:
+		allies: .ogg
+		england: .ogg
+		france: .ogg
+		germany: .ogg
+		soviet: .ogg
+		russia: .ogg
+		ukraine: .ogg
+		neutral: .ogg
 	Voices:
 		Select: stavcmdr
 		Move: stavcrse, stavyes, stavmov
@@ -141,3 +265,4 @@ StavrosVoice:
 		Die: dedman1,dedman2,dedman3,dedman4,dedman5,dedman7,dedman8
 		Burned: dedman10
 		Zapped: dedman6
+	DisableVariants: Die, Burned, Zapped

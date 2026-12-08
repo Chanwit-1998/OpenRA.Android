@@ -1,4 +1,5 @@
 Speech:
+	DefaultVariant: .ogg
 	Notifications:
 		AbombAvailable: aavail1
 		AbombLaunchDetected: alaunch1

@@ -799,3 +799,6 @@ label-language-section-header = ภาษา (THAI ONLY)
 label-select-language = ภาษาในเกม:
 label-language-restart-info = เกมนี้ตั้งค่าเป็นภาษาไทยเพียงภาษาเดียว ทุกเมนู คำอธิบาย และข้อความในเกมจะแสดงผลเป็นภาษาไทยทั้งหมด
 button-language-th = ภาษาไทย
+
+label-virtual-mouse-checkbox = เปิดใช้งานเมาส์จำลองบนจอ (Trackpad + ปุ่มคลิกซ้าย/ขวา)
+label-command-bar-scale-slider = ขนาดแถบคำสั่งด้านซ้าย:

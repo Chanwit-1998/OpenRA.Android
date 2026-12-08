@@ -270,7 +270,7 @@ DefaultOrderGenerator: UnitOrderGenerator
 
 SupportsMapsFrom: ra
 
-SoundFormats: Aud, Wav
+SoundFormats: Aud, Wav, Ogg
 
 SpriteFormats: ShpD2, ShpTD, TmpRA, TmpTD, ShpTS
 
