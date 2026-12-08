@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Concurrent;
 using System.Diagnostics;
+using OpenRA.Primitives;
 using OpenRA.Widgets;
 
 namespace OpenRA
