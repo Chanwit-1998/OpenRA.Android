@@ -437,6 +437,10 @@ namespace OpenRA.Mods.Common.Widgets
 			if (stopHighlighted > 0)
 				stopHighlighted--;
 
+			var scalePct = Math.Clamp(Game.Settings?.Game?.CommandBarScale ?? 100, 50, 250);
+			if (appliedScale != scalePct)
+				ApplyCommandBarScale();
+
 			base.Tick();
 		}
 
@@ -543,14 +547,6 @@ namespace OpenRA.Mods.Common.Widgets
 						Math.Max(1, (int)MathF.Round(orig.Height * scale)));
 				}
 			}
-		}
-
-		public override void Tick()
-		{
-			base.Tick();
-			var scalePct = Math.Clamp(Game.Settings?.Game?.CommandBarScale ?? 100, 50, 250);
-			if (appliedScale != scalePct)
-				ApplyCommandBarScale();
 		}
 	}
 }
