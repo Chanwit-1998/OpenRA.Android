@@ -27,6 +27,8 @@ namespace OpenRA.Mods.Common.Widgets
 		readonly World world;
 		readonly Widget commandBarWidget;
 		readonly Widget commandBarBg;
+		readonly Widget stanceBar;
+		readonly Widget stanceBarBg;
 		readonly Dictionary<Widget, WidgetBounds> originalBounds = [];
 		int appliedScale = -1;
 
@@ -52,9 +54,15 @@ namespace OpenRA.Mods.Common.Widgets
 			this.world = world;
 			commandBarWidget = widget;
 			commandBarBg = widget.Parent?.GetOrNull("COMMAND_BAR_BACKGROUND");
+			stanceBar = widget.Parent?.GetOrNull("STANCE_BAR");
+			stanceBarBg = widget.Parent?.GetOrNull("STANCE_BAR_BACKGROUND");
 			CaptureOriginalBounds(commandBarWidget);
 			if (commandBarBg != null)
 				originalBounds[commandBarBg] = commandBarBg.Bounds;
+			if (stanceBar != null)
+				CaptureOriginalBounds(stanceBar);
+			if (stanceBarBg != null)
+				originalBounds[stanceBarBg] = stanceBarBg.Bounds;
 			ApplyCommandBarScale();
 
 			var highlightOnButtonPress = false;
