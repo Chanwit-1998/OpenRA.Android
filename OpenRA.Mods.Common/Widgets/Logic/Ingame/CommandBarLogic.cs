@@ -27,7 +27,7 @@ namespace OpenRA.Mods.Common.Widgets
 		readonly World world;
 		readonly Widget commandBarWidget;
 		readonly Widget commandBarBg;
-		readonly Dictionary<Widget, Rectangle> originalBounds = [];
+		readonly Dictionary<Widget, WidgetBounds> originalBounds = [];
 		int appliedScale = -1;
 
 		int selectionHash;
@@ -532,7 +532,7 @@ namespace OpenRA.Mods.Common.Widgets
 			{
 				if (w == commandBarWidget || w == commandBarBg)
 				{
-					w.Bounds = new Rectangle(
+					w.Bounds = new WidgetBounds(
 						orig.X,
 						orig.Y,
 						Math.Max(1, (int)MathF.Round(orig.Width * scale)),
@@ -540,7 +540,7 @@ namespace OpenRA.Mods.Common.Widgets
 				}
 				else
 				{
-					w.Bounds = new Rectangle(
+					w.Bounds = new WidgetBounds(
 						(int)MathF.Round(orig.X * scale),
 						(int)MathF.Round(orig.Y * scale),
 						Math.Max(1, (int)MathF.Round(orig.Width * scale)),
