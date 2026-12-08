@@ -527,25 +527,79 @@ namespace OpenRA.Mods.Common.Widgets
 
 			appliedScale = scalePct;
 			var scale = scalePct / 100f;
+			var resHeight = Game.Renderer?.Resolution.Height ?? 720;
 
 			foreach (var (w, orig) in originalBounds)
 			{
-				if (w == commandBarWidget || w == commandBarBg)
+				if (w == commandBarWidget || w == commandBarBg || w == stanceBar || w == stanceBarBg)
+					continue;
+
+				w.Bounds = new WidgetBounds(
+					(int)MathF.Round(orig.X * scale),
+					(int)MathF.Round(orig.Y * scale),
+					Math.Max(1, (int)MathF.Round(orig.Width * scale)),
+					Math.Max(1, (int)MathF.Round(orig.Height * scale)));
+			}
+
+			var cmdOrig = originalBounds[commandBarWidget];
+			var cmdY = cmdOrig.Y;
+			var maxColHeight = Math.Max(120, resHeight - cmdY - 8);
+			var scaledCmdHeight = Math.Max(1, (int)MathF.Round(cmdOrig.Height * scale));
+			var scaledCmdWidth = Math.Max(1, (int)MathF.Round(cmdOrig.Width * scale));
+			var colGap = Math.Max(2, (int)MathF.Round(4 * scale));
+
+			if (scaledCmdHeight <= maxColHeight)
+			{
+				commandBarWidget.Bounds = new WidgetBounds(cmdOrig.X, cmdY, scaledCmdWidth, scaledCmdHeight);
+			}
+			else
+			{
+				var col2X = scaledCmdWidth + colGap;
+				var curY = 0;
+				var col = 0;
+				var maxH = 0;
+				foreach (var child in commandBarWidget.Children)
 				{
-					w.Bounds = new WidgetBounds(
-						orig.X,
-						orig.Y,
-						Math.Max(1, (int)MathF.Round(orig.Width * scale)),
-						Math.Max(1, (int)MathF.Round(orig.Height * scale)));
+					if (child is not ButtonWidget || !originalBounds.TryGetValue(child, out var co))
+						continue;
+
+					var bw = Math.Max(1, (int)MathF.Round(co.Width * scale));
+					var bh = Math.Max(1, (int)MathF.Round(co.Height * scale));
+					if (col == 0 && curY + bh > maxColHeight && curY > 0)
+					{
+						col = 1;
+						curY = 0;
+					}
+
+					child.Bounds = new WidgetBounds(col == 0 ? 0 : col2X, curY, bw, bh);
+					curY += bh + Math.Max(1, (int)MathF.Round(1 * scale));
+					if (curY > maxH)
+						maxH = curY;
 				}
-				else
+
+				commandBarWidget.Bounds = new WidgetBounds(cmdOrig.X, cmdY, col == 1 ? col2X + scaledCmdWidth : scaledCmdWidth, Math.Max(1, maxH));
+			}
+
+			if (commandBarBg != null)
+				commandBarBg.Bounds = commandBarWidget.Bounds;
+
+			if (stanceBar != null && originalBounds.TryGetValue(stanceBar, out var stOrig))
+			{
+				var stW = Math.Max(1, (int)MathF.Round(stOrig.Width * scale));
+				var stH = Math.Max(1, (int)MathF.Round(stOrig.Height * scale));
+				var gap = Math.Max(4, (int)MathF.Round(8 * scale));
+				var stX = commandBarWidget.Bounds.X;
+				var stY = commandBarWidget.Bounds.Bottom + gap;
+
+				if (stY + stH > resHeight - 6)
 				{
-					w.Bounds = new WidgetBounds(
-						(int)MathF.Round(orig.X * scale),
-						(int)MathF.Round(orig.Y * scale),
-						Math.Max(1, (int)MathF.Round(orig.Width * scale)),
-						Math.Max(1, (int)MathF.Round(orig.Height * scale)));
+					stX = commandBarWidget.Bounds.Right + colGap;
+					stY = commandBarWidget.Bounds.Y;
 				}
+
+				stanceBar.Bounds = new WidgetBounds(stX, stY, stW, stH);
+				if (stanceBarBg != null)
+					stanceBarBg.Bounds = stanceBar.Bounds;
 			}
 		}
 	}

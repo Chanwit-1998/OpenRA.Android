@@ -777,6 +777,20 @@ namespace OpenRA
 
 			DrawButton(leftRect, "L", adapter.IsVirtualLeftDown);
 			DrawButton(rightRect, "R", adapter.IsVirtualRightDown);
+
+			if (Cursor == null || HideCursor)
+			{
+				var p = adapter.VirtualMousePos;
+				var p0 = new Vector3(p.X, p.Y, 0);
+				var p1 = new Vector3(p.X + 14, p.Y + 6, 0);
+				var p2 = new Vector3(p.X + 6, p.Y + 14, 0);
+				renderer.RgbaColorRenderer.DrawLine(p0, p1, 2.5f, Color.Black);
+				renderer.RgbaColorRenderer.DrawLine(p0, p2, 2.5f, Color.Black);
+				renderer.RgbaColorRenderer.DrawLine(p1, p2, 2.5f, Color.Black);
+				renderer.RgbaColorRenderer.DrawLine(p0, p1, 1.5f, Color.White);
+				renderer.RgbaColorRenderer.DrawLine(p0, p2, 1.5f, Color.White);
+				renderer.RgbaColorRenderer.DrawLine(p1, p2, 1.5f, Color.White);
+			}
 		}
 
 		public static void RunAfterTick(Action a) { delayedActions.Add(a, RunTime); }

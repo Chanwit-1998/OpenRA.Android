@@ -206,8 +206,10 @@ namespace OpenRA.Graphics
 			if (cursor == null)
 				return;
 
+			var isVirtualMouse = TouchInputAdapter.Instance.IsVirtualMouseEnabled;
+
 			// Hardware cursor is enabled
-			if (!isLocked && cursor.Cursors[frame % cursor.Length] != null)
+			if (!isVirtualMouse && !isLocked && cursor.Cursors[frame % cursor.Length] != null)
 				return;
 
 			// Render cursor in software
@@ -220,7 +222,9 @@ namespace OpenRA.Graphics
 			if (Game.Renderer.NativeWindowScale > 1.5f)
 				cursorScale *= 2;
 
-			var mousePos = isLocked ? lockedPosition : Viewport.LastMousePos;
+			var mousePos = isVirtualMouse
+				? TouchInputAdapter.Instance.VirtualMousePos
+				: (isLocked ? lockedPosition : Viewport.LastMousePos);
 			renderer.RgbaSpriteRenderer.DrawSprite(cursorSprite,
 				mousePos.ToVector3(),
 				cursorScale / Game.Renderer.WindowScale);

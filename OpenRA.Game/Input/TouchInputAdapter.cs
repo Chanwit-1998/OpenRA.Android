@@ -100,6 +100,7 @@ namespace OpenRA
 
 		int2 virtualMousePos;
 		bool virtualMouseInitialized;
+		bool virtualMouseWasEnabled;
 		long? virtualLeftButtonFingerId;
 		long? virtualRightButtonFingerId;
 		long? virtualTrackpadFingerId;
@@ -188,6 +189,13 @@ namespace OpenRA
 
 		public void PumpInputs(IInputHandler inputHandler)
 		{
+			var vmEnabled = IsVirtualMouseEnabled;
+			if (vmEnabled && !virtualMouseWasEnabled)
+			{
+				EnsureVirtualMouseInitialized();
+				queue.Enqueue(new MouseInput(MouseInputEvent.Move, MouseButton.None, virtualMousePos, int2.Zero, Modifiers.None, 0));
+			}
+			virtualMouseWasEnabled = vmEnabled;
 			// Check if long press threshold reached while finger is held stationary
 			if (gestureMode == GestureMode.Undecided && firstFingerId != null && secondFingerId == null)
 			{
