@@ -43,6 +43,9 @@ namespace OpenRA.Mods.Common.Traits.Render
 		[Desc("Custom PlayerColorPalette: BaseName")]
 		public readonly string PlayerPalette = "player";
 
+		[Desc("Visual scale multiplier applied to rendered sprites.")]
+		public readonly float Scale = 1f;
+
 		public override object Create(ActorInitializer init) { return new RenderSprites(init, this); }
 
 		public IEnumerable<IActorPreview> RenderPreview(ActorPreviewInitializer init)
@@ -161,7 +164,7 @@ namespace OpenRA.Mods.Common.Traits.Render
 		{
 			Info = info;
 			faction = init.GetValue<FactionInit, string>(init.Self.Owner.Faction.InternalName);
-			renderables = RenderAnimations(anims, init.Self);
+			renderables = RenderAnimations(anims, init.Self, info.Scale);
 		}
 
 		public string GetImage(Actor self)
@@ -200,7 +203,7 @@ namespace OpenRA.Mods.Common.Traits.Render
 			return renderables;
 		}
 
-		static IEnumerable<IRenderable> RenderAnimations(List<AnimationWrapper> anims, Actor self)
+		static IEnumerable<IRenderable> RenderAnimations(List<AnimationWrapper> anims, Actor self, float scale)
 		{
 			foreach (var a in anims)
 			{
@@ -208,15 +211,34 @@ namespace OpenRA.Mods.Common.Traits.Render
 					continue;
 
 				foreach (var r in a.Animation.Render(self, a.PaletteReference))
-					yield return r;
+				{
+					if (scale != 1f && r is SpriteRenderable sr)
+						yield return sr.WithScale(sr.Scale * scale);
+					else
+						yield return r;
+				}
 			}
 		}
 
 		public virtual IEnumerable<Rectangle> ScreenBounds(Actor self, WorldRenderer wr)
 		{
 			foreach (var a in anims)
-				if (a.IsVisible)
-					yield return a.Animation.ScreenBounds(self, wr);
+			{
+				if (!a.IsVisible)
+					continue;
+
+				var bounds = a.Animation.ScreenBounds(self, wr);
+				if (Info.Scale != 1f)
+				{
+					var cx = bounds.X + bounds.Width / 2;
+					var cy = bounds.Y + bounds.Height / 2;
+					var w = (int)(bounds.Width * Info.Scale);
+					var h = (int)(bounds.Height * Info.Scale);
+					bounds = new Rectangle(cx - w / 2, cy - h / 2, w, h);
+				}
+
+				yield return bounds;
+			}
 		}
 
 		void ITick.Tick(Actor self)

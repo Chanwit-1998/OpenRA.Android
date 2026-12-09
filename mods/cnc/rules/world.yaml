@@ -8,11 +8,6 @@
 		VictoryMusic: win1
 		DefeatMusic: nod_map1
 	DebugVisualizations:
-	TerrainLighting:
-		Intensity: 0.94
-		RedTint: 1.0
-		GreenTint: 0.99
-		BlueTint: 0.97
 	TintPostProcessEffect:
 		Red: 1.02
 		Green: 1.00

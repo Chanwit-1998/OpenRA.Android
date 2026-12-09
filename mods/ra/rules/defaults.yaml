@@ -311,6 +311,8 @@
 	HitShape:
 	MapEditorData:
 		Categories: Vehicle
+	RenderSprites:
+		Scale: 1.35
 
 ^TrackedVehicle:
 	Inherits: ^Vehicle
@@ -553,6 +555,8 @@
 		VoiceSet: VehicleVoice
 	WithFacingSpriteBody:
 	HitShape:
+	RenderSprites:
+		Scale: 1.30
 
 ^Submarine:
 	Inherits: ^Ship
@@ -653,6 +657,8 @@
 		TextNotification: notification-unit-stolen
 		LoseNotification: UnitLost
 		LoseTextNotification: notification-unit-lost
+	RenderSprites:
+		Scale: 1.30
 
 ^Plane:
 	Inherits: ^NeutralPlane
@@ -660,6 +666,8 @@
 	Huntable:
 	Repairable:
 		RepairActors: fix
+	RenderSprites:
+		Scale: 1.30
 
 ^Helicopter:
 	Inherits: ^Plane
@@ -680,6 +688,8 @@
 		RequiresCondition: cruising
 	-BodyOrientation:
 	ClassicFacingBodyOrientation:
+	RenderSprites:
+		Scale: 1.30
 
 ^BasicBuilding:
 	Inherits@1: ^ExistsInWorld
@@ -725,6 +735,8 @@
 	MapEditorData:
 		Categories: Building
 	CommandBarBlacklist:
+	RenderSprites:
+		Scale: 1.15
 
 ^Building:
 	Inherits: ^BasicBuilding
@@ -827,6 +839,7 @@
 		TargetTypes: GroundActor, DetonateAttack, Wall, NoAutoTarget
 	-GivesExperience:
 	RenderSprites:
+		Scale: 1.15
 		Palette: effect
 	WithWallSpriteBody:
 	Sellable:
@@ -965,6 +978,7 @@
 		Name: meta-tree-name
 		ShowOwnerRow: false
 	RenderSprites:
+		Scale: 1.30
 		Palette: terrain
 	WithSpriteBody:
 	Building:
@@ -1022,6 +1036,7 @@
 	Inherits@1: ^SpriteActor
 	Interactable:
 	RenderSprites:
+		Scale: 1.30
 		Palette: terrain
 	AppearsOnRadar:
 	RadarColorFromTerrain:
@@ -1065,6 +1080,8 @@
 	HitShape:
 	MapEditorData:
 		Categories: Husk
+	RenderSprites:
+		Scale: 1.30
 
 ^Husk:
 	Inherits: ^BasicHusk
@@ -1119,6 +1136,8 @@
 	RevealOnDeath:
 		Duration: 60
 		Radius: 4c0
+	RenderSprites:
+		Scale: 1.30
 
 ^HelicopterHusk:
 	Inherits: ^BasicHusk
@@ -1140,6 +1159,8 @@
 	RevealOnDeath:
 		Duration: 60
 		Radius: 4c0
+	RenderSprites:
+		Scale: 1.30
 
 ^Bridge:
 	Inherits@shape: ^1x1Shape
@@ -1182,6 +1203,7 @@
 		Name: meta-rock-name
 		ShowOwnerRow: false
 	RenderSprites:
+		Scale: 1.25
 		Palette: desert
 	WithSpriteBody:
 	Building:

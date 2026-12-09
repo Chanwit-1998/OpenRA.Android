@@ -171,7 +171,7 @@ void main()
 		// https://csantosbh.wordpress.com/2014/01/25/manual-texture-filtering-for-pixelated-games-in-webgl/
 		// https://csantosbh.wordpress.com/2014/02/05/automatically-detecting-the-texture-filter-threshold-for-pixelated-magnifications/
 		// ik is defined as 1/k from the articles, set to 1/0.7 because it looks good
-		float ik = 1.43;
+		float ik = 2.40;
 		vec2 interp = clamp(offset * ik * pixelsPerTexel, 0.0, .5) + clamp((offset - 1.0) * ik * pixelsPerTexel + .5, 0.0, .5);
 		coords = (floor(coords.st * textureSize) + interp) / textureSize;
 
@@ -228,7 +228,7 @@ void main()
 			vec3 n3 = Sample(vChannelSampler, coords + vec2(0.0, px.y)).rgb;
 			vec3 n4 = Sample(vChannelSampler, coords - vec2(0.0, px.y)).rgb;
 			vec3 blur = 0.25 * (n1 + n2 + n3 + n4);
-			c.rgb = clamp(c.rgb + 0.16 * (c.rgb - blur), 0.0, 1.0);
+			c.rgb = clamp(c.rgb + 0.20 * (c.rgb - blur), 0.0, 1.0);
 
 			// Contrast & Vibrance boost
 			c.rgb = clamp((c.rgb - 0.5) * 1.08 + 0.5, 0.0, 1.0);

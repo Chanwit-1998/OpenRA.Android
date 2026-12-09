@@ -281,6 +281,7 @@ namespace OpenRA
 				lastWorldViewport = rect;
 			}
 
+			WorldSpriteRenderer.EnablePixelArtScaling(true);
 			renderType = RenderType.World;
 		}
 
@@ -290,6 +291,7 @@ namespace OpenRA
 			{
 				// Complete world rendering
 				Flush();
+				WorldSpriteRenderer.EnablePixelArtScaling(false);
 				worldBuffer.Unbind();
 
 				// Render the world buffer into the UI buffer

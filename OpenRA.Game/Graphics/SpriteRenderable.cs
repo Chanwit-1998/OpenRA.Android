@@ -51,6 +51,7 @@ namespace OpenRA.Graphics
 			: this(sprite, pos, offset, zOffset, palette, scale, alpha, tint, tintModifiers, isDecoration, WAngle.Zero) { }
 
 		public WPos Pos => pos + Offset;
+		public float Scale => scale;
 		public WVec Offset { get; }
 		public PaletteReference Palette { get; }
 		public int ZOffset { get; }
@@ -59,6 +60,11 @@ namespace OpenRA.Graphics
 		public float Alpha { get; }
 		public Vector3 Tint { get; }
 		public TintModifiers TintModifiers { get; }
+
+		public IRenderable WithScale(float newScale)
+		{
+			return new SpriteRenderable(sprite, pos, Offset, ZOffset, Palette, newScale, Alpha, Tint, TintModifiers, IsDecoration, rotation);
+		}
 
 		public IPalettedRenderable WithPalette(PaletteReference newPalette)
 		{
