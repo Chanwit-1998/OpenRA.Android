@@ -8,6 +8,22 @@
 		VictoryMusic: win1
 		DefeatMusic: nod_map1
 	DebugVisualizations:
+	TerrainLighting:
+		Intensity: 0.94
+		RedTint: 1.0
+		GreenTint: 0.99
+		BlueTint: 0.97
+	TintPostProcessEffect:
+		Red: 1.02
+		Green: 1.00
+		Blue: 0.96
+		Ambient: 1.00
+	WeatherOverlay@SNOW:
+		Tilesets: SNOW, WINTER
+		ParticleDensityFactor: 6
+		UseSquares: true
+		ParticleSize: 1, 3
+		Gravity: 2.0, 4.0
 	TerrainRenderer:
 	TerrainGeometryOverlay:
 	ShroudRenderer:

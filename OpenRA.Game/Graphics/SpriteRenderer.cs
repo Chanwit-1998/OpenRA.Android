@@ -301,5 +301,10 @@ namespace OpenRA.Graphics
 		{
 			shader.SetBool("EnablePixelArtScaling", enabled);
 		}
+
+		public void SetWorldPostProcess(float width, float height)
+		{
+			shader.SetVec("WorldPostProcessSize", width, height);
+		}
 	}
 }

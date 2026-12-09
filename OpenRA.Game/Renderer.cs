@@ -304,8 +304,10 @@ namespace OpenRA
 					1f);
 
 				SpriteRenderer.EnablePixelArtScaling(false);
+				SpriteRenderer.SetWorldPostProcess(screenSprite.Bounds.Width, -screenSprite.Bounds.Height);
 				RgbaSpriteRenderer.DrawSprite(worldSprite, Vector3.Zero, bufferScale);
 				Flush();
+				SpriteRenderer.SetWorldPostProcess(0f, 0f);
 			}
 			else
 			{

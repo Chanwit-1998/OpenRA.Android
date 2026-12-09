@@ -19,6 +19,7 @@ uniform bool EnableDepthPreview;
 uniform vec2 DepthPreviewParams;
 uniform float DepthTextureScale;
 uniform bool EnablePixelArtScaling;
+uniform vec2 WorldPostProcessSize;
 
 in vec4 vTexCoord;
 flat in float vTexPalette;
@@ -217,6 +218,33 @@ void main()
 			c = vec4(vTint.rgb, -vTint.a);
 		else
 			c *= vTint;
+
+		if (WorldPostProcessSize.x > 0.0)
+		{
+			// Subtle unsharp mask on the world framebuffer
+			vec2 px = 1.0 / Size(vChannelSampler);
+			vec3 n1 = Sample(vChannelSampler, coords + vec2(px.x, 0.0)).rgb;
+			vec3 n2 = Sample(vChannelSampler, coords - vec2(px.x, 0.0)).rgb;
+			vec3 n3 = Sample(vChannelSampler, coords + vec2(0.0, px.y)).rgb;
+			vec3 n4 = Sample(vChannelSampler, coords - vec2(0.0, px.y)).rgb;
+			vec3 blur = 0.25 * (n1 + n2 + n3 + n4);
+			c.rgb = clamp(c.rgb + 0.16 * (c.rgb - blur), 0.0, 1.0);
+
+			// Contrast & Vibrance boost
+			c.rgb = clamp((c.rgb - 0.5) * 1.08 + 0.5, 0.0, 1.0);
+			float maxC = max(c.r, max(c.g, c.b));
+			float minC = min(c.r, min(c.g, c.b));
+			float sat = maxC - minC;
+			float luma = dot(c.rgb, vec3(0.2126, 0.7152, 0.0722));
+			float vibrance = 0.22 * (1.0 - sat);
+			c.rgb = clamp(mix(vec3(luma), c.rgb, 1.0 + vibrance), 0.0, 1.0);
+
+			// Subtle vignette
+			vec2 screenUv = gl_FragCoord.xy / WorldPostProcessSize;
+			vec2 d = screenUv - vec2(0.5);
+			float vig = clamp(1.0 - dot(d, d) * 0.26, 0.80, 1.0);
+			c.rgb *= vig;
+		}
 
 		fragColor = c;
 	}

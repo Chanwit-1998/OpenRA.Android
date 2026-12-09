@@ -80,6 +80,9 @@ namespace OpenRA.Mods.Common.Traits
 		[Desc("Percentage of the initial particle when enabled and the game start.")]
 		public readonly int InitialParticlePercentage = 100;
 
+		[Desc("If non-empty, only enable weather overlay on maps using one of these tilesets.")]
+		public readonly ImmutableArray<string> Tilesets = [];
+
 		public override object Create(ActorInitializer init) { return new WeatherOverlay(init.World, this); }
 	}
 
@@ -195,8 +198,12 @@ namespace OpenRA.Mods.Common.Traits
 				fadingOutTick = (fadeInTick - fadingInTick) * 1000 * fadeOutTick / fadeInTick / 1000;
 		}
 
+		bool IsActiveTileset(World world) => Info.Tilesets.Length == 0 || Info.Tilesets.Contains(world.Map.Tileset);
+
 		void ITick.Tick(Actor self)
 		{
+			if (!IsActiveTileset(self.World))
+				return;
 			if (initialTick)
 			{
 				initialTick = false;
@@ -242,6 +249,8 @@ namespace OpenRA.Mods.Common.Traits
 
 		void IRenderAboveWorld.RenderAboveWorld(Actor self, WorldRenderer wr)
 		{
+			if (!IsActiveTileset(self.World))
+				return;
 			var center = int2.FromVector(wr.Viewport.CenterLocation);
 			var viewport = new Rectangle(center - new int2(viewportSize) / 2, viewportSize);
 			var wcr = Game.Renderer.WorldRgbaColorRenderer;

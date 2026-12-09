@@ -9,6 +9,22 @@
 		DefeatMusic: map
 	TerrainGeometryOverlay:
 	DebugVisualizations:
+	TerrainLighting:
+		Intensity: 0.94
+		RedTint: 1.0
+		GreenTint: 0.99
+		BlueTint: 0.97
+	TintPostProcessEffect:
+		Red: 1.02
+		Green: 1.00
+		Blue: 0.96
+		Ambient: 1.00
+	WeatherOverlay@SNOW:
+		Tilesets: SNOW
+		ParticleDensityFactor: 6
+		UseSquares: true
+		ParticleSize: 1, 3
+		Gravity: 2.0, 4.0
 	Locomotor@FOOT:
 		Name: foot
 		Crushes: mine, crate
@@ -186,14 +202,14 @@ World:
 	SmudgeLayer@SCORCH:
 		Type: Scorch
 		Sequence: scorches
-		SmokeChance: 50
+		SmokeChance: 75
 		SmokeImage: scorch_flames
 		SmokeSequences: large_flame, medium_flame, small_flame
 		MaxSmokeOffsetDistance: 341
 	SmudgeLayer@CRATER:
 		Type: Crater
 		Sequence: craters
-		SmokeChance: 25
+		SmokeChance: 45
 		SmokeImage: smoke_m
 		SmokeSequences: idle
 		MaxSmokeOffsetDistance: 213
