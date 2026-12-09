@@ -268,7 +268,7 @@
 	MapEditorData:
 		Categories: Vehicle
 	RenderSprites:
-		Scale: 1.35
+		Scale: 2.20
 
 ^Tank:
 	Inherits: ^Vehicle
@@ -334,7 +334,7 @@
 	SpawnActorOnDeath:
 		RequiresCondition: airborne
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.20
 
 ^Infantry:
 	Inherits@1: ^ExistsInWorld
@@ -661,7 +661,7 @@
 	MapEditorData:
 		Categories: Aircraft
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.20
 
 ^Ship:
 	Inherits@1: ^ExistsInWorld
@@ -691,7 +691,7 @@
 	MapEditorData:
 		Categories: Naval
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.10
 
 ^Building:
 	Inherits@1: ^ExistsInWorld
@@ -740,7 +740,7 @@
 	CommandBarBlacklist:
 	AcceptsDeliveredCash:
 	RenderSprites:
-		Scale: 1.15
+		Scale: 1.85
 
 ^BaseBuilding:
 	Inherits: ^Building
@@ -942,7 +942,7 @@
 	LineBuildNode:
 		Types: wall
 	RenderSprites:
-		Scale: 1.15
+		Scale: 1.80
 		Palette: staticterrain
 	WithWallSpriteBody:
 	Sellable:
@@ -966,7 +966,7 @@
 		Name: meta-tree-name
 		ShowOwnerRow: false
 	RenderSprites:
-		Scale: 1.30
+		Scale: 1.90
 		Palette: staticterrain
 	WithSpriteBody:
 	Building:
@@ -1038,7 +1038,7 @@
 	RequiresSpecificOwners:
 		ValidOwnerNames: Neutral
 	RenderSprites:
-		Scale: 1.30
+		Scale: 1.90
 
 ^TibTree:
 	Inherits@1: ^SpriteActor
@@ -1047,7 +1047,7 @@
 		Name: meta-tibtree-name
 		ShowOwnerRow: false
 	RenderSprites:
-		Scale: 1.30
+		Scale: 1.90
 		Palette: staticterrain
 	WithSpriteBody:
 	Building:
@@ -1072,7 +1072,7 @@
 		Name: meta-rock-name
 		ShowOwnerRow: false
 	RenderSprites:
-		Scale: 1.25
+		Scale: 1.75
 		Palette: staticterrain
 	WithSpriteBody:
 	Building:
@@ -1105,7 +1105,7 @@
 	MapEditorData:
 		Categories: Husk
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.10
 
 ^Husk:
 	Inherits: ^CommonHuskDefaults

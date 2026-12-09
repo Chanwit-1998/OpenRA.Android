@@ -312,7 +312,7 @@
 	MapEditorData:
 		Categories: Vehicle
 	RenderSprites:
-		Scale: 1.35
+		Scale: 2.20
 
 ^TrackedVehicle:
 	Inherits: ^Vehicle
@@ -556,7 +556,7 @@
 	WithFacingSpriteBody:
 	HitShape:
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.10
 
 ^Submarine:
 	Inherits: ^Ship
@@ -658,7 +658,7 @@
 		LoseNotification: UnitLost
 		LoseTextNotification: notification-unit-lost
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.20
 
 ^Plane:
 	Inherits: ^NeutralPlane
@@ -667,7 +667,7 @@
 	Repairable:
 		RepairActors: fix
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.20
 
 ^Helicopter:
 	Inherits: ^Plane
@@ -689,7 +689,7 @@
 	-BodyOrientation:
 	ClassicFacingBodyOrientation:
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.20
 
 ^BasicBuilding:
 	Inherits@1: ^ExistsInWorld
@@ -736,7 +736,7 @@
 		Categories: Building
 	CommandBarBlacklist:
 	RenderSprites:
-		Scale: 1.15
+		Scale: 1.85
 
 ^Building:
 	Inherits: ^BasicBuilding
@@ -839,7 +839,7 @@
 		TargetTypes: GroundActor, DetonateAttack, Wall, NoAutoTarget
 	-GivesExperience:
 	RenderSprites:
-		Scale: 1.15
+		Scale: 1.80
 		Palette: effect
 	WithWallSpriteBody:
 	Sellable:
@@ -978,7 +978,7 @@
 		Name: meta-tree-name
 		ShowOwnerRow: false
 	RenderSprites:
-		Scale: 1.30
+		Scale: 1.90
 		Palette: terrain
 	WithSpriteBody:
 	Building:
@@ -1036,7 +1036,7 @@
 	Inherits@1: ^SpriteActor
 	Interactable:
 	RenderSprites:
-		Scale: 1.30
+		Scale: 1.90
 		Palette: terrain
 	AppearsOnRadar:
 	RadarColorFromTerrain:
@@ -1081,7 +1081,7 @@
 	MapEditorData:
 		Categories: Husk
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.10
 
 ^Husk:
 	Inherits: ^BasicHusk
@@ -1137,7 +1137,7 @@
 		Duration: 60
 		Radius: 4c0
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.20
 
 ^HelicopterHusk:
 	Inherits: ^BasicHusk
@@ -1160,7 +1160,7 @@
 		Duration: 60
 		Radius: 4c0
 	RenderSprites:
-		Scale: 1.30
+		Scale: 2.20
 
 ^Bridge:
 	Inherits@shape: ^1x1Shape
@@ -1203,7 +1203,7 @@
 		Name: meta-rock-name
 		ShowOwnerRow: false
 	RenderSprites:
-		Scale: 1.25
+		Scale: 1.75
 		Palette: desert
 	WithSpriteBody:
 	Building:
