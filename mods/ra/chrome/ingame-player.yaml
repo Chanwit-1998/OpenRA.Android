@@ -47,7 +47,7 @@ Container@PLAYER_WIDGETS:
 			X: 6
 			Y: 28
 			Width: 42
-			Height: 434
+			Height: 372
 			Children:
 				LogicKeyListener@MODIFIER_OVERRIDES:
 				Button@FORCE_MOVE:
@@ -239,7 +239,7 @@ Container@PLAYER_WIDGETS:
 					Font: TinyBold
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: SIMPLE_TOOLTIP
-				Button@GROUP_3:
+				Button@GOTO_BASE:
 					Logic: AddFactionSuffixLogic
 					X: 0
 					Y: 341
@@ -248,30 +248,7 @@ Container@PLAYER_WIDGETS:
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
-					Font: TinyBold
-					TooltipContainer: TOOLTIP_CONTAINER
-					TooltipTemplate: SIMPLE_TOOLTIP
-				Button@GROUP_4:
-					Logic: AddFactionSuffixLogic
-					X: 0
-					Y: 372
-					Width: 42
-					Height: 30
-					VisualHeight: 0
-					Background: command-button
-					DisableKeySound: true
-					Font: TinyBold
-					TooltipContainer: TOOLTIP_CONTAINER
-					TooltipTemplate: SIMPLE_TOOLTIP
-				Button@GROUP_5:
-					Logic: AddFactionSuffixLogic
-					X: 0
-					Y: 403
-					Width: 42
-					Height: 30
-					VisualHeight: 0
-					Background: command-button
-					DisableKeySound: true
+					Text: BASE
 					Font: TinyBold
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: SIMPLE_TOOLTIP

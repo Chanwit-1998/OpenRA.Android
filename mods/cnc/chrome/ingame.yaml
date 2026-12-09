@@ -1255,7 +1255,7 @@ Container@PLAYER_WIDGETS:
 			X: 6
 			Y: 60
 			Width: 38
-			Height: 405
+			Height: 351
 			Children:
 				LogicKeyListener@MODIFIER_OVERRIDES:
 				WorldButton@ATTACK_MOVE:
@@ -1463,7 +1463,7 @@ Container@PLAYER_WIDGETS:
 					Font: TinyBold
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: SIMPLE_TOOLTIP
-				WorldButton@GROUP_3:
+				WorldButton@GOTO_BASE:
 					Logic: AddFactionSuffixLogic
 					X: 0
 					Y: 324
@@ -1472,30 +1472,7 @@ Container@PLAYER_WIDGETS:
 					VisualHeight: 0
 					Background: chrome-button-background
 					DisableKeySound: true
-					Font: TinyBold
-					TooltipContainer: TOOLTIP_CONTAINER
-					TooltipTemplate: SIMPLE_TOOLTIP
-				WorldButton@GROUP_4:
-					Logic: AddFactionSuffixLogic
-					X: 0
-					Y: 351
-					Width: 38
-					Height: 26
-					VisualHeight: 0
-					Background: chrome-button-background
-					DisableKeySound: true
-					Font: TinyBold
-					TooltipContainer: TOOLTIP_CONTAINER
-					TooltipTemplate: SIMPLE_TOOLTIP
-				WorldButton@GROUP_5:
-					Logic: AddFactionSuffixLogic
-					X: 0
-					Y: 378
-					Width: 38
-					Height: 26
-					VisualHeight: 0
-					Background: chrome-button-background
-					DisableKeySound: true
+					Text: BASE
 					Font: TinyBold
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: SIMPLE_TOOLTIP

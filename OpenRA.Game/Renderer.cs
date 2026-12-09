@@ -223,7 +223,7 @@ namespace OpenRA
 				worldBuffer = Context.CreateFrameBuffer(worldBufferSize);
 
 				// Pixel art scaling mode is a customized bilinear sampling
-				worldBuffer.Texture.ScaleFilter = TextureScaleFilter.Linear;
+				worldBuffer.Texture.ScaleFilter = TextureScaleFilter.Nearest;
 				worldSheet = new Sheet(SheetType.BGRA, worldBuffer.Texture);
 
 				// Invalidate cached state to force a shader update
@@ -303,10 +303,9 @@ namespace OpenRA
 					(int)(-screenSprite.Bounds.Height / scale) / (worldSprite.Size.Y - 1),
 					1f);
 
-				SpriteRenderer.EnablePixelArtScaling(true);
+				SpriteRenderer.EnablePixelArtScaling(false);
 				RgbaSpriteRenderer.DrawSprite(worldSprite, Vector3.Zero, bufferScale);
 				Flush();
-				SpriteRenderer.EnablePixelArtScaling(false);
 			}
 			else
 			{

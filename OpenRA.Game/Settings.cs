@@ -250,7 +250,7 @@ namespace OpenRA
 		public int2 WindowedSize = new(1024, 768);
 
 		public bool CursorDouble = false;
-		public WorldViewport ViewportDistance = WorldViewport.Medium;
+		public WorldViewport ViewportDistance = WorldViewport.Native;
 		public float UIScale = OperatingSystem.IsAndroid() ? 1.5f : 1f;
 
 		[Desc("Add a frame rate limiter.")]

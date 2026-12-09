@@ -239,7 +239,7 @@ namespace OpenRA.Mods.Common.Widgets
 				};
 			}
 
-			for (var i = 0; i < 5; i++)
+			for (var i = 0; i < 2; i++)
 			{
 				var groupIndex = i;
 				var groupNumber = i + 1;
@@ -364,6 +364,62 @@ namespace OpenRA.Mods.Common.Widgets
 						var wic = Ui.Root.GetOrNull<WorldInteractionControllerWidget>("INTERACTION_CONTROLLER");
 						wic?.WorldRenderer?.Viewport?.Center(groupActors);
 					}
+				};
+			}
+
+			var gotoBaseButton = widget.GetOrNull<ButtonWidget>("GOTO_BASE");
+			if (gotoBaseButton != null)
+			{
+				var radarPings = world.WorldActor.TraitOrDefault<RadarPings>();
+
+				gotoBaseButton.GetText = () =>
+				{
+					var hasAlert = radarPings != null && radarPings.Pings.Any(p => p.IsVisible());
+					return hasAlert ? "BASE!" : "BASE";
+				};
+
+				gotoBaseButton.GetTooltipText = () =>
+				{
+					var hasAlert = radarPings != null && radarPings.Pings.Any(p => p.IsVisible());
+					return hasAlert
+						? "Go to Base / Alert\nTap to jump to main base (tap again for alert)"
+						: "Go to Base\nTap to jump to main base";
+				};
+
+				gotoBaseButton.IsHighlighted = () => radarPings != null && radarPings.Pings.Any(p => p.IsVisible());
+				gotoBaseButton.IsDisabled = () => world.IsGameOver;
+				gotoBaseButton.OnClick = () =>
+				{
+					var wic = Ui.Root.GetOrNull<WorldInteractionControllerWidget>("INTERACTION_CONTROLLER");
+					var viewport = wic?.WorldRenderer?.Viewport;
+					if (viewport == null)
+						return;
+
+					var player = world.RenderPlayer ?? world.LocalPlayer;
+					var bases = world.ActorsHavingTrait<BaseBuilding>()
+						.Where(a => a.Owner == player)
+						.OrderByDescending(a => a.IsPrimaryBuilding())
+						.ThenBy(a => a.ActorID)
+						.ToList();
+
+					var target = bases.FirstOrDefault() ?? world.ActorsHavingTrait<Building>()
+						.FirstOrDefault(a => a.Owner == player && a.Info.HasTraitInfo<SelectableInfo>());
+
+					var hasActiveAlert = radarPings != null && radarPings.Pings.Any(p => p.IsVisible());
+					if (target != null)
+					{
+						var nearMainBase = (viewport.CenterPosition - target.CenterPosition).HorizontalLengthSquared < WDist.FromCells(6).LengthSquared;
+						if (nearMainBase && hasActiveAlert && radarPings.LastPingPosition.HasValue)
+							viewport.Center(radarPings.LastPingPosition.Value);
+						else
+							viewport.Center([target]);
+					}
+					else if (radarPings?.LastPingPosition != null)
+					{
+						viewport.Center(radarPings.LastPingPosition.Value);
+					}
+
+					Game.Sound.PlayNotification(world.Map.Rules, world.LocalPlayer, "Sounds", "ClickSound", null);
 				};
 			}
 

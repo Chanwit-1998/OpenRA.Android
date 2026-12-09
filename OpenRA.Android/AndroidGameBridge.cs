@@ -271,6 +271,7 @@ namespace OpenRA.Android
                                         "Game.Mod=" + activeMod,
                                         "Graphics.GLProfile=Embedded",
                                         "Graphics.Mode=Fullscreen",
+                                        "Graphics.ViewportDistance=Native",
                                         "Graphics.CapFramerate=True",
                                         "Graphics.MaxFramerate=60",
                                         "Game.MouseControlStyle=Classic",
