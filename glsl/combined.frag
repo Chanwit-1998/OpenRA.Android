@@ -138,13 +138,7 @@ vec4 SamplePalettedBilinear(uint samplerIndex, vec2 coords, vec2 textureSize)
 	vec4 c3 = texture(Palette, vec2(dot(x3, vChannelMask), vTexPalette));
 	vec4 c4 = texture(Palette, vec2(dot(x4, vChannelMask), vTexPalette));
 
-	vec4 res = mix(mix(c1, c2, interp.x), mix(c3, c4, interp.x), interp.y);
-	// Subtle directional micro-relief for sharper 3D depth on scaled sprites
-	float l1 = dot(c1.rgb, vec3(0.299, 0.587, 0.114)) * c1.a;
-	float l4 = dot(c4.rgb, vec3(0.299, 0.587, 0.114)) * c4.a;
-	float relief = clamp((l1 - l4) * 0.14, -0.06, 0.06);
-	res.rgb = clamp(res.rgb + relief * res.a, 0.0, 1.0);
-	return res;
+	return mix(mix(c1, c2, interp.x), mix(c3, c4, interp.x), interp.y);
 }
 
 vec4 ColorShift(vec4 c, float p)
@@ -177,7 +171,7 @@ void main()
 		// https://csantosbh.wordpress.com/2014/01/25/manual-texture-filtering-for-pixelated-games-in-webgl/
 		// https://csantosbh.wordpress.com/2014/02/05/automatically-detecting-the-texture-filter-threshold-for-pixelated-magnifications/
 		// ik is defined as 1/k from the articles, set to 1/0.7 because it looks good
-		float ik = 3.20;
+		float ik = 2.40;
 		vec2 interp = clamp(offset * ik * pixelsPerTexel, 0.0, .5) + clamp((offset - 1.0) * ik * pixelsPerTexel + .5, 0.0, .5);
 		coords = (floor(coords.st * textureSize) + interp) / textureSize;
 
