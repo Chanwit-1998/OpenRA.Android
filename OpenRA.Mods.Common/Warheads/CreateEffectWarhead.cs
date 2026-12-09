@@ -9,9 +9,7 @@
  */
 #endregion
 
-using System;
 using System.Collections.Immutable;
-using System.Numerics;
 using System.Linq;
 using OpenRA.GameRules;
 using OpenRA.Mods.Common.Effects;
@@ -129,15 +127,7 @@ namespace OpenRA.Mods.Common.Warheads
 				if (UsePlayerPalette)
 					palette += firedBy.Owner.InternalName;
 
-				world.AddFrameEndTask(w =>
-				{
-					w.Add(new SpriteEffect(pos, w, Image, explosion, palette));
-					var isEnergy = explosion.Contains("laser", StringComparison.OrdinalIgnoreCase)
-						|| explosion.Contains("tesla", StringComparison.OrdinalIgnoreCase)
-						|| explosion.Contains("ion", StringComparison.OrdinalIgnoreCase);
-					var tint = isEnergy ? new Vector3(0.45f, 0.75f, 1.0f) : new Vector3(1.0f, 0.70f, 0.35f);
-					w.Add(new TerrainLightFlashEffect(w, pos, WDist.FromCells(3), 0.35f, tint, 10));
-				});
+				world.AddFrameEndTask(w => w.Add(new SpriteEffect(pos, w, Image, explosion, palette)));
 			}
 
 			var impactSound = ImpactSounds.RandomOrDefault(world.LocalRandom);
