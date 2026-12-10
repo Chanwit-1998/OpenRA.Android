@@ -71,12 +71,10 @@ hhusk2:
 	Defaults:
 		Filename: 1tnk.shp
 	idle:
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	turret:
-		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
 		Length: 2
@@ -86,26 +84,22 @@ hhusk2:
 1tnk.destroyed:
 	idle:
 		Filename: 1tnk.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 		ZOffset: -512
 	turret:
 		Filename: 1tnk.shp
-		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 		ZOffset: -512
 
 2tnk:
 	Defaults:
 		Filename: 2tnk.shp
 	idle:
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	turret:
-		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
 		Length: 5
@@ -115,26 +109,22 @@ hhusk2:
 2tnk.destroyed:
 	idle:
 		Filename: 2tnk.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 		ZOffset: -512
 	turret:
 		Filename: 2tnk.shp
-		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 		ZOffset: -512
 
 3tnk:
 	Defaults:
 		Filename: 3tnk.shp
 	idle:
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	turret:
-		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
 		Length: 5
@@ -144,14 +134,12 @@ hhusk2:
 3tnk.destroyed:
 	idle:
 		Filename: 3tnk.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 		ZOffset: -512
 	turret:
 		Filename: 3tnk.shp
-		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 		ZOffset: -512
 
 4tnk:
