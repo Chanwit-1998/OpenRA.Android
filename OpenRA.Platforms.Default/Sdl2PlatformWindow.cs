@@ -536,6 +536,18 @@ namespace OpenRA.Platforms.Default
 			return Sdl2Input.SetClipboardText(text);
 		}
 
+		public void StartTextInput()
+		{
+			VerifyThreadAffinity();
+			SDL.SDL_StartTextInput();
+		}
+
+		public void StopTextInput()
+		{
+			VerifyThreadAffinity();
+			SDL.SDL_StopTextInput();
+		}
+
 		public bool TryOpenUrl(string url)
 		{
 			try

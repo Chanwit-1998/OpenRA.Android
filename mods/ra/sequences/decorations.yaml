@@ -736,17 +736,11 @@ wood:
 
 barl:
 	idle:
-		Filename: oil_barrel_1.png
-		Scale: 0.55
-		TilesetFilenames:
-			SNOW: oil_barrel_1_sno.png
+		Filename: barl.shp
 
 brl3:
 	idle:
-		Filename: oil_barrel_3.png
-		Scale: 0.55
-		TilesetFilenames:
-			SNOW: oil_barrel_3_sno.png
+		Filename: brl3.shp
 
 # Interior Terrain
 boxes01:

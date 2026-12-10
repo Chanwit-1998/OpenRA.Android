@@ -66,6 +66,8 @@ namespace OpenRA
 		void PumpInput(IInputHandler inputHandler);
 		string GetClipboardText();
 		bool SetClipboardText(string text);
+		void StartTextInput();
+		void StopTextInput();
 		bool TryOpenUrl(string url);
 
 		void GrabWindowMouseFocus();

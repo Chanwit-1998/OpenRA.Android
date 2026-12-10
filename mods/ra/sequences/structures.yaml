@@ -99,23 +99,19 @@ fact:
 		Filename: facficon.shp
 
 proc:
+	Defaults:
+		Filename: proc.shp
 	idle:
-		Filename: supply_depot.png
-		Scale: 0.55
-		TilesetFilenames:
-			SNOW: supply_depot_sno.png
 		ZOffset: -1c511
 	damaged-idle:
-		Filename: supply_depot_dmg.png
-		Scale: 0.55
-		TilesetFilenames:
-			SNOW: supply_depot_sno_dmg.png
+		Start: 1
 		ZOffset: -1c511
 	idle-top:
-		Filename: empty_overlay.png
+		Filename: proctop.shp
 		ZOffset: 0
 	damaged-idle-top:
-		Filename: empty_overlay.png
+		Filename: proctop.shp
+		Start: 1
 		ZOffset: 0
 	make:
 		Filename: procmake.shp

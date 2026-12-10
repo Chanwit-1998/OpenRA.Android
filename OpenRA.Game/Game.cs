@@ -1220,6 +1220,16 @@ namespace OpenRA
 			return Renderer.Window.SetClipboardText(text);
 		}
 
+		public static void StartTextInput()
+		{
+			Renderer?.Window?.StartTextInput();
+		}
+
+		public static void StopTextInput()
+		{
+			Renderer?.Window?.StopTextInput();
+		}
+
 		public static void BenchmarkMode(string prefix)
 		{
 			benchmark = new Benchmark(prefix);

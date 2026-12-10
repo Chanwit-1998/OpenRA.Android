@@ -94,8 +94,17 @@ namespace OpenRA.Mods.Common.Widgets
 			VisualHeight = widget.VisualHeight;
 		}
 
+		public override bool TakeKeyboardFocus()
+		{
+			var focused = base.TakeKeyboardFocus();
+			if (focused)
+				Game.StartTextInput();
+			return focused;
+		}
+
 		public override bool YieldKeyboardFocus()
 		{
+			Game.StopTextInput();
 			OnLoseFocus();
 			return base.YieldKeyboardFocus();
 		}
