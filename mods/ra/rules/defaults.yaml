@@ -432,7 +432,7 @@
 		Image: parach
 		Sequence: idle
 		OpeningSequence: open
-		Offset: 0,0,427
+		Offset: 0,0,680
 		RequiresCondition: parachute
 	HitShape:
 		Type: Circle

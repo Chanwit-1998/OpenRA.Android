@@ -692,6 +692,7 @@ crate-effects:
 parach:
 	Defaults:
 		Filename: parach.shp
+		Scale: 2.0
 	open:
 		Length: 5
 	idle:
