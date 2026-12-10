@@ -970,48 +970,47 @@ gnrl:
 		Tick: 100
 	shoot:
 		Start: 56
-		Length: 4
+		Length: 8
 		Facings: 8
 	prone-stand:
-		Start: 104
-		Stride: 4
+		Start: 120
 		Facings: 8
 	prone-run:
-		Start: 104
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
-		Start: 136
+		Start: 224
 		Length: 2
 		Facings: 8
 	prone-shoot:
-		Start: 152
-		Length: 4
+		Start: 160
+		Length: 8
 		Facings: 8
 	idle1:
-		Start: 184
-		Length: 26
+		Start: 240
+		Length: 4
 		Tick: 120
 	die1:
-		Start: 210
+		Start: 244
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 218
+		Start: 244
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 226
+		Start: 244
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 234
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die5:
-		Start: 246
-		Length: 18
+		Start: 244
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
@@ -1128,37 +1127,42 @@ c1:
 		Start: 8
 		Length: 6
 		Facings: 8
+	run:
+		Start: 8
+		Length: 6
+		Facings: 8
+		Tick: 80
 	shoot:
-		Start: 120
-		Length: 4
+		Start: 56
+		Length: 8
 		Facings: 8
 	idle1:
-		Start: 104
-		Length: 9
+		Start: 240
+		Length: 4
 		Tick: 80
 	idle2:
-		Start: 114
-		Length: 6
+		Start: 240
+		Length: 4
 		Tick: 80
 	die1:
-		Start: 152
+		Start: 244
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 160
+		Start: 244
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 168
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die4:
-		Start: 168
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die5:
-		Start: 180
-		Length: 18
+		Start: 244
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
@@ -1174,11 +1178,6 @@ c1:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
-	run:
-		Start: 56
-		Length: 6
-		Facings: 8
-		Tick: 80
 
 c2:
 	Defaults:
@@ -1191,37 +1190,42 @@ c2:
 		Start: 8
 		Length: 6
 		Facings: 8
+	run:
+		Start: 8
+		Length: 6
+		Facings: 8
+		Tick: 80
 	shoot:
-		Start: 120
-		Length: 4
+		Start: 56
+		Length: 8
 		Facings: 8
 	idle1:
-		Start: 104
-		Length: 9
+		Start: 240
+		Length: 4
 		Tick: 80
 	idle2:
-		Start: 114
-		Length: 6
+		Start: 240
+		Length: 4
 		Tick: 80
 	die1:
-		Start: 152
+		Start: 244
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 160
+		Start: 244
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 168
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die4:
-		Start: 168
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die5:
-		Start: 180
-		Length: 18
+		Start: 244
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
@@ -1237,11 +1241,6 @@ c2:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
-	run:
-		Start: 56
-		Length: 6
-		Facings: 8
-		Tick: 80
 
 c11:
 	Defaults:
@@ -1254,37 +1253,42 @@ c11:
 		Start: 8
 		Length: 6
 		Facings: 8
+	run:
+		Start: 8
+		Length: 6
+		Facings: 8
+		Tick: 80
 	shoot:
-		Start: 120
-		Length: 4
+		Start: 56
+		Length: 8
 		Facings: 8
 	idle1:
-		Start: 104
-		Length: 9
+		Start: 240
+		Length: 4
 		Tick: 80
 	idle2:
-		Start: 114
-		Length: 6
+		Start: 240
+		Length: 4
 		Tick: 80
 	die1:
-		Start: 152
+		Start: 244
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 160
+		Start: 244
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 168
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die4:
-		Start: 168
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die5:
-		Start: 180
-		Length: 18
+		Start: 244
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
@@ -1300,11 +1304,6 @@ c11:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
-	run:
-		Start: 56
-		Length: 6
-		Facings: 8
-		Tick: 80
 
 einstein:
 	Defaults:
@@ -1318,33 +1317,33 @@ einstein:
 		Length: 6
 		Facings: 8
 	run:
-		Start: 56
+		Start: 8
 		Length: 6
 		Facings: 8
 		Tick: 80
 	idle1:
-		Start: 104
-		Length: 15
+		Start: 240
+		Length: 4
 		Tick: 80
 	die1:
-		Start: 120
+		Start: 244
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 128
+		Start: 244
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 136
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die4:
-		Start: 136
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die5:
-		Start: 148
-		Length: 17
+		Start: 244
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
@@ -1373,37 +1372,37 @@ delphi:
 		Length: 6
 		Facings: 8
 	run:
-		Start: 56
+		Start: 8
 		Length: 6
 		Facings: 8
 		Tick: 80
 	idle1:
-		Start: 189
-		Length: 9
+		Start: 240
+		Length: 4
 		Tick: 80
 	idle2:
-		Start: 199
-		Length: 6
+		Start: 240
+		Length: 4
 		Tick: 80
 	die1:
-		Start: 329
+		Start: 244
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 337
+		Start: 244
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 345
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die4:
-		Start: 345
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die5:
-		Start: 357
-		Length: 17
+		Start: 244
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
@@ -1432,33 +1431,33 @@ chan:
 		Length: 6
 		Facings: 8
 	run:
-		Start: 56
+		Start: 8
 		Length: 6
 		Facings: 8
 		Tick: 80
 	idle1:
-		Start: 104
-		Length: 15
+		Start: 240
+		Length: 4
 		Tick: 80
 	die1:
-		Start: 120
+		Start: 244
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 128
+		Start: 244
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 136
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die4:
-		Start: 136
-		Length: 12
+		Start: 244
+		Length: 8
 		Tick: 80
 	die5:
-		Start: 148
-		Length: 17
+		Start: 244
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
