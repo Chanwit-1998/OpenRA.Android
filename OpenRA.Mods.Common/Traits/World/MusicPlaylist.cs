@@ -10,6 +10,8 @@
 #endregion
 
 using System;
+using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using OpenRA.GameRules;
 using OpenRA.Graphics;
@@ -67,14 +69,17 @@ namespace OpenRA.Mods.Common.Traits
 			this.info = info;
 			this.world = world;
 
-			IsMusicInstalled = world.Map.Rules.InstalledMusic.Any();
+			var list = world.Map.Rules.InstalledMusic
+				.Where(a => !a.Value.Hidden)
+				.Select(a => a.Value)
+				.ToList();
+
+			ScanLocalMusic(world.Map, list);
+			IsMusicInstalled = list.Count > 0;
 			if (!IsMusicInstalled)
 				return;
 
-			playlist = world.Map.Rules.InstalledMusic
-				.Where(a => !a.Value.Hidden)
-				.Select(a => a.Value)
-				.ToArray();
+			playlist = list.ToArray();
 
 			random = playlist.Shuffle(Game.CosmeticRandom).ToArray();
 			IsMusicAvailable = playlist.Length > 0;
@@ -95,6 +100,33 @@ namespace OpenRA.Mods.Common.Traits
 			{
 				currentSong = world.Map.Rules.Music[info.StartingMusic];
 				CurrentSongIsBackground = false;
+			}
+		}
+
+		static void ScanLocalMusic(Map map, List<MusicInfo> list)
+		{
+			var dirs = new[] { "/storage/emulated/0/Music", Path.Combine(Platform.SupportDir, "Music") };
+			var exts = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { ".mp3", ".ogg", ".wav" };
+			foreach (var dir in dirs)
+			{
+				try
+				{
+					if (!Directory.Exists(dir))
+						continue;
+					foreach (var file in Directory.EnumerateFiles(dir, "*.*", SearchOption.AllDirectories))
+					{
+						if (!exts.Contains(Path.GetExtension(file)))
+							continue;
+						var title = Path.GetFileNameWithoutExtension(file);
+						var m = new MusicInfo(file, title, file);
+						m.Load(map);
+						if (m.Exists)
+							list.Add(m);
+					}
+				}
+				catch
+				{
+				}
 			}
 		}
 

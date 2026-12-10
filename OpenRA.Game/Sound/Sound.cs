@@ -59,13 +59,18 @@ namespace OpenRA
 
 		T LoadSound<T>(string filename, Func<ISoundFormat, T> loadFormat)
 		{
-			if (!fileSystem.Exists(filename))
+			Stream stream;
+			if (fileSystem.Exists(filename))
+				stream = fileSystem.Open(filename);
+			else if (Path.IsPathRooted(filename) && File.Exists(filename))
+				stream = File.OpenRead(filename);
+			else
 			{
 				Log.Write("sound", $"LoadSound, file does not exist: {filename}");
 				return default;
 			}
 
-			using (var stream = fileSystem.Open(filename))
+			using (stream)
 			{
 				foreach (var loader in loaders)
 				{

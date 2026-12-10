@@ -96,10 +96,7 @@ namespace OpenRA.Mods.Common.Widgets
 
 		public override bool TakeKeyboardFocus()
 		{
-			var focused = base.TakeKeyboardFocus();
-			if (focused)
-				Game.StartTextInput();
-			return focused;
+			return base.TakeKeyboardFocus();
 		}
 
 		public override bool YieldKeyboardFocus()
@@ -136,6 +133,9 @@ namespace OpenRA.Mods.Common.Widgets
 			// Attempt to take keyboard focus
 			if (!RenderBounds.Contains(mi.Location) || !TakeKeyboardFocus())
 				return false;
+
+			if (mi.Event == MouseInputEvent.Down)
+				Game.StartTextInput();
 
 			mouseSelectionActive = true;
 

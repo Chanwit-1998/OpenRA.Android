@@ -9,6 +9,7 @@
  */
 #endregion
 
+using System.IO;
 using OpenRA.FileSystem;
 
 namespace OpenRA.GameRules
@@ -22,6 +23,12 @@ namespace OpenRA.GameRules
 
 		public int Length { get; private set; } // seconds
 		public bool Exists { get; private set; }
+
+		public MusicInfo(string key, string title, string fullPath)
+		{
+			Title = title;
+			Filename = fullPath;
+		}
 
 		public MusicInfo(string key, MiniYaml value)
 		{
@@ -41,13 +48,19 @@ namespace OpenRA.GameRules
 		public void Load(IReadOnlyFileSystem fileSystem)
 		{
 			if (!fileSystem.TryOpen(Filename, out var stream))
-				return;
+			{
+				if (Path.IsPathRooted(Filename) && File.Exists(Filename))
+					stream = File.OpenRead(Filename);
+				else
+					return;
+			}
 
 			try
 			{
 				Exists = true;
 				foreach (var loader in Game.ModData.SoundLoaders)
 				{
+					stream.Position = 0;
 					if (loader.TryParseSound(stream, out var soundFormat))
 					{
 						Length = (int)soundFormat.LengthInSeconds;

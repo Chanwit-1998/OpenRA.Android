@@ -45,9 +45,9 @@ Container@PLAYER_WIDGETS:
 		Container@COMMAND_BAR:
 			Logic: CommandBarLogic
 			X: 6
-			Y: 16
+			Y: 8
 			Width: 76
-			Height: 420
+			Height: 516
 			Children:
 				LogicKeyListener@MODIFIER_OVERRIDES:
 				Button@FORCE_MOVE:
@@ -55,7 +55,7 @@ Container@PLAYER_WIDGETS:
 					X: 0
 					Y: 0
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -66,15 +66,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 26
-							Y: 5
+							Y: 9
 							ImageCollection: command-icons
 							ImageName: force-move
 				Button@FORCE_ATTACK:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 35
+					Y: 43
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -85,15 +85,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 26
-							Y: 5
+							Y: 9
 							ImageCollection: command-icons
 							ImageName: force-attack
 				Button@GUARD:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 70
+					Y: 86
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: Guard
@@ -104,15 +104,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 26
-							Y: 5
+							Y: 9
 							ImageCollection: command-icons
 							ImageName: guard
 				Button@DEPLOY:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 105
+					Y: 129
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: Deploy
@@ -124,15 +124,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 26
-							Y: 5
+							Y: 9
 							ImageCollection: command-icons
 							ImageName: deploy
 				Button@SCATTER:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 140
+					Y: 172
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: Scatter
@@ -144,15 +144,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 26
-							Y: 5
+							Y: 9
 							ImageCollection: command-icons
 							ImageName: scatter
 				Button@STOP:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 175
+					Y: 215
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: Stop
@@ -164,15 +164,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 26
-							Y: 5
+							Y: 9
 							ImageCollection: command-icons
 							ImageName: stop
 				Button@QUEUE_ORDERS:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 210
+					Y: 258
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -183,15 +183,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 26
-							Y: 5
+							Y: 9
 							ImageCollection: command-icons
 							ImageName: queue-orders
 				Button@SELECT_ALL:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 245
+					Y: 301
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -203,9 +203,9 @@ Container@PLAYER_WIDGETS:
 				Button@DESELECT:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 280
+					Y: 344
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -218,9 +218,9 @@ Container@PLAYER_WIDGETS:
 				Button@GROUP_1:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 315
+					Y: 387
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -230,9 +230,9 @@ Container@PLAYER_WIDGETS:
 				Button@GROUP_2:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 350
+					Y: 430
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -242,9 +242,9 @@ Container@PLAYER_WIDGETS:
 				Button@GOTO_BASE:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 385
+					Y: 473
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					DisableKeySound: true
@@ -255,16 +255,16 @@ Container@PLAYER_WIDGETS:
 		Container@STANCE_BAR:
 			Logic: StanceSelectorLogic
 			X: 6
-			Y: 452
+			Y: 536
 			Width: 76
-			Height: 140
+			Height: 172
 			Children:
 				Button@STANCE_ATTACKANYTHING:
 					Logic: AddFactionSuffixLogic
 					X: 0
 					Y: 0
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: StanceAttackAnything
@@ -276,15 +276,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 30
-							Y: 9
+							Y: 13
 							ImageCollection: stance-icons
 							ImageName: attack-anything
 				Button@STANCE_DEFEND:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 35
+					Y: 43
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: StanceDefend
@@ -296,15 +296,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 30
-							Y: 9
+							Y: 13
 							ImageCollection: stance-icons
 							ImageName: defend
 				Button@STANCE_RETURNFIRE:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 70
+					Y: 86
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: StanceReturnFire
@@ -316,15 +316,15 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 30
-							Y: 9
+							Y: 13
 							ImageCollection: stance-icons
 							ImageName: return-fire
 				Button@STANCE_HOLDFIRE:
 					Logic: AddFactionSuffixLogic
 					X: 0
-					Y: 105
+					Y: 129
 					Width: 76
-					Height: 34
+					Height: 42
 					VisualHeight: 0
 					Background: command-button
 					Key: StanceHoldFire
@@ -336,7 +336,7 @@ Container@PLAYER_WIDGETS:
 					Children:
 						Image@ICON:
 							X: 30
-							Y: 9
+							Y: 13
 							ImageCollection: stance-icons
 							ImageName: hold-fire
 		Container@MUTE_INDICATOR:

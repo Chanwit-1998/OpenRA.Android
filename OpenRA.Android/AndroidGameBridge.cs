@@ -56,6 +56,11 @@ namespace OpenRA.Android
                                                         {
                                                                 try
                                                                 {
+                                                                        var perm = global::Android.OS.Build.VERSION.SdkInt >= (global::Android.OS.BuildVersionCodes)33
+                                                                                ? "android.permission.READ_MEDIA_AUDIO"
+                                                                                : "android.permission.READ_EXTERNAL_STORAGE";
+                                                                        if (activity.CheckSelfPermission(perm) != global::Android.Content.PM.Permission.Granted)
+                                                                                activity.RequestPermissions(new[] { perm }, 101);
                                                                         var window = activity.Window;
                                                                         if (window != null)
                                                                         {
