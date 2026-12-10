@@ -401,7 +401,6 @@ BARL:
 	-Demolishable:
 	MapEditorData:
 		Categories: Decoration
-		-ExcludeTilesets:
 	Interactable:
 		Bounds: 1024, 1024
 
@@ -424,7 +423,6 @@ BRL3:
 	-Demolishable:
 	MapEditorData:
 		Categories: Decoration
-		-ExcludeTilesets:
 	Interactable:
 		Bounds: 1024, 1024
 
@@ -439,8 +437,6 @@ AMMOBOX3:
 
 MISS:
 	Inherits: ^TechBuilding
-	MapEditorData:
-		-ExcludeTilesets:
 	Inherits@shape: ^3x2Shape
 	HitShape:
 		UseTargetableCellsOffsets: false

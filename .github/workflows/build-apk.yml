@@ -36,5 +36,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: OpenRA-Android-Thai-APK
-          path: bin/**/*-Signed.apk
+          path: bin/**/publish/*-Signed.apk
           if-no-files-found: error
