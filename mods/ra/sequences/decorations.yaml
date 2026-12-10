@@ -1,8 +1,9 @@
 tc04:
 	Defaults:
-		Filename: tc04.tem
+		Filename: tree_tc_tem_1.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: tc04.sno
+			SNOW: tree_tc_sno_1.png
 	idle:
 
 tc04.husk:
@@ -19,9 +20,10 @@ tc04.husk:
 
 tc05:
 	Defaults:
-		Filename: tc05.tem
+		Filename: tree_tc_tem_2.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: tc05.sno
+			SNOW: tree_tc_sno_2.png
 	idle:
 
 tc05.husk:
@@ -38,9 +40,10 @@ tc05.husk:
 
 tc03:
 	Defaults:
-		Filename: tc03.tem
+		Filename: tree_tc_tem_3.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: tc03.sno
+			SNOW: tree_tc_sno_3.png
 	idle:
 
 tc03.husk:
@@ -57,9 +60,10 @@ tc03.husk:
 
 tc02:
 	Defaults:
-		Filename: tc02.tem
+		Filename: tree_tc_tem_2.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: tc02.sno
+			SNOW: tree_tc_sno_2.png
 	idle:
 
 tc02.husk:
@@ -76,10 +80,10 @@ tc02.husk:
 
 tc01:
 	Defaults:
-		Filename: tc01.tem
+		Filename: tree_tc_tem_1.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: tc01.sno
-			DESERT: tc01.des
+			SNOW: tree_tc_sno_1.png
 	idle:
 
 tc01.husk:
@@ -97,9 +101,10 @@ tc01.husk:
 
 t17:
 	Defaults:
-		Filename: t17.tem
+		Filename: tree_tem_1.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t17.sno
+			SNOW: tree_sno_1.png
 	idle:
 
 t17.husk:
@@ -116,9 +121,10 @@ t17.husk:
 
 t16:
 	Defaults:
-		Filename: t16.tem
+		Filename: tree_tem_4.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t16.sno
+			SNOW: tree_sno_4.png
 	idle:
 
 t16.husk:
@@ -135,9 +141,10 @@ t16.husk:
 
 t15:
 	Defaults:
-		Filename: t15.tem
+		Filename: tree_tem_3.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t15.sno
+			SNOW: tree_sno_3.png
 	idle:
 
 t15.husk:
@@ -154,9 +161,10 @@ t15.husk:
 
 t14:
 	Defaults:
-		Filename: t14.tem
+		Filename: tree_tem_2.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t14.sno
+			SNOW: tree_sno_2.png
 	idle:
 
 t14.husk:
@@ -173,9 +181,10 @@ t14.husk:
 
 t13:
 	Defaults:
-		Filename: t13.tem
+		Filename: tree_tem_1.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t13.sno
+			SNOW: tree_sno_1.png
 	idle:
 
 t13.husk:
@@ -192,9 +201,10 @@ t13.husk:
 
 t12:
 	Defaults:
-		Filename: t12.tem
+		Filename: tree_tem_4.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t12.sno
+			SNOW: tree_sno_4.png
 	idle:
 
 t12.husk:
@@ -211,9 +221,10 @@ t12.husk:
 
 t11:
 	Defaults:
-		Filename: t11.tem
+		Filename: tree_tem_3.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t11.sno
+			SNOW: tree_sno_3.png
 	idle:
 
 t11.husk:
@@ -230,9 +241,10 @@ t11.husk:
 
 t10:
 	Defaults:
-		Filename: t10.tem
+		Filename: tree_tem_2.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t10.sno
+			SNOW: tree_sno_2.png
 	idle:
 
 t10.husk:
@@ -249,10 +261,10 @@ t10.husk:
 
 t08:
 	Defaults:
-		Filename: t08.tem
+		Filename: tree_tem_4.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t08.sno
-			DESERT: t08.des
+			SNOW: tree_sno_4.png
 	idle:
 
 t08.husk:
@@ -270,9 +282,10 @@ t08.husk:
 
 t07:
 	Defaults:
-		Filename: t07.tem
+		Filename: tree_tem_3.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t07.sno
+			SNOW: tree_sno_3.png
 	idle:
 
 t07.husk:
@@ -289,9 +302,10 @@ t07.husk:
 
 t06:
 	Defaults:
-		Filename: t06.tem
+		Filename: tree_tem_2.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t06.sno
+			SNOW: tree_sno_2.png
 	idle:
 
 t06.husk:
@@ -308,9 +322,10 @@ t06.husk:
 
 t05:
 	Defaults:
-		Filename: t05.tem
+		Filename: tree_tem_1.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t05.sno
+			SNOW: tree_sno_1.png
 	idle:
 
 t05.husk:
@@ -327,9 +342,10 @@ t05.husk:
 
 t03:
 	Defaults:
-		Filename: t03.tem
+		Filename: tree_tem_3.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t03.sno
+			SNOW: tree_sno_3.png
 	idle:
 
 t03.husk:
@@ -346,9 +362,10 @@ t03.husk:
 
 t02:
 	Defaults:
-		Filename: t02.tem
+		Filename: tree_tem_2.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t02.sno
+			SNOW: tree_sno_2.png
 	idle:
 
 t02.husk:
@@ -365,9 +382,10 @@ t02.husk:
 
 t01:
 	Defaults:
-		Filename: t01.tem
+		Filename: tree_tem_1.png
+		Scale: 0.55
 		TilesetFilenames:
-			SNOW: t01.sno
+			SNOW: tree_sno_1.png
 	idle:
 
 t01.husk:
@@ -409,106 +427,135 @@ ice05:
 
 v01:
 	Defaults:
-		Filename: v01.tem
-		TilesetFilenames:
-			SNOW: v01.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_1.png
+		TilesetFilenames:
+			SNOW: civ_sno_1.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_1_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_1_dmg.png
 
 v02:
 	Defaults:
-		Filename: v02.tem
-		TilesetFilenames:
-			SNOW: v02.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_2.png
+		TilesetFilenames:
+			SNOW: civ_sno_2.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_2_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_2_dmg.png
 
 v03:
 	Defaults:
-		Filename: v03.tem
-		TilesetFilenames:
-			SNOW: v03.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_3.png
+		TilesetFilenames:
+			SNOW: civ_sno_3.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_3_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_3_dmg.png
 
 v04:
 	Defaults:
-		Filename: v04.tem
-		TilesetFilenames:
-			SNOW: v04.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_4.png
+		TilesetFilenames:
+			SNOW: civ_sno_4.png
 	damaged-idle:
-		Start: 2
-	active:
-		Start: 1
-	damaged-active:
-		Start: 3
+		Filename: civ_tem_4_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_4_dmg.png
 
 v05:
 	Defaults:
-		Filename: v05.tem
-		TilesetFilenames:
-			SNOW: v05.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_med_2.png
+		TilesetFilenames:
+			SNOW: civ_sno_med_2.png
 	damaged-idle:
-		Start: 2
+		Filename: civ_tem_med_2_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_med_2_dmg.png
 
 v06:
 	Defaults:
-		Filename: v06.tem
-		TilesetFilenames:
-			SNOW: v06.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_med_3.png
+		TilesetFilenames:
+			SNOW: civ_sno_med_3.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_med_3_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_med_3_dmg.png
 
 v07:
 	Defaults:
-		Filename: v07.tem
-		TilesetFilenames:
-			SNOW: v07.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_med_4.png
+		TilesetFilenames:
+			SNOW: civ_sno_med_4.png
 	damaged-idle:
-		Start: 2
+		Filename: civ_tem_med_4_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_med_4_dmg.png
 
 v08:
 	Defaults:
-		Filename: v08.tem
-		TilesetFilenames:
-			SNOW: v08.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_sm_3.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_3.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_sm_3_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_3_dmg.png
 
 v09:
 	Defaults:
-		Filename: v09.tem
-		TilesetFilenames:
-			SNOW: v09.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_sm_4.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_4.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_sm_4_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_4_dmg.png
 
 v10:
 	Defaults:
-		Filename: v10.tem
-		TilesetFilenames:
-			SNOW: v10.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_sm_2.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_2.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_sm_2_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_2_dmg.png
 
 v11:
 	Defaults:
-		Filename: v11.tem
-		TilesetFilenames:
-			SNOW: v11.sno
+		Scale: 0.55
 	idle:
+		Filename: civ_tem_sm_3.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_3.png
 	damaged-idle:
-		Start: 1
+		Filename: civ_tem_sm_3_dmg.png
+		TilesetFilenames:
+			SNOW: civ_sno_sm_3_dmg.png
 
 v12:
 	Defaults:
@@ -596,8 +643,10 @@ rice:
 
 v19:
 	idle:
-		Filename: v19.shp
-		Length: 14
+		Filename: oil_derrick.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: oil_derrick_sno.png
 
 v19.husk:
 	idle:
@@ -687,11 +736,17 @@ wood:
 
 barl:
 	idle:
-		Filename: barl.shp
+		Filename: oil_barrel_1.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: oil_barrel_1_sno.png
 
 brl3:
 	idle:
-		Filename: brl3.shp
+		Filename: oil_barrel_3.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: oil_barrel_3_sno.png
 
 # Interior Terrain
 boxes01:
@@ -760,8 +815,12 @@ rock7:
 		Filename: rock7.des
 
 t04:
+	Defaults:
+		Filename: tree_tem_4.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: tree_sno_4.png
 	idle:
-		Filename: t04.des
 
 t04.husk:
 	Defaults:
@@ -775,8 +834,12 @@ t04.husk:
 		Tick: 80
 
 t09:
+	Defaults:
+		Filename: tree_tem_1.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: tree_sno_1.png
 	idle:
-		Filename: t09.des
 
 t09.husk:
 	idle:

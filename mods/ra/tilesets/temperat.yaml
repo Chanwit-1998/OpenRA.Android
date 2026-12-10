@@ -69,7 +69,7 @@ Terrain:
 Templates:
 	Template@255:
 		Id: 255
-		Images: clear1.tem
+		Images: clear1_hd.png
 		Size: 1,1
 		PickAny: True
 		Categories: Terrain

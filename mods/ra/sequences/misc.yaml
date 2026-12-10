@@ -903,37 +903,37 @@ resources:
 	Defaults:
 		Length: *
 	gold01:
-		Filename: gold01.tem
+		Filename: wheat01.png
 		TilesetFilenames:
-			SNOW: gold01.sno
+			SNOW: wheat01_sno.png
 	gold02:
-		Filename: gold02.tem
+		Filename: wheat02.png
 		TilesetFilenames:
-			SNOW: gold02.sno
+			SNOW: wheat02_sno.png
 	gold03:
-		Filename: gold03.tem
+		Filename: wheat03.png
 		TilesetFilenames:
-			SNOW: gold03.sno
+			SNOW: wheat03_sno.png
 	gold04:
-		Filename: gold04.tem
+		Filename: wheat04.png
 		TilesetFilenames:
-			SNOW: gold04.sno
+			SNOW: wheat04_sno.png
 	gem01:
-		Filename: gem01.tem
+		Filename: corn01.png
 		TilesetFilenames:
-			SNOW: gem01.sno
+			SNOW: corn01_sno.png
 	gem02:
-		Filename: gem02.tem
+		Filename: corn02.png
 		TilesetFilenames:
-			SNOW: gem02.sno
+			SNOW: corn02_sno.png
 	gem03:
-		Filename: gem03.tem
+		Filename: corn03.png
 		TilesetFilenames:
-			SNOW: gem03.sno
+			SNOW: corn03_sno.png
 	gem04:
-		Filename: gem04.tem
+		Filename: corn04.png
 		TilesetFilenames:
-			SNOW: gem04.sno
+			SNOW: corn04_sno.png
 
 shroud:
 	shroud:

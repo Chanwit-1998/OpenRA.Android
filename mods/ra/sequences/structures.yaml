@@ -99,19 +99,23 @@ fact:
 		Filename: facficon.shp
 
 proc:
-	Defaults:
-		Filename: proc.shp
 	idle:
+		Filename: supply_depot.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: supply_depot_sno.png
 		ZOffset: -1c511
 	damaged-idle:
-		Start: 1
+		Filename: supply_depot_dmg.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: supply_depot_sno_dmg.png
 		ZOffset: -1c511
 	idle-top:
-		Filename: proctop.shp
+		Filename: empty_overlay.png
 		ZOffset: 0
 	damaged-idle-top:
-		Filename: proctop.shp
-		Start: 1
+		Filename: empty_overlay.png
 		ZOffset: 0
 	make:
 		Filename: procmake.shp
@@ -839,12 +843,18 @@ mslo:
 		TilesetFilenames:
 
 miss:
-	Defaults:
-		Filename: miss.shp
 	idle:
+		Filename: comms_center.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: comms_center_sno.png
 	damaged-idle:
-		Start: 1
+		Filename: comms_center_dmg.png
+		Scale: 0.55
+		TilesetFilenames:
+			SNOW: comms_center_sno_dmg.png
 	dead:
+		Filename: miss.shp
 		Start: 2
 		Tick: 800
 	make:

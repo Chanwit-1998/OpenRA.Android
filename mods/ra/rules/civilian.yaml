@@ -222,7 +222,7 @@ V01:
 	RevealsShroud:
 		Range: 10c0
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 	HitShape:
 		UseTargetableCellsOffsets: false
 		TargetableOffsets: -490,-384,0, 0,0,0, 0,470,0
@@ -236,7 +236,7 @@ V02:
 		Footprint: xx xx
 		Dimensions: 2,2
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 	HitShape:
 		UseTargetableCellsOffsets: false
 		TargetableOffsets: -490,-512,0, 0,0,0, 0,512,0
@@ -250,7 +250,7 @@ V03:
 		Footprint: xx xx
 		Dimensions: 2,2
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 	HitShape:
 		UseTargetableCellsOffsets: false
 		TargetableOffsets: -490,-512,0, 0,0,0, 421,512,0, -210,512,0
@@ -264,7 +264,7 @@ V04:
 		Footprint: xx xx
 		Dimensions: 2,2
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 	HitShape:
 		UseTargetableCellsOffsets: false
 		TargetableOffsets: 0,0,0, -421,-256,0, -421,256,0
@@ -279,7 +279,7 @@ V05:
 		Footprint: xx
 		Dimensions: 2,1
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V06:
 	Inherits: ^CivBuilding
@@ -288,7 +288,7 @@ V06:
 		Footprint: xx
 		Dimensions: 2,1
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V07:
 	Inherits: ^CivBuilding
@@ -297,27 +297,27 @@ V07:
 		Footprint: xx
 		Dimensions: 2,1
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V08:
 	Inherits: ^CivBuilding
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V09:
 	Inherits: ^CivBuilding
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V10:
 	Inherits: ^CivBuilding
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V11:
 	Inherits: ^CivBuilding
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V12:
 	Inherits: ^CivHaystackOrIgloo
@@ -328,30 +328,32 @@ V13:
 V14:
 	Inherits: ^CivField
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V15:
 	Inherits: ^CivField
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V16:
 	Inherits: ^CivField
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V17:
 	Inherits: ^CivField
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V18:
 	Inherits: ^CivField
 	MapEditorData:
-		ExcludeTilesets: DESERT, INTERIOR
+		-ExcludeTilesets:
 
 V19:
 	Inherits: ^CivBuilding
+	MapEditorData:
+		-ExcludeTilesets:
 	RenderSprites:
 		Palette: player
 	Tooltip:
@@ -399,6 +401,7 @@ BARL:
 	-Demolishable:
 	MapEditorData:
 		Categories: Decoration
+		-ExcludeTilesets:
 	Interactable:
 		Bounds: 1024, 1024
 
@@ -421,6 +424,7 @@ BRL3:
 	-Demolishable:
 	MapEditorData:
 		Categories: Decoration
+		-ExcludeTilesets:
 	Interactable:
 		Bounds: 1024, 1024
 
@@ -435,6 +439,8 @@ AMMOBOX3:
 
 MISS:
 	Inherits: ^TechBuilding
+	MapEditorData:
+		-ExcludeTilesets:
 	Inherits@shape: ^3x2Shape
 	HitShape:
 		UseTargetableCellsOffsets: false
