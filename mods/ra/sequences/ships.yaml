@@ -1,4 +1,6 @@
 ss:
+	Defaults:
+		Scale: 0.56
 	idle:
 		Filename: ss.shp
 		Facings: 16
@@ -7,6 +9,8 @@ ss:
 		Filename: ssicon.shp
 
 ca:
+	Defaults:
+		Scale: 0.72
 	idle:
 		Filename: ca.shp
 		Facings: 16
@@ -20,6 +24,8 @@ ca:
 		Filename: caicon.shp
 
 dd:
+	Defaults:
+		Scale: 0.65
 	idle:
 		Filename: dd.shp
 		Facings: 16
@@ -30,6 +36,8 @@ dd:
 		Filename: ddicon.shp
 
 pt:
+	Defaults:
+		Scale: 0.52
 	idle:
 		Filename: pt.shp
 		Facings: 16
@@ -45,6 +53,7 @@ pt:
 lst:
 	Defaults:
 		Filename: lst.shp
+		Scale: 0.60
 	idle:
 	open:
 		Start: 1
@@ -61,6 +70,8 @@ lst:
 		Filename: lsticon.shp
 
 msub:
+	Defaults:
+		Scale: 0.60
 	idle:
 		Filename: msub.shp
 		Facings: 16
