@@ -196,13 +196,16 @@ namespace OpenRA.Mods.Common.Traits
 					// Muzzle facing is fixed once the firing starts
 					var muzzleAnim = new Animation(self.World, paxRender[a.Actor].GetImage(a.Actor), () => targetYaw);
 					var sequence = a.Info.MuzzleSequence;
-					var muzzleFlash = new AnimationWithOffset(muzzleAnim,
-						() => PortOffset(self, port),
-						() => false,
-						p => RenderUtils.ZOffsetFromCenter(self, p, 1024));
+					if (muzzleAnim.HasSequence(sequence))
+					{
+						var muzzleFlash = new AnimationWithOffset(muzzleAnim,
+							() => PortOffset(self, port),
+							() => false,
+							p => RenderUtils.ZOffsetFromCenter(self, p, 1024));
 
-					muzzles.Add(muzzleFlash);
-					muzzleAnim.PlayThen(sequence, () => muzzles.Remove(muzzleFlash));
+						muzzles.Add(muzzleFlash);
+						muzzleAnim.PlayThen(sequence, () => muzzles.Remove(muzzleFlash));
+					}
 				}
 			}
 		}

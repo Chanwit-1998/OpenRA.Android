@@ -92,6 +92,11 @@ e1:
 		Start: 56
 		Length: 5
 		Tick: 80
+	garrison-muzzle:
+		Filename: minigun.shp
+		Length: 3
+		Stride: 6
+		Facings: 8
 	icon:
 		Filename: e1icon.shp
 
@@ -498,6 +503,16 @@ e7:
 		Length: 4
 		Facings: 8
 		Tick: 80
+	shoot-left:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	shoot-right:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
 	prone-stand:
 		Facings: 8
 	prone-run:
@@ -577,6 +592,11 @@ e7:
 		Start: 56
 		Length: 5
 		Tick: 80
+	garrison-muzzle:
+		Filename: minigun.shp
+		Length: 3
+		Stride: 6
+		Facings: 8
 	icon:
 		Filename: e7icon.shp
 
