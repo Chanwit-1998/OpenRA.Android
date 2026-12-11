@@ -25,16 +25,16 @@ harv:
 	idle:
 		Facings: 8
 	harvest:
-		Start: 8
-		Length: 8
+		Start: 0
+		Length: 1
 		Facings: 8
 	dock:
 		Filename: harv.shp
-		Length: 8
+		Length: 1
 	dock-loop:
 		Filename: harv.shp
-		Start: 104
-		Length: 7
+		Start: 0
+		Length: 1
 	icon:
 		Filename: harvicon.shp
 		Start: 0
@@ -73,7 +73,7 @@ hhusk2:
 		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 2
+		Length: 1
 	icon:
 		Filename: 1tnkicon.shp
 
@@ -84,7 +84,7 @@ hhusk2:
 		ZOffset: -512
 	turret:
 		Filename: 1tnk.shp
-		Start: 8
+		Start: 0
 		Facings: 8
 		ZOffset: -512
 
@@ -98,7 +98,7 @@ hhusk2:
 		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 5
+		Length: 1
 	icon:
 		Filename: 2tnkicon.shp
 
@@ -109,7 +109,7 @@ hhusk2:
 		ZOffset: -512
 	turret:
 		Filename: 2tnk.shp
-		Start: 8
+		Start: 0
 		Facings: 8
 		ZOffset: -512
 
@@ -123,7 +123,7 @@ hhusk2:
 		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 5
+		Length: 1
 	icon:
 		Filename: 3tnkicon.shp
 
@@ -134,7 +134,7 @@ hhusk2:
 		ZOffset: -512
 	turret:
 		Filename: 3tnk.shp
-		Start: 8
+		Start: 0
 		Facings: 8
 		ZOffset: -512
 
@@ -148,7 +148,7 @@ hhusk2:
 		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 5
+		Length: 1
 	icon:
 		Filename: 4tnkicon.shp
 
@@ -159,7 +159,7 @@ hhusk2:
 		ZOffset: -512
 	turret:
 		Filename: 4tnk.shp
-		Start: 8
+		Start: 0
 		Facings: 8
 		ZOffset: -512
 
@@ -169,7 +169,7 @@ v2rl:
 	idle:
 		Facings: 8
 	empty-idle:
-		Start: 8
+		Start: 0
 		Facings: 8
 	icon:
 		Filename: v2rlicon.shp
@@ -180,7 +180,7 @@ arty:
 		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 5
+		Length: 1
 	icon:
 		Filename: artyicon.shp
 
@@ -194,7 +194,7 @@ jeep:
 		Facings: 8
 	muzzle:
 		Filename: minigun.shp
-		Length: 6
+		Length: 1
 		Facings: 8
 	icon:
 		Filename: jeepicon.shp
@@ -206,13 +206,13 @@ apc:
 		Facings: 8
 	muzzle:
 		Filename: minigun.shp
-		Length: 6
+		Length: 1
 		Facings: 8
 	open:
-		Start: 8
-		Length: 3
+		Start: 0
+		Length: 1
 	unload:
-		Start: 8
+		Start: 0
 	icon:
 		Filename: apcicon.shp
 
@@ -287,7 +287,7 @@ ftrk:
 		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 2
+		Length: 1
 	icon:
 		Filename: ftrkicon.shp
 
