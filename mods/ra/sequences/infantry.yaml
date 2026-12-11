@@ -58,6 +58,40 @@ e1:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: e1icon.shp
 
@@ -121,6 +155,40 @@ e2:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: e2icon.shp
 
@@ -184,6 +252,40 @@ e3:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: e3icon.shp
 
@@ -247,6 +349,40 @@ e4:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: e4icon.shp
 
@@ -310,6 +446,40 @@ e6:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: e6icon.shp
 
@@ -373,6 +543,40 @@ e7:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: e7icon.shp
 
@@ -436,6 +640,40 @@ spy:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: spyicon.shp
 
@@ -499,6 +737,40 @@ medi:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: mediicon.shp
 
@@ -562,6 +834,40 @@ mech:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: mechicon.shp
 
@@ -625,6 +931,40 @@ thf:
 		Start: 60
 		Tick: 1600
 		ZOffset: -511
+	stand2:
+		Facings: 8
+	idle:
+		Start: 0
+		Length: 8
+		Tick: 180
+	idle2:
+		Start: 0
+		Length: 8
+		Tick: 180
+	throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 24
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 56
+		Length: 5
+		Tick: 80
 	icon:
 		Filename: thficon.shp
 
