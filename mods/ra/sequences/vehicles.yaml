@@ -1,4 +1,6 @@
 mcv:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: mcv.shp
 		Facings: 32
@@ -7,6 +9,8 @@ mcv:
 		Filename: mcvicon.shp
 
 mcvhusk:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: mcvhusk.shp
 		Facings: 32
@@ -14,6 +18,8 @@ mcvhusk:
 		ZOffset: -1023
 
 truk:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: truk.shp
 		Facings: 32
@@ -24,6 +30,7 @@ truk:
 harv:
 	Defaults:
 		Filename: harv.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
@@ -54,6 +61,8 @@ harvhalf:
 		Filename: harvhalf.shp
 
 hhusk:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: hhusk.shp
 		Facings: 32
@@ -61,6 +70,8 @@ hhusk:
 		ZOffset: -1023
 
 hhusk2:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: hhusk2.shp
 		Facings: 32
@@ -260,6 +271,8 @@ apc:
 		Filename: apcicon.shp
 
 mnly:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: mnly.shp
 		Facings: 32
@@ -339,6 +352,8 @@ ftrk:
 		Filename: ftrkicon.shp
 
 dtrk:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: dtrk.shp
 		Facings: 32
