@@ -18,7 +18,7 @@ hosp:
 	Defaults:
 		Filename: hosp.shp
 	idle:
-		Length: 4
+		Length: 1
 	damaged-idle:
 		Start: 1
 		Length: 1
@@ -213,7 +213,7 @@ barr:
 	Defaults:
 		Filename: barr.shp
 	idle:
-		Length: 10
+		Length: 1
 		Offset: 0,-6
 	damaged-idle:
 		Start: 1
@@ -354,7 +354,7 @@ weap:
 		Start: 1
 	place:
 		Filename: weapmake.shp
-		Start: 14
+		Start: 0
 	make:
 		Filename: weapmake.shp
 		Length: *
@@ -385,13 +385,13 @@ hpad:
 		Start: 1
 		ZOffset: -1023
 	active:
-		Start: 1
-		Length: 6
+		Start: 0
+		Length: 1
 		Tick: 100
 		ZOffset: -1023
 	damaged-active:
-		Start: 8
-		Length: 6
+		Start: 1
+		Length: 1
 		Tick: 100
 		ZOffset: -1023
 	make:
@@ -423,13 +423,13 @@ afld:
 		ZOffset: -1023
 		Offset: 0,-4
 	active:
-		Length: 8
+		Length: 1
 		Tick: 160
 		ZOffset: -1023
 		Offset: 0,-4
 	damaged-active:
-		Start: 8
-		Length: 8
+		Start: 1
+		Length: 1
 		Tick: 160
 		ZOffset: -1023
 		Offset: 0,-4
@@ -482,13 +482,13 @@ fix:
 		Offset: 0,1
 		ZOffset: -1c511
 	active:
-		Start: 1
-		Length: 6
+		Start: 0
+		Length: 1
 		Offset: 0,1
 		ZOffset: -1c511
 	damaged-active:
-		Start: 8
-		Length: 6
+		Start: 1
+		Length: 1
 		Offset: 0,1
 		ZOffset: -1c511
 	make:
@@ -520,13 +520,13 @@ gun:
 	turret:
 		Facings: 8
 	recoil:
-		Start: 32
+		Start: 0
 		Facings: 8
 	damaged-turret:
 		Start: 8
 		Facings: 8
 	damaged-recoil:
-		Start: 96
+		Start: 8
 		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
@@ -555,7 +555,7 @@ agun:
 		Facings: 8
 		Offset: 0,-13
 	recoil:
-		Start: 32
+		Start: 0
 		Facings: 8
 		Offset: 0,-13
 	damaged-turret:
@@ -563,7 +563,7 @@ agun:
 		Facings: 8
 		Offset: 0,-13
 	damaged-recoil:
-		Start: 96
+		Start: 8
 		Facings: 8
 		Offset: 0,-13
 	muzzle:
@@ -647,13 +647,13 @@ tsla:
 		Length: *
 		Offset: 0,-13
 	active:
-		Start: 1
-		Length: 9
+		Start: 0
+		Length: 1
 		Tick: 100
 		Offset: 0,-13
 	damaged-active:
-		Start: 11
-		Length: 9
+		Start: 1
+		Length: 1
 		Tick: 100
 		Offset: 0,-13
 	bib:
@@ -862,7 +862,7 @@ brik:
 		Start: 16
 		Length: 16
 	damaged-idle:
-		Start: 32
+		Start: 16
 		Length: 16
 	icon:
 		Filename: brikicon.shp
