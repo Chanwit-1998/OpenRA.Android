@@ -85,6 +85,8 @@ hhusk2:
 		Filename: 1tnkicon.shp
 
 1tnk.destroyed:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: 1tnk.shp
 		Facings: 32
@@ -115,6 +117,8 @@ hhusk2:
 		Filename: 2tnkicon.shp
 
 2tnk.destroyed:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: 2tnk.shp
 		Facings: 32
@@ -145,6 +149,8 @@ hhusk2:
 		Filename: 3tnkicon.shp
 
 3tnk.destroyed:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: 3tnk.shp
 		Facings: 32
@@ -175,6 +181,8 @@ hhusk2:
 		Filename: 4tnkicon.shp
 
 4tnk.destroyed:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: 4tnk.shp
 		Facings: 32
