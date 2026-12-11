@@ -1,16 +1,14 @@
 mig:
 	idle:
 		Filename: mig.shp
-		Facings: 16
-		InterpolatedFacings: 64
+		Facings: 8
 	icon:
 		Filename: migicon.shp
 
 yak:
 	idle:
 		Filename: yak.shp
-		Facings: 16
-		InterpolatedFacings: 64
+		Facings: 8
 	muzzle:
 		Filename: minigun.shp
 		Length: 6
@@ -21,14 +19,13 @@ yak:
 heli:
 	idle:
 		Filename: heli.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	rotor:
-		Filename: lrotor.shp
-		Length: 4
+		Filename: wp_empty8.shp
+		Length: 1
 	slow-rotor:
-		Filename: lrotor.shp
-		Start: 4
+		Filename: wp_empty8.shp
+		Start: 0
 		Length: 8
 	icon:
 		Filename: heliicon.shp
@@ -36,14 +33,13 @@ heli:
 hind:
 	idle:
 		Filename: hind.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	rotor:
-		Filename: lrotorlg.shp
-		Length: 4
+		Filename: wp_empty8.shp
+		Length: 1
 	slow-rotor:
-		Filename: lrotorlg.shp
-		Start: 4
+		Filename: wp_empty8.shp
+		Start: 0
 		Length: 8
 	muzzle:
 		Filename: minigun.shp
@@ -55,29 +51,28 @@ hind:
 tran:
 	idle:
 		Filename: tran2.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	rotor:
-		Filename: lrotor.shp
-		Length: 4
+		Filename: wp_empty8.shp
+		Length: 1
 	rotor2:
-		Filename: rrotor.shp
-		Length: 4
+		Filename: wp_empty8.shp
+		Length: 1
 	slow-rotor:
-		Filename: lrotor.shp
-		Start: 4
+		Filename: wp_empty8.shp
+		Start: 0
 		Length: 8
 	slow-rotor2:
-		Filename: rrotor.shp
-		Start: 4
+		Filename: wp_empty8.shp
+		Start: 0
 		Length: 8
 	open:
 		Filename: tran2.shp
-		Start: 32
+		Start: 0
 		Length: 4
 	unload:
 		Filename: tran2.shp
-		Start: 35
+		Start: 0
 	icon:
 		Filename: tranicon.shp
 
@@ -92,26 +87,23 @@ tran2husk:
 u2:
 	idle:
 		Filename: u2.shp
-		Facings: 16
-		InterpolatedFacings: 64
+		Facings: 8
 
 badr:
 	idle:
 		Filename: badr.shp
-		Facings: 16
-		InterpolatedFacings: 64
+		Facings: 8
 
 mh60:
 	idle:
 		Filename: mh60.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	rotor:
-		Filename: yrotorlg.shp
-		Length: 4
+		Filename: wp_empty8.shp
+		Length: 1
 	slow-rotor:
-		Filename: yrotorlg.shp
-		Start: 4
+		Filename: wp_empty8.shp
+		Start: 0
 		Length: 8
 	muzzle:
 		Filename: minigun.shp

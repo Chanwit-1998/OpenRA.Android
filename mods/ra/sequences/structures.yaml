@@ -20,10 +20,10 @@ hosp:
 	idle:
 		Length: 4
 	damaged-idle:
-		Start: 4
-		Length: 4
+		Start: 1
+		Length: 1
 	dead:
-		Start: 8
+		Start: 1
 		Tick: 800
 	make:
 		Filename: hospmake.shp
@@ -77,13 +77,13 @@ fact:
 		Filename: factmake.shp
 		Length: *
 	build:
-		Start: 1
-		Length: 25
+		Start: 0
+		Length: 1
 	damaged-idle:
-		Start: 26
+		Start: 1
 	damaged-build:
-		Start: 27
-		Length: 25
+		Start: 1
+		Length: 1
 	dead:
 		Filename: factdead.shp
 		Tick: 800
@@ -107,10 +107,10 @@ proc:
 		Start: 1
 		ZOffset: -1c511
 	idle-top:
-		Filename: proctop.shp
+		Filename: wp_empty2.shp
 		ZOffset: 0
 	damaged-idle-top:
-		Filename: proctop.shp
+		Filename: wp_empty2.shp
 		Start: 1
 		ZOffset: 0
 	make:
@@ -134,7 +134,7 @@ silo:
 		Offset: 0,-1
 	damaged-idle:
 		Filename: silo2.shp
-		Start: 9
+		Start: 1
 		Offset: 0,-1
 	stages:
 		Filename: silo2.shp
@@ -216,8 +216,8 @@ barr:
 		Length: 10
 		Offset: 0,-6
 	damaged-idle:
-		Start: 10
-		Length: 10
+		Start: 1
+		Length: 1
 		Offset: 0,-6
 	make:
 		Filename: barrmake.shp
@@ -241,8 +241,8 @@ tent:
 	idle:
 		Length: 10
 	damaged-idle:
-		Start: 10
-		Length: 10
+		Start: 1
+		Length: 1
 	make:
 		Filename: tentmake.tem
 		TilesetFilenames:
@@ -382,7 +382,7 @@ hpad:
 	idle:
 		ZOffset: -1023
 	damaged-idle:
-		Start: 7
+		Start: 1
 		ZOffset: -1023
 	active:
 		Start: 1
@@ -417,8 +417,8 @@ afld:
 		Offset: 0,-4
 	damaged-idle:
 		Filename: afldidle.shp
-		Start: 8
-		Length: 8
+		Start: 1
+		Length: 1
 		Tick: 160
 		ZOffset: -1023
 		Offset: 0,-4
@@ -478,7 +478,7 @@ fix:
 		Offset: 0,1
 		ZOffset: -1c511
 	damaged-idle:
-		Start: 7
+		Start: 1
 		Offset: 0,1
 		ZOffset: -1c511
 	active:
@@ -518,20 +518,16 @@ gun:
 		Filename: gunmake.shp
 		Length: *
 	turret:
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	recoil:
 		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	damaged-turret:
-		Start: 64
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 	damaged-recoil:
 		Start: 96
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
 		Length: 5
@@ -556,23 +552,19 @@ agun:
 		Length: *
 		Offset: 0,-13
 	turret:
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 		Offset: 0,-13
 	recoil:
 		Start: 32
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 		Offset: 0,-13
 	damaged-turret:
-		Start: 64
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 		Offset: 0,-13
 	damaged-recoil:
 		Start: 96
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 		Offset: 0,-13
 	muzzle:
 		Filename: gunfire2.shp
@@ -593,14 +585,12 @@ sam:
 		Filename: gunmake.shp
 	turret:
 		Filename: sam2.shp
-		Facings: 32
-		UseClassicFacings: True
+		Facings: 8
 		Offset: -1,-2
 	damaged-turret:
 		Filename: sam2.shp
-		Start: 34
-		Facings: 32
-		UseClassicFacings: True
+		Start: 8
+		Facings: 8
 		Offset: -1,-2
 	make:
 		Filename: sammake.shp
@@ -628,7 +618,7 @@ ftur:
 	idle:
 		Offset: 0,-2
 	damaged-idle:
-		Start: 1
+		Start: 8
 		Offset: 0,-2
 	make:
 		Filename: fturmake.shp
@@ -650,7 +640,7 @@ tsla:
 	idle:
 		Offset: 0,-13
 	damaged-idle:
-		Start: 10
+		Start: 1
 		Offset: 0,-13
 	make:
 		Filename: tslamake.shp
@@ -708,7 +698,7 @@ hbox:
 			DESERT: hbox.des
 	idle:
 	damaged-idle:
-		Start: 2
+		Start: 1
 	make:
 		Filename: hboxmake.tem
 		TilesetFilenames:
@@ -817,7 +807,7 @@ mslo:
 			DESERT: mslo.des
 	idle:
 	damaged-idle:
-		Start: 8
+		Start: 1
 	make:
 		Filename: mslomake.tem
 		TilesetFilenames:

@@ -1,18 +1,17 @@
 ss:
 	idle:
 		Filename: ss.shp
-		Facings: 16
-		InterpolatedFacings: 32
+		Facings: 8
 	icon:
 		Filename: ssicon.shp
 
 ca:
 	idle:
 		Filename: ca.shp
-		Facings: 16
+		Facings: 8
 	turret:
-		Filename: turr.shp
-		Facings: 32
+		Filename: wp_empty8.shp
+		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
 		Length: 5
@@ -22,20 +21,20 @@ ca:
 dd:
 	idle:
 		Filename: dd.shp
-		Facings: 16
+		Facings: 8
 	turret:
-		Filename: ssam.shp
-		Facings: 32
+		Filename: wp_empty8.shp
+		Facings: 8
 	icon:
 		Filename: ddicon.shp
 
 pt:
 	idle:
 		Filename: pt.shp
-		Facings: 16
+		Facings: 8
 	turret:
-		Filename: mgun.shp
-		Facings: 32
+		Filename: wp_empty8.shp
+		Facings: 8
 	muzzle:
 		Filename: gunfire2.shp
 		Length: 5
@@ -47,15 +46,15 @@ lst:
 		Filename: lst.shp
 	idle:
 	open:
-		Start: 1
-		Length: 4
+		Start: 0
+		Length: 1
 		Tick: 150
 	close:
-		Frames: 4, 3, 2, 1
-		Length: 4
+		Frames: 0
+		Length: 1
 		Tick: 150
 	unload:
-		Start: 4
+		Start: 0
 		ZOffset: -511
 	icon:
 		Filename: lsticon.shp
@@ -63,7 +62,6 @@ lst:
 msub:
 	idle:
 		Filename: msub.shp
-		Facings: 16
-		InterpolatedFacings: 32
+		Facings: 8
 	icon:
 		Filename: msubicon.shp
