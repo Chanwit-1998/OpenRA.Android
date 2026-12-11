@@ -597,7 +597,7 @@ ZERO:
 		ReloadDelay: 9
 		AmmoCondition: ammo
 	RenderSprites:
-		Image: yak
+		Image: zero
 	WithMuzzleOverlay:
 	Contrail:
 		Offset: -853,0,0

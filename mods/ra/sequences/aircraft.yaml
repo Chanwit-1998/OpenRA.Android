@@ -1,4 +1,6 @@
 mig:
+	Defaults:
+		Scale: 0.52
 	idle:
 		Filename: mig.shp
 		Facings: 16
@@ -7,6 +9,8 @@ mig:
 		Filename: migicon.shp
 
 yak:
+	Defaults:
+		Scale: 0.52
 	idle:
 		Filename: yak.shp
 		Facings: 16
@@ -19,6 +23,8 @@ yak:
 		Filename: yakicon.shp
 
 heli:
+	Defaults:
+		Scale: 0.56
 	idle:
 		Filename: heli.shp
 		Facings: 32
@@ -34,6 +40,8 @@ heli:
 		Filename: heliicon.shp
 
 hind:
+	Defaults:
+		Scale: 0.58
 	idle:
 		Filename: hind.shp
 		Facings: 32
@@ -53,6 +61,8 @@ hind:
 		Filename: hindicon.shp
 
 tran:
+	Defaults:
+		Scale: 0.62
 	idle:
 		Filename: tran2.shp
 		Facings: 32
@@ -90,18 +100,24 @@ tran2husk:
 		Filename: tran2husk.shp
 
 u2:
+	Defaults:
+		Scale: 0.62
 	idle:
 		Filename: u2.shp
 		Facings: 16
 		InterpolatedFacings: 64
 
 badr:
+	Defaults:
+		Scale: 0.72
 	idle:
 		Filename: badr.shp
 		Facings: 16
 		InterpolatedFacings: 64
 
 mh60:
+	Defaults:
+		Scale: 0.58
 	idle:
 		Filename: mh60.shp
 		Facings: 32
@@ -119,3 +135,13 @@ mh60:
 		Facings: 8
 	icon:
 		Filename: mh60icon.shp
+
+zero:
+	Defaults:
+		Scale: 0.52
+	idle:
+		Filename: zero.shp
+		Facings: 16
+		InterpolatedFacings: 64
+	icon:
+		Filename: zeroicon.shp
