@@ -72,10 +72,10 @@ tc02.husk:
 		TilesetFilenames:
 			SNOW: tc02.sno
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 tc01:
@@ -93,10 +93,10 @@ tc01.husk:
 			SNOW: tc01.sno
 			DESERT: tc01.des
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 t17:
@@ -274,10 +274,10 @@ t08.husk:
 			SNOW: t08.sno
 			DESERT: t08.des
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 t07:
@@ -294,10 +294,10 @@ t07.husk:
 		TilesetFilenames:
 			SNOW: t07.sno
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 t06:
@@ -314,10 +314,10 @@ t06.husk:
 		TilesetFilenames:
 			SNOW: t06.sno
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 t05:
@@ -334,10 +334,10 @@ t05.husk:
 		TilesetFilenames:
 			SNOW: t05.sno
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 t03:
@@ -354,10 +354,10 @@ t03.husk:
 		TilesetFilenames:
 			SNOW: t03.sno
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 t02:
@@ -374,10 +374,10 @@ t02.husk:
 		TilesetFilenames:
 			SNOW: t02.sno
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 t01:
@@ -394,10 +394,10 @@ t01.husk:
 		TilesetFilenames:
 			SNOW: t01.sno
 	idle:
-		Start: 1
+		Start: 0
 	dead:
-		Start: 2
-		Length: 8
+		Start: 0
+		Length: 1
 		Tick: 80
 
 ice01:
