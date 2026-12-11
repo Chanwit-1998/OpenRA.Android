@@ -1,996 +1,1049 @@
 e1:
 	Defaults:
 		Filename: e1.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	garrison-muzzle:
 		Filename: minigun.shp
 		Length: 3
 		Stride: 6
 		Facings: 8
+		Scale: 1.0
 	icon:
 		Filename: e1icon.shp
+		Scale: 1.0
 
 e2:
 	Defaults:
 		Filename: e2.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: e2icon.shp
+		Scale: 1.0
 
 e3:
 	Defaults:
 		Filename: e3.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: e3icon.shp
+		Scale: 1.0
 
 e4:
 	Defaults:
 		Filename: e4.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: e4icon.shp
+		Scale: 1.0
 
 e6:
 	Defaults:
 		Filename: e6.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: e6icon.shp
+		Scale: 1.0
 
 e7:
 	Defaults:
 		Filename: e7.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	shoot-left:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	shoot-right:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	garrison-muzzle:
 		Filename: minigun.shp
 		Length: 3
 		Stride: 6
 		Facings: 8
+		Scale: 1.0
 	icon:
 		Filename: e7icon.shp
+		Scale: 1.0
 
 spy:
 	Defaults:
 		Filename: spy.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: spyicon.shp
+		Scale: 1.0
 
 medi:
 	Defaults:
 		Filename: medi.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: mediicon.shp
+		Scale: 1.0
 
 mech:
 	Defaults:
 		Filename: mech.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: mechicon.shp
+		Scale: 1.0
 
 thf:
 	Defaults:
 		Filename: thf.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
 		Start: 8
-		Length: 2
+		Length: 6
 		Facings: 8
 		Tick: 100
 	shoot:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-stand:
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 8
-		Length: 2
+		Start: 96
+		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
+		Start: 160
 		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	parachute:
-		Start: 4
+		Start: 176
 	idle1:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	die1:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die2:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die3:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die4:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die5:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	die-crushed:
-		Start: 60
+		Start: 190
 		Tick: 1600
 		ZOffset: -511
 	stand2:
+		Start: 168
 		Facings: 8
 	idle:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	idle2:
-		Start: 0
-		Length: 8
+		Start: 177
+		Length: 6
 		Tick: 180
 	throw:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	prone-throw:
-		Start: 24
+		Start: 128
 		Length: 4
 		Facings: 8
 		Tick: 80
 	heal:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	repair:
-		Start: 24
+		Start: 56
 		Length: 4
 		Facings: 8
 		Tick: 80
 	die6:
-		Start: 56
-		Length: 5
+		Start: 183
+		Length: 7
 		Tick: 80
 	icon:
 		Filename: thficon.shp
+		Scale: 1.0
 
 dog:
 	Defaults:
 		Filename: dog.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	walk:
@@ -1040,6 +1093,7 @@ dog:
 		Filename: electdog.shp
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1047,16 +1101,19 @@ dog:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 	jump:
 		Start: 162
 		Length: 1
 		Facings: 8
 	icon:
 		Filename: dogicon.shp
+		Scale: 1.0
 
 gnrl:
 	Defaults:
 		Filename: gnrl.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	run:
@@ -1066,46 +1123,46 @@ gnrl:
 		Tick: 100
 	shoot:
 		Start: 56
-		Length: 8
+		Length: 4
 		Facings: 8
 	prone-stand:
-		Start: 120
+		Start: 88
 		Facings: 8
 	prone-run:
-		Start: 128
+		Start: 96
 		Length: 4
 		Facings: 8
 		Tick: 100
 	standup:
-		Start: 224
-		Length: 2
+		Start: 160
+		Length: 1
 		Facings: 8
 	prone-shoot:
-		Start: 160
-		Length: 8
+		Start: 128
+		Length: 4
 		Facings: 8
 	idle1:
-		Start: 240
+		Start: 168
 		Length: 4
 		Tick: 120
 	die1:
-		Start: 244
+		Start: 172
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 244
+		Start: 172
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 244
+		Start: 172
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 244
+		Start: 172
 		Length: 8
 		Tick: 80
 	die5:
-		Start: 244
+		Start: 172
 		Length: 8
 		Tick: 80
 	die6:
@@ -1115,6 +1172,7 @@ gnrl:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1122,142 +1180,165 @@ gnrl:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 
 shok:
 	Defaults:
 		Filename: shok.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
+	run:
+		Start: 8
+		Length: 6
+		Facings: 8
+		Tick: 100
+	shoot:
+		Start: 56
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-stand:
+		Start: 88
+		Facings: 8
+	prone-run:
+		Start: 96
+		Length: 4
+		Facings: 8
+		Tick: 100
+	standup:
+		Start: 160
+		Length: 1
+		Facings: 8
+	prone-shoot:
+		Start: 128
+		Length: 4
+		Facings: 8
+		Tick: 80
+	parachute:
+		Start: 176
+	idle1:
+		Start: 177
+		Length: 6
+		Tick: 180
+	die1:
+		Start: 183
+		Length: 7
+		Tick: 80
+	die2:
+		Start: 183
+		Length: 7
+		Tick: 80
+	die3:
+		Start: 183
+		Length: 7
+		Tick: 80
+	die4:
+		Start: 183
+		Length: 7
+		Tick: 80
+	die5:
+		Start: 183
+		Length: 7
+		Tick: 80
+	die-crushed:
+		Start: 190
+		Tick: 1600
+		ZOffset: -511
 	stand2:
+		Start: 168
+		Facings: 8
+	idle:
+		Start: 177
+		Length: 6
+		Tick: 180
+	idle2:
+		Start: 177
+		Length: 6
+		Tick: 180
+	throw:
+		Start: 56
+		Length: 4
+		Facings: 8
+		Tick: 80
+	prone-throw:
+		Start: 128
+		Length: 4
+		Facings: 8
+		Tick: 80
+	heal:
+		Start: 56
+		Length: 4
+		Facings: 8
+		Tick: 80
+	repair:
+		Start: 56
+		Length: 4
+		Facings: 8
+		Tick: 80
+	die6:
+		Start: 183
+		Length: 7
+		Tick: 80
+	garrison-muzzle:
+		Filename: minigun.shp
+		Length: 3
+		Stride: 6
+		Facings: 8
+		Scale: 1.0
+	icon:
+		Filename: shokicon.shp
+		Scale: 1.0
+
+c1:
+	Defaults:
+		Filename: c1.shp
+		Scale: 0.5
+	stand:
+		Facings: 8
+	panic-stand:
 		Start: 8
 		Facings: 8
 	run:
 		Start: 16
 		Length: 6
 		Facings: 8
-		Tick: 120
-	shoot:
-		Start: 64
-		Length: 16
-		Facings: 8
-	prone-stand:
-		Start: 208
-		Stride: 4
-		Facings: 8
-	prone-stand2:
-		Start: 208
-		Stride: 4
-		Facings: 8
-	prone-run:
-		Start: 208
-		Length: 4
-		Facings: 8
-		Tick: 120
-	liedown:
-		Start: 192
-		Length: 2
-		Facings: 8
-	standup:
-		Start: 240
-		Length: 2
-		Facings: 8
-	prone-shoot:
-		Start: 256
-		Length: 16
-		Facings: 8
-	parachute:
-		Start: 528
-	idle1:
-		Start: 384
-		Length: 14
-		Tick: 120
-	idle2:
-		Start: 399
-		Length: 16
-		Tick: 120
-	die1:
-		Start: 416
-		Length: 8
 		Tick: 80
-	die2:
-		Start: 424
-		Length: 8
-		Tick: 80
-	die3:
-		Start: 432
-		Length: 8
-		Tick: 80
-	die4:
-		Start: 440
-		Length: 12
-		Tick: 80
-	die5:
-		Start: 452
-		Length: 18
-		Tick: 80
-	die6:
-		Filename: electro.tem
-		TilesetFilenames:
-			SNOW: electro.sno
-		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
-		Length: *
-		Tick: 80
-	die-crushed:
-		Filename: corpse1.tem
-		TilesetFilenames:
-			SNOW: corpse1.sno
-		Length: 6
-		Tick: 1600
-		ZOffset: -511
-	icon:
-		Filename: shokicon.shp
-
-c1:
-	Defaults:
-		Filename: c1.shp
-	stand:
-		Facings: 8
-	panic-stand:
-		Facings: 8
 	panic-run:
-		Start: 8
-		Length: 6
-		Facings: 8
-	run:
-		Start: 8
+		Start: 64
 		Length: 6
 		Facings: 8
 		Tick: 80
 	shoot:
-		Start: 56
-		Length: 8
+		Start: 112
+		Length: 1
 		Facings: 8
 	idle1:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	idle2:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	die1:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die5:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die6:
@@ -1267,6 +1348,7 @@ c1:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1274,53 +1356,57 @@ c1:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 
 c2:
 	Defaults:
 		Filename: c2.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	panic-stand:
-		Facings: 8
-	panic-run:
 		Start: 8
-		Length: 6
 		Facings: 8
 	run:
-		Start: 8
+		Start: 16
+		Length: 6
+		Facings: 8
+		Tick: 80
+	panic-run:
+		Start: 64
 		Length: 6
 		Facings: 8
 		Tick: 80
 	shoot:
-		Start: 56
-		Length: 8
+		Start: 112
+		Length: 1
 		Facings: 8
 	idle1:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	idle2:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	die1:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die5:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die6:
@@ -1330,6 +1416,7 @@ c2:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1337,53 +1424,57 @@ c2:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 
 c11:
 	Defaults:
 		Filename: c11.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	panic-stand:
-		Facings: 8
-	panic-run:
 		Start: 8
-		Length: 6
 		Facings: 8
 	run:
-		Start: 8
+		Start: 16
+		Length: 6
+		Facings: 8
+		Tick: 80
+	panic-run:
+		Start: 64
 		Length: 6
 		Facings: 8
 		Tick: 80
 	shoot:
-		Start: 56
-		Length: 8
+		Start: 112
+		Length: 1
 		Facings: 8
 	idle1:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	idle2:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	die1:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die5:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die6:
@@ -1393,6 +1484,7 @@ c11:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1400,45 +1492,57 @@ c11:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 
 einstein:
 	Defaults:
 		Filename: einstein.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	panic-stand:
-		Facings: 8
-	panic-run:
 		Start: 8
-		Length: 6
 		Facings: 8
 	run:
-		Start: 8
+		Start: 16
 		Length: 6
 		Facings: 8
 		Tick: 80
+	panic-run:
+		Start: 64
+		Length: 6
+		Facings: 8
+		Tick: 80
+	shoot:
+		Start: 112
+		Length: 1
+		Facings: 8
 	idle1:
-		Start: 240
+		Start: 120
+		Length: 4
+		Tick: 80
+	idle2:
+		Start: 120
 		Length: 4
 		Tick: 80
 	die1:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die5:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die6:
@@ -1448,6 +1552,7 @@ einstein:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1455,49 +1560,57 @@ einstein:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 
 delphi:
 	Defaults:
 		Filename: delphi.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	panic-stand:
-		Facings: 8
-	panic-run:
 		Start: 8
-		Length: 6
 		Facings: 8
 	run:
-		Start: 8
+		Start: 16
 		Length: 6
 		Facings: 8
 		Tick: 80
+	panic-run:
+		Start: 64
+		Length: 6
+		Facings: 8
+		Tick: 80
+	shoot:
+		Start: 112
+		Length: 1
+		Facings: 8
 	idle1:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	idle2:
-		Start: 240
+		Start: 120
 		Length: 4
 		Tick: 80
 	die1:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die5:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die6:
@@ -1507,6 +1620,7 @@ delphi:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1514,45 +1628,57 @@ delphi:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 
 chan:
 	Defaults:
 		Filename: chan.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	panic-stand:
-		Facings: 8
-	panic-run:
 		Start: 8
-		Length: 6
 		Facings: 8
 	run:
-		Start: 8
+		Start: 16
 		Length: 6
 		Facings: 8
 		Tick: 80
+	panic-run:
+		Start: 64
+		Length: 6
+		Facings: 8
+		Tick: 80
+	shoot:
+		Start: 112
+		Length: 1
+		Facings: 8
 	idle1:
-		Start: 240
+		Start: 120
+		Length: 4
+		Tick: 80
+	idle2:
+		Start: 120
 		Length: 4
 		Tick: 80
 	die1:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die2:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die3:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die4:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die5:
-		Start: 244
+		Start: 124
 		Length: 8
 		Tick: 80
 	die6:
@@ -1562,6 +1688,7 @@ chan:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1569,10 +1696,12 @@ chan:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 
 zombie:
 	Defaults:
 		Filename: zombie.shp
+		Scale: 0.5
 	stand:
 		Facings: 8
 	stand2:
@@ -1609,7 +1738,7 @@ zombie:
 		Tick: 80
 	die5:
 		Start: 114
-		Length: 19
+		Length: 8
 		Tick: 80
 	die6:
 		Filename: electro.tem
@@ -1618,6 +1747,7 @@ zombie:
 		Frames: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 		Length: *
 		Tick: 80
+		Scale: 1.0
 	die-crushed:
 		Filename: corpse1.tem
 		TilesetFilenames:
@@ -1625,8 +1755,10 @@ zombie:
 		Length: 6
 		Tick: 1600
 		ZOffset: -511
+		Scale: 1.0
 	icon:
 		Filename: zombicon.shp
+		Scale: 1.0
 
 ant:
 	stand:
