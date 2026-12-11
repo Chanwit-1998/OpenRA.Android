@@ -1,7 +1,8 @@
 mcv:
 	idle:
 		Filename: mcv.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	icon:
 		Filename: mcvicon.shp
 
@@ -15,7 +16,8 @@ mcvhusk:
 truk:
 	idle:
 		Filename: truk.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	icon:
 		Filename: trukicon.shp
 
@@ -23,18 +25,20 @@ harv:
 	Defaults:
 		Filename: harv.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	harvest:
-		Start: 0
-		Length: 1
+		Start: 32
+		Length: 8
 		Facings: 8
 	dock:
 		Filename: harv.shp
-		Length: 1
+		Start: 96
+		Length: 8
 	dock-loop:
 		Filename: harv.shp
-		Start: 0
-		Length: 1
+		Start: 104
+		Length: 7
 	icon:
 		Filename: harvicon.shp
 		Start: 0
@@ -67,120 +71,139 @@ hhusk2:
 	Defaults:
 		Filename: 1tnk.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	turret:
-		Start: 8
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 1
+		Length: 2
 	icon:
 		Filename: 1tnkicon.shp
 
 1tnk.destroyed:
 	idle:
 		Filename: 1tnk.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 	turret:
 		Filename: 1tnk.shp
-		Start: 0
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 
 2tnk:
 	Defaults:
 		Filename: 2tnk.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	turret:
-		Start: 8
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 1
+		Length: 5
 	icon:
 		Filename: 2tnkicon.shp
 
 2tnk.destroyed:
 	idle:
 		Filename: 2tnk.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 	turret:
 		Filename: 2tnk.shp
-		Start: 0
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 
 3tnk:
 	Defaults:
 		Filename: 3tnk.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	turret:
-		Start: 8
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 1
+		Length: 5
 	icon:
 		Filename: 3tnkicon.shp
 
 3tnk.destroyed:
 	idle:
 		Filename: 3tnk.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 	turret:
 		Filename: 3tnk.shp
-		Start: 0
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 
 4tnk:
 	Defaults:
 		Filename: 4tnk.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	turret:
-		Start: 8
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 1
+		Length: 5
 	icon:
 		Filename: 4tnkicon.shp
 
 4tnk.destroyed:
 	idle:
 		Filename: 4tnk.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 	turret:
 		Filename: 4tnk.shp
-		Start: 0
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 		ZOffset: -512
 
 v2rl:
 	Defaults:
 		Filename: v2rl.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	empty-idle:
-		Start: 0
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	icon:
 		Filename: v2rlicon.shp
 
 arty:
 	idle:
 		Filename: arty.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 1
+		Length: 5
 	icon:
 		Filename: artyicon.shp
 
@@ -188,13 +211,15 @@ jeep:
 	Defaults:
 		Filename: jeep.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	turret:
-		Start: 8
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: minigun.shp
-		Length: 1
+		Length: 6
 		Facings: 8
 	icon:
 		Filename: jeepicon.shp
@@ -203,23 +228,25 @@ apc:
 	Defaults:
 		Filename: apc.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: minigun.shp
-		Length: 1
+		Length: 6
 		Facings: 8
 	open:
-		Start: 0
-		Length: 1
+		Start: 32
+		Length: 3
 	unload:
-		Start: 0
+		Start: 32
 	icon:
 		Filename: apcicon.shp
 
 mnly:
 	idle:
 		Filename: mnly.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	icon:
 		Filename: mnlyicon.shp
 
@@ -281,20 +308,23 @@ ftrk:
 	Defaults:
 		Filename: ftrk.shp
 	idle:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	turret:
-		Start: 8
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: gunfire2.shp
-		Length: 1
+		Length: 2
 	icon:
 		Filename: ftrkicon.shp
 
 dtrk:
 	idle:
 		Filename: dtrk.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	icon:
 		Filename: dtrkicon.shp
 

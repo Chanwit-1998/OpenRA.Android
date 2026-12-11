@@ -18,12 +18,12 @@ hosp:
 	Defaults:
 		Filename: hosp.shp
 	idle:
-		Length: 1
+		Length: 4
 	damaged-idle:
-		Start: 1
-		Length: 1
+		Start: 4
+		Length: 4
 	dead:
-		Start: 1
+		Start: 8
 		Tick: 800
 	make:
 		Filename: hospmake.shp
@@ -77,13 +77,13 @@ fact:
 		Filename: factmake.shp
 		Length: *
 	build:
-		Start: 0
-		Length: 1
+		Start: 1
+		Length: 25
 	damaged-idle:
-		Start: 1
+		Start: 26
 	damaged-build:
-		Start: 1
-		Length: 1
+		Start: 27
+		Length: 25
 	dead:
 		Filename: factdead.shp
 		Tick: 800
@@ -107,10 +107,10 @@ proc:
 		Start: 1
 		ZOffset: -1c511
 	idle-top:
-		Filename: wp_empty2.shp
+		Filename: proctop.shp
 		ZOffset: 0
 	damaged-idle-top:
-		Filename: wp_empty2.shp
+		Filename: proctop.shp
 		Start: 1
 		ZOffset: 0
 	make:
@@ -134,7 +134,7 @@ silo:
 		Offset: 0,-1
 	damaged-idle:
 		Filename: silo2.shp
-		Start: 1
+		Start: 9
 		Offset: 0,-1
 	stages:
 		Filename: silo2.shp
@@ -213,11 +213,11 @@ barr:
 	Defaults:
 		Filename: barr.shp
 	idle:
-		Length: 1
+		Length: 10
 		Offset: 0,-6
 	damaged-idle:
-		Start: 1
-		Length: 1
+		Start: 10
+		Length: 10
 		Offset: 0,-6
 	make:
 		Filename: barrmake.shp
@@ -241,8 +241,8 @@ tent:
 	idle:
 		Length: 10
 	damaged-idle:
-		Start: 1
-		Length: 1
+		Start: 10
+		Length: 10
 	make:
 		Filename: tentmake.tem
 		TilesetFilenames:
@@ -354,7 +354,7 @@ weap:
 		Start: 1
 	place:
 		Filename: weapmake.shp
-		Start: 0
+		Start: 14
 	make:
 		Filename: weapmake.shp
 		Length: *
@@ -382,16 +382,16 @@ hpad:
 	idle:
 		ZOffset: -1023
 	damaged-idle:
-		Start: 1
+		Start: 7
 		ZOffset: -1023
 	active:
-		Start: 0
-		Length: 1
+		Start: 1
+		Length: 6
 		Tick: 100
 		ZOffset: -1023
 	damaged-active:
-		Start: 1
-		Length: 1
+		Start: 8
+		Length: 6
 		Tick: 100
 		ZOffset: -1023
 	make:
@@ -417,19 +417,19 @@ afld:
 		Offset: 0,-4
 	damaged-idle:
 		Filename: afldidle.shp
-		Start: 1
-		Length: 1
+		Start: 8
+		Length: 8
 		Tick: 160
 		ZOffset: -1023
 		Offset: 0,-4
 	active:
-		Length: 1
+		Length: 8
 		Tick: 160
 		ZOffset: -1023
 		Offset: 0,-4
 	damaged-active:
-		Start: 1
-		Length: 1
+		Start: 8
+		Length: 8
 		Tick: 160
 		ZOffset: -1023
 		Offset: 0,-4
@@ -478,17 +478,17 @@ fix:
 		Offset: 0,1
 		ZOffset: -1c511
 	damaged-idle:
-		Start: 1
+		Start: 7
 		Offset: 0,1
 		ZOffset: -1c511
 	active:
-		Start: 0
-		Length: 1
+		Start: 1
+		Length: 6
 		Offset: 0,1
 		ZOffset: -1c511
 	damaged-active:
-		Start: 1
-		Length: 1
+		Start: 8
+		Length: 6
 		Offset: 0,1
 		ZOffset: -1c511
 	make:
@@ -518,16 +518,20 @@ gun:
 		Filename: gunmake.shp
 		Length: *
 	turret:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 	recoil:
-		Start: 0
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 	damaged-turret:
-		Start: 8
-		Facings: 8
+		Start: 64
+		Facings: 32
+		UseClassicFacings: True
 	damaged-recoil:
-		Start: 8
-		Facings: 8
+		Start: 96
+		Facings: 32
+		UseClassicFacings: True
 	muzzle:
 		Filename: gunfire2.shp
 		Length: 5
@@ -552,19 +556,23 @@ agun:
 		Length: *
 		Offset: 0,-13
 	turret:
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 		Offset: 0,-13
 	recoil:
-		Start: 0
-		Facings: 8
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
 		Offset: 0,-13
 	damaged-turret:
-		Start: 8
-		Facings: 8
+		Start: 64
+		Facings: 32
+		UseClassicFacings: True
 		Offset: 0,-13
 	damaged-recoil:
-		Start: 8
-		Facings: 8
+		Start: 96
+		Facings: 32
+		UseClassicFacings: True
 		Offset: 0,-13
 	muzzle:
 		Filename: gunfire2.shp
@@ -585,12 +593,14 @@ sam:
 		Filename: gunmake.shp
 	turret:
 		Filename: sam2.shp
-		Facings: 8
+		Facings: 32
+		UseClassicFacings: True
 		Offset: -1,-2
 	damaged-turret:
 		Filename: sam2.shp
-		Start: 8
-		Facings: 8
+		Start: 34
+		Facings: 32
+		UseClassicFacings: True
 		Offset: -1,-2
 	make:
 		Filename: sammake.shp
@@ -618,7 +628,7 @@ ftur:
 	idle:
 		Offset: 0,-2
 	damaged-idle:
-		Start: 8
+		Start: 1
 		Offset: 0,-2
 	make:
 		Filename: fturmake.shp
@@ -640,20 +650,20 @@ tsla:
 	idle:
 		Offset: 0,-13
 	damaged-idle:
-		Start: 1
+		Start: 10
 		Offset: 0,-13
 	make:
 		Filename: tslamake.shp
 		Length: *
 		Offset: 0,-13
 	active:
-		Start: 0
-		Length: 1
+		Start: 1
+		Length: 9
 		Tick: 100
 		Offset: 0,-13
 	damaged-active:
-		Start: 1
-		Length: 1
+		Start: 11
+		Length: 9
 		Tick: 100
 		Offset: 0,-13
 	bib:
@@ -698,7 +708,7 @@ hbox:
 			DESERT: hbox.des
 	idle:
 	damaged-idle:
-		Start: 1
+		Start: 2
 	make:
 		Filename: hboxmake.tem
 		TilesetFilenames:
@@ -807,7 +817,7 @@ mslo:
 			DESERT: mslo.des
 	idle:
 	damaged-idle:
-		Start: 1
+		Start: 8
 	make:
 		Filename: mslomake.tem
 		TilesetFilenames:
@@ -862,7 +872,7 @@ brik:
 		Start: 16
 		Length: 16
 	damaged-idle:
-		Start: 16
+		Start: 32
 		Length: 16
 	icon:
 		Filename: brikicon.shp
