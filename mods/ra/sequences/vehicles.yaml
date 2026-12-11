@@ -225,6 +225,7 @@ arty:
 jeep:
 	Defaults:
 		Filename: jeep.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
@@ -242,6 +243,7 @@ jeep:
 apc:
 	Defaults:
 		Filename: apc.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
@@ -322,6 +324,7 @@ ttnk:
 ftrk:
 	Defaults:
 		Filename: ftrk.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
