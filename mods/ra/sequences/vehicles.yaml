@@ -190,6 +190,7 @@ hhusk2:
 v2rl:
 	Defaults:
 		Filename: v2rl.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
@@ -201,6 +202,8 @@ v2rl:
 		Filename: v2rlicon.shp
 
 arty:
+	Defaults:
+		Scale: 0.45
 	idle:
 		Filename: arty.shp
 		Facings: 32
@@ -368,3 +371,17 @@ stnk:
 		UseClassicFacings: True
 	icon:
 		Filename: stnkicon.shp
+
+kty:
+	Defaults:
+		Filename: kty.shp
+		Scale: 0.45
+	idle:
+		Facings: 32
+		UseClassicFacings: True
+	empty-idle:
+		Start: 32
+		Facings: 32
+		UseClassicFacings: True
+	icon:
+		Filename: ktyicon.shp

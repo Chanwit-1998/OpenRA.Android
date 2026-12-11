@@ -969,7 +969,7 @@ KTY:
 		ForceFireIgnoresActors: True
 		FacingTolerance: 0
 	RenderSprites:
-		Image: v2rl
+		Image: kty
 	WithFacingSpriteBody:
 		RequiresCondition: !reloading
 		Name: loaded
