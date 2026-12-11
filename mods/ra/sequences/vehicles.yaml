@@ -70,6 +70,7 @@ hhusk2:
 1tnk:
 	Defaults:
 		Filename: 1tnk.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
@@ -99,6 +100,7 @@ hhusk2:
 2tnk:
 	Defaults:
 		Filename: 2tnk.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
@@ -128,6 +130,7 @@ hhusk2:
 3tnk:
 	Defaults:
 		Filename: 3tnk.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
@@ -157,6 +160,7 @@ hhusk2:
 4tnk:
 	Defaults:
 		Filename: 4tnk.shp
+		Scale: 0.45
 	idle:
 		Facings: 32
 		UseClassicFacings: True
