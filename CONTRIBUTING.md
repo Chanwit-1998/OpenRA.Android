@@ -1,29 +1,29 @@
-# OpenRA Contributing Guidelines
+# แนวทางการร่วมพัฒนา OpenRA (Contributing Guidelines)
 
-## Participating
-Help us keep OpenRA open and inclusive. Please read and follow our [Code of Conduct](https://github.com/OpenRA/OpenRA/blob/bleed/CODE_OF_CONDUCT.md).
+## การมีส่วนร่วม
+ช่วยกันรักษาให้ชุมชน OpenRA เปิดกว้างและเป็นมิตรต่อทุกคน โปรดอ่านและปฏิบัติตาม [หลักปฏิบัติสำหรับผู้ร่วมพัฒนา (Code of Conduct)](CODE_OF_CONDUCT.md)
 
-## Bug reports
+## การแจ้งบั๊ก (Bug reports)
 
-* Have you read the [FAQ](https://github.com/OpenRA/OpenRA/wiki/FAQ)?
-* Add the appropriate log files on crashes.
-* Mention the version you have tested against.
-* Please be specific on how to reproduce the problem.
-* Do not submit duplicate issues. Search first.
-* Avoid including multiple requests/bugs into a single issue.
+* คุณได้อ่าน [คำถามที่พบบ่อย (FAQ)](https://github.com/OpenRA/OpenRA/wiki/FAQ) แล้วหรือยัง?
+* แนบไฟล์ Log ที่เกี่ยวข้องทุกครั้งเมื่อเกิดอาการแอปเด้ง (Crash)
+* ระบุเวอร์ชันที่คุณใช้ทดสอบให้ชัดเจน
+* อธิบายขั้นตอนการทำให้เกิดปัญหาซ้ำอย่างละเอียด
+* ค้นหาดูก่อนว่ามีคนแจ้งปัญหานี้ไปแล้วหรือยัง เพื่อหลีกเลี่ยงการเปิด Issue ซ้ำ
+* หลีกเลี่ยงการรวมหลายคำขอหรือหลายบั๊กไว้ใน Issue เดียว
 
-## Patches
+## การส่งแพตช์แก้ไข (Patches)
 
-* [Coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard)
-* [Branches and Releases](https://github.com/OpenRA/OpenRA/wiki/Branches-and-Releases)
-* [Licensing](https://www.gnu.org/licenses/quick-guide-gplv3.html)
+* [มาตรฐานการเขียนโค้ด (Coding standard)](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard)
+* [Branch และ Release](https://github.com/OpenRA/OpenRA/wiki/Branches-and-Releases)
+* [ข้อมูลสัญญาอนุญาต (Licensing)](https://www.gnu.org/licenses/quick-guide-gplv3.html)
 
-Please `git rebase` to the latest revision of the bleed branch.
+โปรดทำการ `git rebase` ให้เป็นโค้ดล่าสุดของ Branch หลักก่อนส่งงาน
 
-Don't forget to add yourself to [AUTHORS](https://github.com/OpenRA/OpenRA/blob/bleed/AUTHORS).
+อย่าลืมเพิ่มชื่อของคุณลงในไฟล์ [AUTHORS](AUTHORS)
 
-Please propose a [CHANGELOG](https://github.com/OpenRA/OpenRA/wiki/CHANGELOG) entry in the pull-request comments.
+โปรดเสนอข้อความสำหรับ [CHANGELOG](https://github.com/OpenRA/OpenRA/wiki/CHANGELOG) ไว้ในคอมเมนต์ของ Pull Request
 
-While your pull-request is in review it will be helpful if you join [Discord](https://discord.openra.net) or [IRC](ircs://irc.libera.chat:6697/openra) to discuss the changes.
+ระหว่างที่ Pull Request กำลังรอตรวจสอบ แนะนำให้เข้าร่วม [Discord](https://discord.openra.net) หรือ [IRC](ircs://irc.libera.chat:6697/openra) เพื่อพูดคุยและหารือเกี่ยวกับการแก้ไข
 
-See also the in-depth guide on [contributing](https://github.com/OpenRA/OpenRA/wiki/Contributing) to the OpenRA project.
+ดูคู่มือฉบับละเอียดเพิ่มเติมได้ที่หน้า [Contributing](https://github.com/OpenRA/OpenRA/wiki/Contributing) ของโปรเจกต์ OpenRA หลัก

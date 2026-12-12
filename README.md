@@ -1,155 +1,74 @@
-# OpenRA for Android (nOpenRA)
+# OpenRA สำหรับ Android (nOpenRA)
 
-[English](#english) | [Polski](#polski)
+> ภาษาไทย | [คำแปลสัญญาอนุญาต (GPLv3)](LICENSE.th.md) | [English License](LICENSE)
 
----
+**OpenRA สำหรับ Android** คือโปรเจกต์พอร์ตโอเพนซอร์สของเอนจินเกมวางแผนการรบแบบเรียลไทม์ [OpenRA](https://www.openra.net) มาสู่ระบบปฏิบัติการ Android โดยรันแบบ Native บน .NET รุ่นใหม่ พร้อมการเรนเดอร์กราฟิกด้วย OpenGL ES 3.0 และการควบคุมแบบสัมผัสที่ออกแบบมาเพื่อมือถือโดยเฉพาะ
 
-<a name="english"></a>
-## English
+### 📸 ภาพหน้าจอตัวอย่าง
 
-**OpenRA for Android** is an open-source mobile port of the [OpenRA](https://www.openra.net) Real-Time Strategy engine running natively on Android with touch-first ergonomics, hardware-accelerated OpenGL ES 3.0 graphics, and modern .NET runtime.
-
-### 📸 Screenshots
-
-| Main Menu | Skirmish Lobby | Base Expansion |
+| เมนูหลัก | ล็อบบี้ Skirmish | การขยายฐาน |
 | :---: | :---: | :---: |
 | <img src="store_screenshots/screenshot_1_ra_main_menu.png" width="280" /> | <img src="store_screenshots/screenshot_2_ra_skirmish_lobby.png" width="280" /> | <img src="store_screenshots/screenshot_3_ra_base_building.png" width="280" /> |
 
-| Armored Strike Force | Base Defense (Tesla Coil) |
+| กองกำลังรถถัง | การป้องกันฐาน (Tesla Coil) |
 | :---: | :---: |
 | <img src="store_screenshots/screenshot_4_ra_combat.png" width="280" /> | <img src="store_screenshots/screenshot_5_ra_tesla_defense.png" width="280" /> |
 
-### 🎮 Supported Games & Mods
+### 🎮 เกมและม็อดที่รองรับ
 - **Command & Conquer: Red Alert** (`ra`)
 - **Command & Conquer: Tiberian Dawn** (`cnc`)
 - **Dune 2000** (`d2k`)
 - **Command & Conquer: Tiberian Sun** (`ts`)
-- **Custom & Community Mods**: Download and run external mods (`.zip` / `.oramod`) such as *Combined Arms*, *Romanov's Vengeance*, *Shattered Paradise*, and more.
+- **ม็อดเสริมจากชุมชน (Custom & Community Mods)**: รองรับการดาวน์โหลดและติดตั้งม็อดภายนอก (`.zip` / `.oramod`) เช่น *Combined Arms*, *Romanov's Vengeance*, *Shattered Paradise* และอื่นๆ
 
-### 📱 Key Mobile Features
-- **Touch-First Controls**:
-  - **Swipe / Drag**: Smooth battlefield scrolling with inertia.
-  - **Tap**: Move, attack, deploy, and select units.
-  - **Pinch to Zoom**: Natural two-finger camera zoom.
-  - **Hold with Circular Timer**: Holding a finger triggers a radial sweep progress animation, seamlessly transitioning into rectangular box selection.
-  - **Hold Duration Slider**: Configure hold delay (300ms - 2000ms) in Settings -> Input.
-- **In-Game Action Bar**:
-  - `ALL` button: Instantly select all own units visible on screen.
-  - `X` button: Clear selection and reset active command mode.
-  - Unit Group Buttons (`1` to `5`): Dynamic unit counters and quick selection/assignment.
-- **In-Process Mod & Content Manager**:
-  - Switch between Red Alert, Tiberian Dawn, Dune 2000, and Tiberian Sun directly within the game in seconds without restarting.
-  - In-game mod downloader with preset links, progress reporting, and auto-extraction.
-  - Custom data directory selection (e.g. `/storage/emulated/0/OpenRA`) bypassing Android 11+ scoped storage restrictions.
-- **Multilingual & Localization**:
-  - Dedicated Language & Translations tab in Settings with full support for English and Polish.
+### 📱 ฟีเจอร์เด่นบนมือถือ
+- **ระบบควบคุมแบบสัมผัส (Touch-First Controls)**:
+  - **ปัด / ลาก (Swipe / Drag)**: เลื่อนมุมมองสนามรบได้ลื่นไหลพร้อมแรงเฉื่อย
+  - **แตะ (Tap)**: สั่งเคลื่อนที่ โจมตี กางฐาน และเลือกยูนิต
+  - **จีบนิ้วเพื่อซูม (Pinch to Zoom)**: ซูมเข้า-ออกด้วยสองนิ้วอย่างเป็นธรรมชาติ
+  - **กดค้างพร้อมวงแหวนจับเวลา (Hold with Circular Timer)**: เมื่อกดนิ้วค้างไว้จะแสดงแอนิเมชันวงแหวนนับถอยหลัง แล้วเปลี่ยนเป็นกรอบสี่เหลี่ยมสำหรับลากครอบเลือกยูนิต
+  - **แถบปรับระยะเวลากดค้าง**: ปรับความหน่วงได้ตั้งแต่ 300ms – 2000ms ในเมนู `ตั้งค่า -> การควบคุม (Settings -> Input)`
+- **แถบคำสั่งในเกม (In-Game Action Bar)**:
+  - ปุ่ม `ALL`: เลือกยูนิตทั้งหมดของเราที่ปรากฏบนหน้าจอทันที
+  - ปุ่ม `X`: ยกเลิกการเลือกยูนิตและรีเซ็ตโหมดคำสั่งปัจจุบัน
+  - ปุ่มกลุ่มยูนิต (`1` ถึง `5`): แสดงจำนวนยูนิตในกลุ่มแบบเรียลไทม์ พร้อมกดเลือกหรือจัดกลุ่มได้รวดเร็ว
+- **ตัวจัดการม็อดและเนื้อหาในตัว (In-Process Mod & Content Manager)**:
+  - สลับเล่นระหว่าง Red Alert, Tiberian Dawn, Dune 2000 และ Tiberian Sun ได้ภายในไม่กี่วินาทีโดยไม่ต้องรีสตาร์ทแอป
+  - ตัวดาวน์โหลดม็อดในเกมพร้อมลิงก์แนะนำ แถบแสดงความคืบหน้า และแตกไฟล์อัตโนมัติ
+  - เลือกโฟลเดอร์เก็บข้อมูลเองได้ (เช่น `/storage/emulated/0/OpenRA`) เพื่อข้ามข้อจำกัด Scoped Storage บน Android 11+
+- **การรองรับหลายภาษา**:
+  - มีหน้าตั้งค่าภาษาและคำแปลโดยเฉพาะ พร้อมรองรับภาษาไทย อังกฤษ และโปแลนด์
 
-### 🛠️ Building & Packaging
-#### Prerequisites:
-- .NET 10 SDK with Android Workload (`dotnet workload install android`)
+### 🛠️ การคอมไพล์และสร้างไฟล์ APK
+#### สิ่งที่ต้องเตรียม:
+- .NET 10 SDK พร้อม Android Workload (`dotnet workload install android`)
 - Java Development Kit (JDK 17+)
 - PowerShell (`pwsh`)
 - Android SDK (API 34+)
 
-#### Steps:
-1. Clone the repository:
+#### ขั้นตอนการ Build:
+1. โคลน Repository:
    ```bash
-   git clone https://github.com/nurbsn/OpenRA.Android.git
+   git clone https://github.com/Chanwit-1998/OpenRA.Android.git
    cd OpenRA.Android
    ```
-2. Package game assets:
+2. แพ็กไฟล์ทรัพยากรของเกม:
    ```bash
    pwsh -File OpenRA.Android/package-assets.ps1
    ```
-3. Build the release APK:
+3. Build ไฟล์ APK รุ่น Release:
    ```bash
    pwsh -File build-apk.ps1
-   # or build directly with dotnet:
+   # หรือ Build ผ่านคำสั่ง dotnet โดยตรง:
    dotnet publish OpenRA.Android/OpenRA.Android.csproj -f net10.0-android -c Release -p:AndroidPackageFormat=apk
    ```
-4. Install on device or emulator:
+4. ติดตั้งลงเครื่องหรือ Emulator:
    ```bash
    pwsh -File build-apk.ps1 -Install
-   # or install directly via adb:
+   # หรือติดตั้งผ่าน adb โดยตรง:
    adb install -r bin/net10.0-android/publish/eu.gfmm.nopenra-Signed.apk
    ```
 
-### ⚖️ License & Disclaimer
-OpenRA is distributed under the terms of the GNU General Public License v3.0 (GPLv3). See [COPYING](COPYING) for details.  
-This project is an independent community port and is not affiliated with, endorsed, or sponsored by Electronic Arts Inc.
-
----
-
-<a name="polski"></a>
-## Polski
-
-**OpenRA for Android** to otwartoźródłowy port silnika strategii czasu rzeczywistego [OpenRA](https://www.openra.net) dla systemu Android, działający natywnie na runtime .NET z akceleracją OpenGL ES 3.0 oraz dedykowanym, ergonomicznym sterowaniem dotykowym.
-
-### 📸 Zrzuty ekranu
-
-| Menu główne | Lobby potyczki | Rozbudowa bazy |
-| :---: | :---: | :---: |
-| <img src="store_screenshots/screenshot_1_ra_main_menu.png" width="280" /> | <img src="store_screenshots/screenshot_2_ra_skirmish_lobby.png" width="280" /> | <img src="store_screenshots/screenshot_3_ra_base_building.png" width="280" /> |
-
-| Natarcie pancerne | Obrona bazy (Wieża Tesli) |
-| :---: | :---: |
-| <img src="store_screenshots/screenshot_4_ra_combat.png" width="280" /> | <img src="store_screenshots/screenshot_5_ra_tesla_defense.png" width="280" /> |
-
-### 🎮 Obsługiwane gry i mody
-- **Command & Conquer: Red Alert** (`ra`)
-- **Command & Conquer: Tiberian Dawn** (`cnc`)
-- **Dune 2000** (`d2k`)
-- **Command & Conquer: Tiberian Sun** (`ts`)
-- **Mody społeczności**: Możliwość pobierania i instalowania modów (`.zip` / `.oramod`) takich jak *Combined Arms*, *Romanov's Vengeance*, *Shattered Paradise* itp.
-
-### 📱 Główne funkcje mobilne
-- **Dedykowane sterowanie dotykowe**:
-  - **Przesuwanie palcem (Swipe)**: Płynne przewijanie widoku pola bitwy.
-  - **Pojedynczy tap**: Wydawanie rozkazów marszu, ataku oraz zaznaczanie jednostek.
-  - **Pinch-to-zoom**: Zbliżanie i oddalanie kamery dwoma palcami.
-  - **Przytrzymanie (Hold) z animacją kołową**: Przytrzymanie palca wyświetla zegarowy pierścień postępu, po czym aktywuje ramkę zaznaczania obszarowego.
-  - **Konfiguracja czasu przytrzymania**: Suwak w Settings -> Input (300ms - 2000ms).
-- **Lewy pasek akcji (Action Bar)**:
-  - Przycisk `ALL`: Natychmiastowe zaznaczenie wszystkich własnych jednostek na ekranie.
-  - Przycisk `X`: Odznaczenie jednostek i reset trybu rozkazu.
-  - Przyciski grup (`1` - `5`): Dynamiczne liczniki jednostek w grupie oraz szybki wybór.
-- **Menedżer Modów i Zawartości w grze**:
-  - Przełączanie pomiędzy grami w locie bez konieczności restartu aplikacji.
-  - Pobieranie modów z sieci z poziomu gry (pole URL, presety, pasek postępu, automatyczne rozpakowywanie).
-  - Wybór własnego katalogu pamięci (np. `/storage/emulated/0/OpenRA`), omijający ograniczenia Androida 11+ (*Scoped Storage*).
-- **Obsługa wielu języków (Język i Tłumaczenia)**:
-  - Dedykowana zakładka w menu ustawień z pełnym wsparciem dla języka polskiego i angielskiego.
-
-### 🛠️ Kompilacja i instalacja
-#### Wymagania:
-- .NET 10 SDK z pakietem Android (`dotnet workload install android`)
-- JDK 17+
-- PowerShell (`pwsh`)
-- Android SDK (API 34+)
-
-#### Instrukcja krok po kroku:
-1. Sklonuj repozytorium:
-   ```bash
-   git clone https://github.com/nurbsn/OpenRA.Android.git
-   cd OpenRA.Android
-   ```
-2. Spakuj zasoby gry:
-   ```bash
-   pwsh -File OpenRA.Android/package-assets.ps1
-   ```
-3. Zbuduj pakiet instalacyjny APK:
-   ```bash
-   pwsh -File build-apk.ps1
-   # lub bezpośrednio przez dotnet:
-   dotnet publish OpenRA.Android/OpenRA.Android.csproj -f net10.0-android -c Release -p:AndroidPackageFormat=apk
-   ```
-4. Zainstaluj na urządzeniu lub emulatorze:
-   ```bash
-   pwsh -File build-apk.ps1 -Install
-   # lub bezpośrednio przez adb:
-   adb install -r bin/net10.0-android/publish/eu.gfmm.nopenra-Signed.apk
-   ```
-
-### ⚖️ Licencja i oświadczenie
-OpenRA jest projektem udostępnianym na warunkach licencji GNU General Public License v3.0 (GPLv3). Szczegóły w pliku [COPYING](COPYING).  
-Projekt jest niezależnym przedsięwzięciem społecznościowym i nie jest powiązany z firmą Electronic Arts Inc., ani przez nią sponsorowany czy autoryzowany.
+### ⚖️ สัญญาอนุญาตและข้อจำกัดความรับผิดชอบ
+OpenRA เผยแพร่ภายใต้สัญญาอนุญาต **GNU General Public License v3.0 (GPLv3)** สามารถดูฉบับเต็มภาษาอังกฤษได้ที่ [LICENSE](LICENSE) หรือ [COPYING](COPYING) และอ่านคำแปลสรุปภาษาไทยได้ที่ [คำแปลสัญญาอนุญาตภาษาไทย](LICENSE.th.md)  
+โปรเจกต์นี้เป็นการพัฒนาและพอร์ตโดยชุมชนอิสระ ไม่มีส่วนเกี่ยวข้อง ได้รับการรับรอง หรือได้รับการสนับสนุนจาก Electronic Arts Inc. แต่อย่างใด

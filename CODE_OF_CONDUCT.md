@@ -1,76 +1,46 @@
-# Contributor Covenant Code of Conduct
+# หลักปฏิบัติสำหรับผู้ร่วมพัฒนา (Contributor Covenant Code of Conduct)
 
-## Our Pledge
+## คำมั่นสัญญาของเรา
 
-In the interest of fostering an open and welcoming environment, we as
-contributors and maintainers pledge to making participation in our project and
-our community a harassment-free experience for everyone, regardless of age, body
-size, disability, ethnicity, gender identity and expression, level of experience,
-nationality, personal appearance, race, religion, or sexual identity and
-orientation.
+เพื่อส่งเสริมสภาพแวดล้อมที่เปิดกว้างและเป็นมิตร ในฐานะผู้ร่วมพัฒนาและผู้ดูแลโปรเจกต์ เราขอให้คำมั่นว่าจะทำให้การมีส่วนร่วมในโปรเจกต์และชุมชนของเราเป็นประสบการณ์ที่ปราศจากการคุกคามสำหรับทุกคน โดยไม่คำนึงถึงอายุ รูปร่าง ความพิการ เชื้อชาติ อัตลักษณ์และการแสดงออกทางเพศ ระดับประสบการณ์ สัญชาติ รูปลักษณ์ภายนอก สีผิว ศาสนา หรือรสนิยมทางเพศ
 
-## Our Standards
+## มาตรฐานของเรา
 
-Examples of behavior that contributes to creating a positive environment
-include:
+ตัวอย่างพฤติกรรมที่ช่วยสร้างสภาพแวดล้อมเชิงบวก ได้แก่:
 
-* Using welcoming and inclusive language
-* Being respectful of differing viewpoints and experiences
-* Gracefully accepting constructive criticism
-* Focusing on what is best for the community
-* Showing empathy towards other community members
+* ใช้ภาษาที่เป็นมิตรและเปิดกว้างต่อทุกคน
+* เคารพมุมมองและประสบการณ์ที่แตกต่างกัน
+* น้อมรับคำวิจารณ์เชิงสร้างสรรค์ด้วยความเต็มใจ
+* มุ่งเน้นสิ่งที่เกิดประโยชน์สูงสุดต่อชุมชน
+* แสดงความเห็นอกเห็นใจต่อสมาชิกคนอื่นในชุมชน
 
-Examples of unacceptable behavior by participants include:
+ตัวอย่างพฤติกรรมที่ไม่สามารถยอมรับได้ ได้แก่:
 
-* The use of sexualized language or imagery and unwelcome sexual attention or
-advances
-* Trolling, insulting/derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or electronic
-  address, without explicit permission
-* Other conduct which could reasonably be considered inappropriate in a
-  professional setting
+* การใช้ภาษาหรือภาพที่ส่อไปในทางเพศ และการแสดงความสนใจหรือล่วงละเมิดทางเพศที่ไม่พึงประสงค์
+* การก่อกวน (Trolling) การแสดงความคิดเห็นดูหมิ่น/เหยียดหยาม และการโจมตีเรื่องส่วนตัวหรือทางการเมือง
+* การคุกคามทั้งในที่สาธารณะและพื้นที่ส่วนตัว
+* การเผยแพร่ข้อมูลส่วนตัวของผู้อื่น เช่น ที่อยู่จริงหรืออีเมล โดยไม่ได้รับอนุญาตอย่างชัดเจน
+* พฤติกรรมอื่นๆ ที่อาจถือได้ว่าไม่เหมาะสมในสภาพแวดล้อมการทำงานแบบมืออาชีพ
 
-## Our Responsibilities
+## ความรับผิดชอบของเรา
 
-Project maintainers are responsible for clarifying the standards of acceptable
-behavior and are expected to take appropriate and fair corrective action in
-response to any instances of unacceptable behavior.
+ผู้ดูแลโปรเจกต์มีหน้าที่ชี้แจงมาตรฐานพฤติกรรมที่ยอมรับได้ และดำเนินการแก้ไขอย่างเหมาะสมและยุติธรรมเมื่อพบพฤติกรรมที่ไม่เหมาะสม
 
-Project maintainers have the right and responsibility to remove, edit, or
-reject comments, commits, code, wiki edits, issues, and other contributions
-that are not aligned to this Code of Conduct, or to ban temporarily or
-permanently any contributor for other behaviors that they deem inappropriate,
-threatening, offensive, or harmful.
+ผู้ดูแลโปรเจกต์มีสิทธิ์และความรับผิดชอบในการลบ แก้ไข หรือปฏิเสธความคิดเห็น Commit โค้ด การแก้ไข Wiki, Issue และการมีส่วนร่วมอื่นๆ ที่ไม่สอดคล้องกับหลักปฏิบัตินี้ รวมถึงมีสิทธิ์ระงับการใช้งานชั่วคราวหรือถาวรสำหรับผู้ร่วมพัฒนาที่มีพฤติกรรมไม่เหมาะสม คุกคาม ก้าวร้าว หรือเป็นอันตราย
 
-## Scope
+## ขอบเขตการบังคับใช้
 
-This Code of Conduct applies both within project spaces and in public spaces
-when an individual is representing the project or its community. Examples of
-representing a project or community include using an official project e-mail
-address, posting via an official social media account, or acting as an appointed
-representative at an online or offline event. Representation of a project may be
-further defined and clarified by project maintainers.
+หลักปฏิบัตินี้มีผลบังคับใช้ทั้งภายในพื้นที่ของโปรเจกต์และในพื้นที่สาธารณะเมื่อบุคคลนั้นกำลังเป็นตัวแทนของโปรเจกต์หรือชุมชน ตัวอย่างการเป็นตัวแทน เช่น การใช้อีเมลอย่างเป็นทางการของโปรเจกต์ การโพสต์ผ่านบัญชีโซเชียลมีเดียทางการ หรือการทำหน้าที่ตัวแทนที่ได้รับมอบหมายในกิจกรรมออนไลน์หรือออฟไลน์
 
-## Enforcement
+## การบังคับใช้และการรายงานปัญหา
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by private-messaging a project team member (users with a + in front
-of their name) via our IRC channel (#openra on Libera –
-[webchat](https://web.libera.chat/#openra)). All
-complaints will be reviewed and investigated and will result in a response that
-is deemed necessary and appropriate to the circumstances. The project team is
-obligated to maintain confidentiality with regard to the reporter of an incident.
-Further details of specific enforcement policies may be posted separately.
+หากพบพฤติกรรมการล่วงละเมิด การคุกคาม หรือพฤติกรรมที่ไม่เหมาะสม สามารถแจ้งปัญหาแบบส่วนตัวถึงทีมงานโปรเจกต์ (ผู้ใช้ที่มีเครื่องหมาย `+` หน้าชื่อ) ผ่านช่องทาง IRC (`#openra` บน Libera – [webchat](https://web.libera.chat/#openra)) ข้อร้องเรียนทั้งหมดจะได้รับการตรวจสอบและดำเนินการอย่างเหมาะสมกับสถานการณ์ โดยทีมงานมีหน้าที่รักษาความลับของผู้แจ้งเหตุอย่างเคร่งครัด
 
-Project maintainers who do not follow or enforce the Code of Conduct in good
-faith may face temporary or permanent repercussions as determined by other
-members of the project's leadership.
+ผู้ดูแลโปรเจกต์ที่ไม่ปฏิบัติตามหรือไม่บังคับใช้หลักปฏิบัตินี้อย่างสุจริตใจ อาจได้รับผลกระทบชั่วคราวหรือถาวรตามการพิจารณาของทีมผู้นำโปรเจกต์
 
-## Attribution
+## ที่มา
 
-This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 1.4,
-available at [https://contributor-covenant.org/version/1/4][version]
+หลักปฏิบัตินี้ดัดแปลงมาจาก [Contributor Covenant][homepage] เวอร์ชัน 1.4 ดูต้นฉบับได้ที่ [https://contributor-covenant.org/version/1/4][version]
 
 [homepage]: https://contributor-covenant.org
 [version]: https://contributor-covenant.org/version/1/4/
