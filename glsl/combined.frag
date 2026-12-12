@@ -171,7 +171,7 @@ void main()
 		// https://csantosbh.wordpress.com/2014/01/25/manual-texture-filtering-for-pixelated-games-in-webgl/
 		// https://csantosbh.wordpress.com/2014/02/05/automatically-detecting-the-texture-filter-threshold-for-pixelated-magnifications/
 		// ik is defined as 1/k from the articles, set to 1/0.7 because it looks good
-		float ik = 2.40;
+		float ik = 1.65;
 		vec2 interp = clamp(offset * ik * pixelsPerTexel, 0.0, .5) + clamp((offset - 1.0) * ik * pixelsPerTexel + .5, 0.0, .5);
 		coords = (floor(coords.st * textureSize) + interp) / textureSize;
 
@@ -221,28 +221,19 @@ void main()
 
 		if (WorldPostProcessSize.x > 0.0)
 		{
-			// Subtle unsharp mask on the world framebuffer
-			vec2 px = 1.0 / Size(vChannelSampler);
-			vec3 n1 = Sample(vChannelSampler, coords + vec2(px.x, 0.0)).rgb;
-			vec3 n2 = Sample(vChannelSampler, coords - vec2(px.x, 0.0)).rgb;
-			vec3 n3 = Sample(vChannelSampler, coords + vec2(0.0, px.y)).rgb;
-			vec3 n4 = Sample(vChannelSampler, coords - vec2(0.0, px.y)).rgb;
-			vec3 blur = 0.25 * (n1 + n2 + n3 + n4);
-			c.rgb = clamp(c.rgb + 0.20 * (c.rgb - blur), 0.0, 1.0);
-
-			// Contrast & Vibrance boost
-			c.rgb = clamp((c.rgb - 0.5) * 1.08 + 0.5, 0.0, 1.0);
+			// Balanced contrast & vibrance without noisy unsharp grain
+			c.rgb = clamp((c.rgb - 0.5) * 1.03 + 0.5, 0.0, 1.0);
 			float maxC = max(c.r, max(c.g, c.b));
 			float minC = min(c.r, min(c.g, c.b));
 			float sat = maxC - minC;
 			float luma = dot(c.rgb, vec3(0.2126, 0.7152, 0.0722));
-			float vibrance = 0.22 * (1.0 - sat);
+			float vibrance = 0.14 * (1.0 - sat);
 			c.rgb = clamp(mix(vec3(luma), c.rgb, 1.0 + vibrance), 0.0, 1.0);
 
-			// Subtle vignette
+			// Gentle vignette
 			vec2 screenUv = gl_FragCoord.xy / WorldPostProcessSize;
 			vec2 d = screenUv - vec2(0.5);
-			float vig = clamp(1.0 - dot(d, d) * 0.26, 0.80, 1.0);
+			float vig = clamp(1.0 - dot(d, d) * 0.15, 0.88, 1.0);
 			c.rgb *= vig;
 		}
 
