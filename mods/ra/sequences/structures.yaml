@@ -71,7 +71,6 @@ oilb:
 
 fact:
 	Defaults:
-		Scale: 0.5
 		Filename: fact.shp
 	idle:
 	make:
@@ -89,7 +88,6 @@ fact:
 		Filename: factdead.shp
 		Tick: 800
 	bib:
-		Scale: 1.0
 		Filename: bib2.tem
 		TilesetFilenames:
 			SNOW: bib2.sno
@@ -102,7 +100,6 @@ fact:
 
 proc:
 	Defaults:
-		Scale: 0.5
 		Filename: proc.shp
 	idle:
 		ZOffset: -1c511
@@ -123,7 +120,6 @@ proc:
 		Filename: procdead.shp
 		Tick: 800
 	bib:
-		Scale: 1.0
 		Filename: bib2.tem
 		TilesetFilenames:
 			SNOW: bib2.sno
@@ -134,7 +130,6 @@ proc:
 
 silo:
 	Defaults:
-		Scale: 0.5
 	idle:
 		Filename: silo2.shp
 		Offset: 0,-1
@@ -156,7 +151,6 @@ silo:
 		Length: *
 		Offset: 0,-1
 	bib:
-		Scale: 1.0
 		TilesetFilenames:
 			SNOW: mbSILO.sno
 			INTERIOR: mbSILO.int
@@ -168,7 +162,6 @@ silo:
 
 powr:
 	Defaults:
-		Scale: 0.5
 		Filename: powr.shp
 	idle:
 	damaged-idle:
@@ -180,7 +173,6 @@ powr:
 		Filename: powrdead.shp
 		Tick: 800
 	bib:
-		Scale: 1.0
 		Filename: bib3.tem
 		TilesetFilenames:
 			SNOW: bib3.sno
@@ -193,7 +185,6 @@ powr:
 
 apwr:
 	Defaults:
-		Scale: 0.5
 		Filename: apwr.shp
 	idle:
 		Offset: 0,-10
@@ -209,7 +200,6 @@ apwr:
 		Tick: 800
 		Offset: 0,-10
 	bib:
-		Scale: 1.0
 		Filename: bib2.tem
 		TilesetFilenames:
 			SNOW: bib2.sno
@@ -222,7 +212,6 @@ apwr:
 
 barr:
 	Defaults:
-		Scale: 0.5
 		Filename: barr.shp
 	idle:
 		Length: 10
@@ -236,7 +225,6 @@ barr:
 		Length: *
 		Offset: 0,-6
 	bib:
-		Scale: 1.0
 		Filename: bib3.tem
 		TilesetFilenames:
 			SNOW: bib3.sno
@@ -247,7 +235,6 @@ barr:
 
 tent:
 	Defaults:
-		Scale: 0.5
 		Filename: tent.shp
 	idle:
 		Length: 10
@@ -258,8 +245,8 @@ tent:
 		Filename: tentmake.shp
 		Length: *
 	bib:
-		Scale: 1.0
 		Filename: bib3.tem
+		TilesetFilenames:
 			SNOW: bib3.sno
 			DESERT: bib3.des
 		Length: *
@@ -270,7 +257,6 @@ tent:
 
 kenn:
 	Defaults:
-		Scale: 0.5
 		Filename: kenn.shp
 	idle:
 	damaged-idle:
@@ -279,7 +265,6 @@ kenn:
 		Filename: kennmake.shp
 		Length: *
 	bib:
-		Scale: 1.0
 		TilesetFilenames:
 			SNOW: mbSILO.sno
 			INTERIOR: mbSILO.int
@@ -356,7 +341,6 @@ stek:
 
 weap:
 	Defaults:
-		Scale: 0.5
 		Filename: weap.shp
 	idle:
 	damaged-idle:
@@ -375,7 +359,6 @@ weap:
 		Start: 4
 		Length: 4
 	bib:
-		Scale: 1.0
 		Filename: bib2.tem
 		TilesetFilenames:
 			SNOW: bib2.sno
@@ -388,7 +371,6 @@ weap:
 
 hpad:
 	Defaults:
-		Scale: 0.5
 		Filename: hpad.shp
 	idle:
 		ZOffset: -1023
@@ -409,7 +391,6 @@ hpad:
 		Filename: hpadmake.shp
 		Length: *
 	bib:
-		Scale: 1.0
 		Filename: bib3.tem
 		TilesetFilenames:
 			SNOW: bib3.sno
@@ -420,7 +401,6 @@ hpad:
 
 afld:
 	Defaults:
-		Scale: 0.5
 		Filename: afld.shp
 	idle:
 		Filename: afldidle.shp
@@ -455,7 +435,6 @@ afld:
 
 spen:
 	Defaults:
-		Scale: 0.5
 		Filename: spen.shp
 	idle:
 		Offset: 0,2
@@ -473,7 +452,6 @@ spen:
 
 syrd:
 	Defaults:
-		Scale: 0.5
 		Filename: syrd.shp
 	idle:
 	damaged-idle:
@@ -488,7 +466,6 @@ syrd:
 
 fix:
 	Defaults:
-		Scale: 0.5
 		Filename: fix.shp
 	idle:
 		Offset: 0,1
@@ -512,7 +489,6 @@ fix:
 		Length: *
 		Offset: 0,1
 	bib:
-		Scale: 1.0
 		TilesetFilenames:
 			SNOW: mbFIX.sno
 			INTERIOR: mbFIX.int

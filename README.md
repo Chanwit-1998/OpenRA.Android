@@ -54,19 +54,15 @@
    ```
 2. แพ็กไฟล์ทรัพยากรของเกม:
    ```bash
-   pwsh -File OpenRA.Android/package-assets.ps1
+   pwsh OpenRA.Android/package-assets.ps1
    ```
-3. Build ไฟล์ APK รุ่น Release:
+3. Build ไฟล์ APK รุ่น Release (หรือรันอัตโนมัติผ่าน GitHub Actions `Build Android APK`):
    ```bash
-   pwsh -File build-apk.ps1
-   # หรือ Build ผ่านคำสั่ง dotnet โดยตรง:
    dotnet publish OpenRA.Android/OpenRA.Android.csproj -f net10.0-android -c Release -p:AndroidPackageFormat=apk
    ```
-4. ติดตั้งลงเครื่องหรือ Emulator:
+4. ติดตั้งลงเครื่องหรือ Emulator ผ่าน `adb`:
    ```bash
-   pwsh -File build-apk.ps1 -Install
-   # หรือติดตั้งผ่าน adb โดยตรง:
-   adb install -r bin/net10.0-android/publish/eu.gfmm.nopenra-Signed.apk
+   adb install -r bin/Release/net10.0-android/publish/eu.gfmm.nopenra-Signed.apk
    ```
 
 ### ⚖️ สัญญาอนุญาตและข้อจำกัดความรับผิดชอบ
