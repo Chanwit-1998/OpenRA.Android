@@ -315,3 +315,11 @@ GameSpeeds:
 
 DiscordService:
 	ApplicationId: 699222659766026240
+
+WorldViewportSizes:
+	CloseWindowHeights: 260, 340
+	MediumWindowHeights: 340, 460
+	FarWindowHeights: 460, 680
+	MaxZoomScale: 3.0
+	MaxZoomWindowHeight: 140
+	AllowNativeZoom: true
